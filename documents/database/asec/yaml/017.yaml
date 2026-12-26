@@ -1,0 +1,115 @@
+-
+  brand: Lotus
+  model: 'Elise Sprint 220'
+  car_class: D
+  max_stars: 4
+  stock:
+    rank: 587
+    stats:
+      - 234
+      - 59.5
+      - 54.8
+      - 47.82
+  no_eip:
+    rank: 2310
+    stats:
+      - 268.4
+      - 81.24
+      - 82.2
+      - 71.61
+  stars:
+    star_1:
+      rank: 1004
+      stats: [243, 64.15, 60.66, 54]
+    star_2:
+      rank: 1468
+      stats: [252.2, 69.98, 68.03, 60.38]
+    star_3:
+      rank: 1942
+      stats: [261.7, 75.96, 75.56, 66.93]
+    star_4:
+      rank: 2390
+      stats: [270, 82.25, 83.47, 72.71]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: 363
+    nitro:
+      - 282
+      - 282
+      - 282
+      - 282
+  evo: false
+  bp_patterns:
+    star2: 12
+    star3: 18
+    star4: 28
+    star5: null
+    star6: null
+    unlock: 10
+    exp_star2: 7814
+    exp_star3: 11721
+    exp_star4: 18232
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 6511
+  upg_patterns:
+    stars:
+      star_1: [4, 4, 2, 0, 0, 0, 0]
+      star_2: [7, 6, 4, 0, 0, 0, 0]
+      star_3: [9, 7, 5, 2, 2, 0, 0]
+      star_4: [11, 7, 7, 2, 2, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 2190
+      - 3600
+      - 5700
+      - 8600
+      - 12400
+      - 17500
+      - 24000
+      - 34000
+      - 47500
+      - 66500
+      - 93000
+      - null
+      - null
+    parts_cost:
+      - 10000
+      - 20000
+      - 60000
+  upg_exp:
+    lvl_exp:
+      - 73
+      - 121
+      - 192
+      - 289
+      - 417
+      - 589
+      - 808
+      - 1145
+      - 1600
+      - 2241
+      - 3134
+      - null
+      - null
+    parts_exp:
+      - 263
+      - 1768
+      - 3690

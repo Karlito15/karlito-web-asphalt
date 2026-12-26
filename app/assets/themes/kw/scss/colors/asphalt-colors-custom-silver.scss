@@ -1,0 +1,24 @@
+// Color system
+
+// fusv-disable
+$custom-silver-100: tint-color($custom-silver, 80%) !default;
+$custom-silver-200: tint-color($custom-silver, 60%) !default;
+$custom-silver-300: tint-color($custom-silver, 40%) !default;
+$custom-silver-400: tint-color($custom-silver, 20%) !default;
+$custom-silver-500: $custom-silver !default;
+$custom-silver-600: shade-color($custom-silver, 20%) !default;
+$custom-silver-700: shade-color($custom-silver, 40%) !default;
+$custom-silver-800: shade-color($custom-silver, 60%) !default;
+$custom-silver-900: shade-color($custom-silver, 80%) !default;
+
+$custom-silvers: (
+  "custom-silver-100": $custom-silver-100,
+  "custom-silver-200": $custom-silver-200,
+  "custom-silver-300": $custom-silver-300,
+  "custom-silver-400": $custom-silver-400,
+  "custom-silver-500": $custom-silver-500,
+  "custom-silver-600": $custom-silver-600,
+  "custom-silver-700": $custom-silver-700,
+  "custom-silver-800": $custom-silver-800,
+  "custom-silver-900": $custom-silver-900
+) !default;

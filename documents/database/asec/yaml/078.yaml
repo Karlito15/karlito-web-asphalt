@@ -1,0 +1,115 @@
+-
+  brand: Vencer
+  model: Sarthe
+  car_class: C
+  max_stars: 5
+  stock:
+    rank: 2123
+    stats:
+      - 340
+      - 67.6
+      - 48.14
+      - 29.67
+  no_eip:
+    rank: 3504
+    stats:
+      - 349.5
+      - 73.54
+      - 61.57
+      - 45.31
+  stars:
+    star_1:
+      rank: 2313
+      stats: [341.6, 68.41, 50.01, 31.84]
+    star_2:
+      rank: 2587
+      stats: [343.7, 69.51, 52.51, 35.16]
+    star_3:
+      rank: 2830
+      stats: [345.3, 70.51, 54.78, 37.99]
+    star_4:
+      rank: 3133
+      stats: [346.9, 72.06, 58.29, 40.73]
+    star_5:
+      rank: 3638
+      stats: [350.5, 74.12, 62.87, 46.83]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 157
+    stats:
+      - 1.1
+      - 0.68
+      - 1.54
+      - 1.79
+  speed:
+    air: 479
+    nitro:
+      - 365
+      - 365
+      - 365
+      - 365
+  evo: false
+  bp_patterns:
+    star2: 15
+    star3: 21
+    star4: 28
+    star5: 35
+    star6: null
+    unlock: 35
+    exp_star2: 12873
+    exp_star3: 18023
+    exp_star4: 24030
+    exp_star5: 30038
+    exp_star6: null
+    exp_unlock: 30038
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 0, 0, 0]
+      star_3: [8, 6, 6, 1, 0, 0, 0]
+      star_4: [10, 6, 8, 2, 2, 0, 0]
+      star_5: [12, 9, 9, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7130
+      - 11600
+      - 18600
+      - 27900
+      - 40300
+      - 56500
+      - 79000
+      - 110500
+      - 155000
+      - 216500
+      - 303000
+      - 425000
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 139
+      - 226
+      - 362
+      - 544
+      - 785
+      - 1101
+      - 1540
+      - 2154
+      - 3022
+      - 4221
+      - 5908
+      - 8287
+      - null
+    parts_exp:
+      - 375
+      - 2853
+      - 6432

@@ -1,0 +1,115 @@
+-
+  brand: Toyota
+  model: 'GR Supra 2023'
+  car_class: D
+  max_stars: 4
+  stock:
+    rank: 742
+    stats:
+      - 250
+      - 64.9
+      - 45.09
+      - 32.14
+  no_eip:
+    rank: 2331
+    stats:
+      - 273.8
+      - 78.87
+      - 70.32
+      - 58.07
+  stars:
+    star_1:
+      rank: 1132
+      stats: [256.4, 67.88, 50.46, 38.87]
+    star_2:
+      rank: 1560
+      stats: [262.9, 71.62, 57.22, 45.83]
+    star_3:
+      rank: 1994
+      stats: [269.4, 75.47, 64.16, 52.96]
+    star_4:
+      rank: 2405
+      stats: [274.9, 79.52, 71.49, 59.27]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 4
+      - 21
+    rank: 179
+    stats:
+      - 2.7
+      - 1.58
+      - 2.84
+      - 2.92
+  speed:
+    air: 377
+    nitro:
+      - 295
+      - 295
+      - 295
+      - 295
+  evo: false
+  bp_patterns:
+    star2: 25
+    star3: 35
+    star4: 50
+    star5: null
+    star6: null
+    unlock: 15
+    exp_star2: 8856
+    exp_star3: 12398
+    exp_star4: 17712
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 5313
+  upg_patterns:
+    stars:
+      star_1: [4, 4, 2, 0, 0, 0, 0]
+      star_2: [7, 6, 4, 0, 0, 0, 0]
+      star_3: [9, 7, 5, 2, 2, 0, 0]
+      star_4: [11, 7, 7, 2, 2, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 4370
+      - 7100
+      - 11400
+      - 17100
+      - 24700
+      - 34500
+      - 48500
+      - 68000
+      - 95000
+      - 133000
+      - 186000
+      - null
+      - null
+    parts_cost:
+      - 20000
+      - 40000
+      - 120000
+  upg_exp:
+    lvl_exp:
+      - 73
+      - 119
+      - 191
+      - 287
+      - 414
+      - 579
+      - 814
+      - 1142
+      - 1596
+      - 2234
+      - 3124
+      - null
+      - null
+    parts_exp:
+      - 263
+      - 1768
+      - 3690

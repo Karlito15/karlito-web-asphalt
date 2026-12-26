@@ -1,0 +1,115 @@
+-
+  brand: Acura
+  model: 'NSX GT3 Evo'
+  car_class: C
+  max_stars: 5
+  stock:
+    rank: 2089
+    stats:
+      - 295
+      - 60.85
+      - 63.92
+      - 55.78
+  no_eip:
+    rank: 3451
+    stats:
+      - 312.6
+      - 73.11
+      - 84.17
+      - 72.18
+  stars:
+    star_1:
+      rank: 2278
+      stats: [297.5, 62.56, 66.73, 58.06]
+    star_2:
+      rank: 2556
+      stats: [301.3, 64.86, 70.52, 61.54]
+    star_3:
+      rank: 2797
+      stats: [304.5, 66.95, 73.36, 64.53]
+    star_4:
+      rank: 3077
+      stats: [307.6, 70.13, 79.24, 67.41]
+    star_5:
+      rank: 3585
+      stats: [314.4, 74.29, 86.13, 73.76]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 156
+    stats:
+      - 2
+      - 1.41
+      - 2.32
+      - 1.88
+  speed:
+    air: 442
+    nitro:
+      - 327
+      - 327
+      - 345
+      - 327
+  evo: false
+  bp_patterns:
+    star2: 25
+    star3: 32
+    star4: 36
+    star5: 41
+    star6: null
+    unlock: 0
+    exp_star2: 19916
+    exp_star3: 25493
+    exp_star4: 28680
+    exp_star5: 32663
+    exp_star6: null
+    exp_unlock: 8250
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 0, 0, 0]
+      star_3: [8, 6, 6, 1, 0, 0, 0]
+      star_4: [10, 6, 8, 2, 2, 0, 0]
+      star_5: [12, 9, 9, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7130
+      - 11600
+      - 18600
+      - 27900
+      - 40300
+      - 56500
+      - 79000
+      - 110500
+      - 155000
+      - 216500
+      - 303000
+      - 425000
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 139
+      - 226
+      - 362
+      - 544
+      - 785
+      - 1101
+      - 1540
+      - 2154
+      - 3022
+      - 4221
+      - 5908
+      - 8287
+      - null
+    parts_exp:
+      - 375
+      - 2853
+      - 6432

@@ -1,0 +1,7 @@
+
+<div class="col"{{ attributes }}>
+    <!-- component HTML -->
+    <span class="progress-status{% if this.value() == true %} progress-status--active{% else %} progress-status--inactive{% endif %}">
+        {{ this.label()|default('') }}
+    </span>
+</div>

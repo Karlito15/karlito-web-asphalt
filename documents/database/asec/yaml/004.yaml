@@ -1,0 +1,115 @@
+-
+  brand: Nissan
+  model: 'Leaf Nismo RC'
+  car_class: D
+  max_stars: 3
+  stock:
+    rank: 311
+    stats:
+      - 220
+      - 69.4
+      - 38.17
+      - 48.27
+  no_eip:
+    rank: 1569
+    stats:
+      - 244.5
+      - 78.87
+      - 59.91
+      - 65.03
+  stars:
+    star_1:
+      rank: 761
+      stats: [228.9, 72.78, 45.91, 54.24]
+    star_2:
+      rank: 1179
+      stats: [237.1, 75.92, 53.12, 59.79]
+    star_3:
+      rank: 1569
+      stats: [244.5, 78.87, 59.91, 65.03]
+    star_4:
+      rank: null
+      stats: [null, null, null, null]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: 353
+    nitro:
+      - 255
+      - 255
+      - 277
+      - 255
+  evo: false
+  bp_patterns:
+    star2: 25
+    star3: 55
+    star4: null
+    star5: null
+    star6: null
+    unlock: 15
+    exp_star2: 6473
+    exp_star3: 14242
+    exp_star4: null
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 3884
+  upg_patterns:
+    stars:
+      star_1: [5, 3, 3, 0, 0, null, null]
+      star_2: [8, 4, 4, 0, 0, null, null]
+      star_3: [10, 5, 5, 1, 1, null, null]
+      star_4: [null, null, null, null, null, null, null]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 1150
+      - 1900
+      - 3000
+      - 4500
+      - 6500
+      - 9000
+      - 12500
+      - 18000
+      - 25000
+      - 35000
+      - null
+      - null
+      - null
+    parts_cost:
+      - 10000
+      - 20000
+      - null
+  upg_exp:
+    lvl_exp:
+      - 60
+      - 100
+      - 158
+      - 237
+      - 343
+      - 475
+      - 660
+      - 950
+      - 1320
+      - 1848
+      - null
+      - null
+      - null
+    parts_exp:
+      - 307
+      - 1537
+      - null

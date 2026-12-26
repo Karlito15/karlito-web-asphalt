@@ -1,0 +1,115 @@
+-
+  brand: Audi
+  model: 'R8 Coupe V10 performance quattro'
+  car_class: C
+  max_stars: 5
+  stock:
+    rank: 2141
+    stats:
+      - 331
+      - 72.1
+      - 42.45
+      - 17.35
+  no_eip:
+    rank: 3497
+    stats:
+      - 340.2
+      - 76.55
+      - 62.25
+      - 45.86
+  stars:
+    star_1:
+      rank: 2330
+      stats: [332.4, 72.72, 45.2, 21.31]
+    star_2:
+      rank: 2600
+      stats: [334.4, 73.56, 48.91, 27.34]
+    star_3:
+      rank: 2837
+      stats: [336, 74.32, 52.28, 32.53]
+    star_4:
+      rank: 3134
+      stats: [337.6, 75.48, 57.43, 37.53]
+    star_5:
+      rank: 3627
+      stats: [341.2, 76.99, 64.17, 48.62]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 155
+    stats:
+      - 1.1
+      - 0.51
+      - 2.27
+      - 3.27
+  speed:
+    air: '-'
+    nitro:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  evo: false
+  bp_patterns:
+    star2: 25
+    star3: 30
+    star4: 35
+    star5: 40
+    star6: null
+    unlock: 20
+    exp_star2: 19167
+    exp_star3: 23001
+    exp_star4: 26834
+    exp_star5: 30668
+    exp_star6: null
+    exp_unlock: 15334
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 0, 0, 0]
+      star_3: [8, 6, 6, 1, 0, 0, 0]
+      star_4: [10, 6, 8, 2, 2, 0, 0]
+      star_5: [12, 9, 9, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7130
+      - 11600
+      - 18600
+      - 27900
+      - 40300
+      - 56500
+      - 79000
+      - 110500
+      - 155000
+      - 216500
+      - 303000
+      - 425000
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 139
+      - 226
+      - 362
+      - 544
+      - 785
+      - 1101
+      - 1540
+      - 2154
+      - 3022
+      - 4221
+      - 5908
+      - 8287
+      - null
+    parts_exp:
+      - 375
+      - 2853
+      - 6432

@@ -38,11 +38,21 @@ tasks:
             - "{{.SYMFONY_CONSOLE}} cache:clear"                            # 
         ignore_error: true
         platforms: [windows/amd64]
-    database:
-        desc: "Database Delete, create, load migrations"
+    load-migration:
+        desc: "Delete Database , Create Database, Load migrations"
         cmds:
             - Task Sym:dd
             - Task Sym:dc
             - Task Sym:dmm
         ignore_error: true
+        platforms: [windows/amd64]
+    generate-database:
+        desc: "Delete Database , Create Database, Generate a migration"
+        cmds:
+            - "clear"
+            - Task Dev:cache
+            - Task Sym:dd
+            - Task Sym:dc
+            - Task Sym:dmd
+        ignore_error: false
         platforms: [windows/amd64]

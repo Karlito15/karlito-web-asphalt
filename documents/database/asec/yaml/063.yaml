@@ -1,0 +1,115 @@
+-
+  brand: Acura
+  model: '2017 NSX'
+  car_class: C
+  max_stars: 4
+  stock:
+    rank: 1824
+    stats:
+      - 306
+      - 75.7
+      - 48.17
+      - 36.81
+  no_eip:
+    rank: 3137
+    stats:
+      - 322.7
+      - 83.93
+      - 62.35
+      - 53.86
+  stars:
+    star_1:
+      rank: 2117
+      stats: [310, 77.45, 51.15, 40.8]
+    star_2:
+      rank: 2501
+      stats: [315, 79.81, 55.22, 45.92]
+    star_3:
+      rank: 2884
+      stats: [319.6, 82.34, 59.59, 50.57]
+    star_4:
+      rank: 3199
+      stats: [323.5, 84.32, 63.02, 54.66]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: 432
+    nitro:
+      - 337
+      - 337
+      - 337
+      - 337
+  evo: true
+  bp_patterns:
+    star2: 15
+    star3: 21
+    star4: 32
+    star5: null
+    star6: null
+    unlock: 35
+    exp_star2: 9672
+    exp_star3: 13541
+    exp_star4: 20635
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 22569
+  upg_patterns:
+    stars:
+      star_1: [4, 3, 2, 0, 0, 0, 0]
+      star_2: [7, 5, 5, 1, 0, 0, 0]
+      star_3: [9, 6, 6, 3, 3, 0, 0]
+      star_4: [11, 6, 6, 3, 3, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 2530
+      - 4100
+      - 6600
+      - 9900
+      - 14300
+      - 20000
+      - 28000
+      - 39000
+      - 55000
+      - 77000
+      - 108000
+      - null
+      - null
+    parts_cost:
+      - 15000
+      - 30000
+      - 90000
+  upg_exp:
+    lvl_exp:
+      - 110
+      - 179
+      - 288
+      - 432
+      - 624
+      - 873
+      - 1223
+      - 1704
+      - 2403
+      - 3364
+      - 4719
+      - null
+      - null
+    parts_exp:
+      - 461
+      - 1768
+      - 5535

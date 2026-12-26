@@ -1,0 +1,55 @@
+
+    <!--begin::Footer-->
+    <footer class="app-footer container-fluid row row-cols-1 row-cols-sm-2 row-cols-md-6 py-3 my-0 border-top">
+		<div class="col">
+            <a href="{{ path('app.dashboard.index') }}" class="d-flex align-items-center justify-content-center mb-1 text-decoration-none" aria-label="{{ metas.title }}">
+                <img src="{{ asset('images/logo-orange-x64.png') }}" class="img-thumbnail" alt="Logo">
+            </a>
+			<p class="text-body-secondary text-center poppins-regular">&copy; 2020 - {{ "now"|date("Y") }}&nbsp;</p>
+		</div>
+		<div class="col">
+			<h5 class="poppins-semibold">{{ 'text.dashboard'|trans }}</h5>
+			<ul class="nav flex-column poppins-regular">
+				<li class="nav-item mb-1"><a href="{{ path('app.dashboard.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.dashboard'|trans }}</a></li>
+			</ul>
+		</div>
+		<div class="col">
+			<h5 class="poppins-semibold">{{ 'text.app'|trans|plural }}</h5>
+			<ul class="nav flex-column poppins-regular">
+				<li class="nav-item mb-1"><a href="{{ path('app.events.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.event'|trans }}</a></li>
+				<li class="nav-item mb-1"><a href="{{ path('app.garage.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.garage'|trans }}</a></li>
+				<li class="nav-item mb-1"><a href="{{ path('app.inventories.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.inventory'|trans }}</a></li>
+				<li class="nav-item mb-1"><a href="{{ path('app.missions.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.mission'|trans }}</a></li>
+				<li class="nav-item mb-1"><a href="{{ path('app.races.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.race'|trans|plural }}</a></li>
+			</ul>
+        </div>
+		<div class="col">
+			<h5 class="poppins-semibold">{{ 'text.back-office'|trans }} {{ 'text.race'|trans|plural }}</h5>
+			<ul class="nav flex-column poppins-regular">
+				<li class="nav-item mb-1"><a href="{{ path('back.races.mode.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.mode'|trans|plural }}</a></li>
+				<li class="nav-item mb-1"><a href="{{ path('back.races.region.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.region'|trans|plural }}</a></li>
+				<li class="nav-item mb-1"><a href="{{ path('back.races.season.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.season'|trans|plural }}</a></li>
+				<li class="nav-item mb-1"><a href="{{ path('back.races.time.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.time'|trans|plural }}</a></li>
+				<li class="nav-item mb-1"><a href="{{ path('back.races.track.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.track'|trans|plural }}</a></li>
+			</ul>
+		</div>
+		<div class="col">
+			<h5 class="poppins-semibold">{{ 'text.back-office'|trans }} {{ 'text.pattern'|trans|plural }}</h5>
+			<ul class="nav flex-column poppins-regular">
+				<li class="nav-item mb-1"><a href="{{ path('back.patterns.blueprint.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.blueprint'|trans|plural }}</a></li>
+				<li class="nav-item mb-1"><a href="{{ path('back.patterns.cost.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.cost'|trans|plural }}</a></li>
+				<li class="nav-item mb-1"><a href="{{ path('back.patterns.upgrade.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.upgrade'|trans|plural }}</a></li>
+			</ul>
+		</div>
+		<div class="col">
+			<h5 class="poppins-semibold">{{ 'text.back-office'|trans }} {{ 'text.setting'|trans|plural }}</h5>
+			<ul class="nav flex-column poppins-regular">
+				<li class="nav-item mb-1"><a href="{{ path('back.settings.brand.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.brand'|trans|plural }}</a></li>
+				<li class="nav-item mb-1"><a href="{{ path('back.settings.task.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.task'|trans|plural }}</a></li>
+				<li class="nav-item mb-1"><a href="{{ path('back.settings.type.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.type'|trans|plural }}</a></li>
+			</ul>
+		</div>
+{#				<li class="nav-item mb-1"><a href="{{ path('app.dashboard.index') }}" class="nav-link p-0 text-body-secondary">{{ 'text.back-office'|trans }}</a></li>#}
+
+    </footer>
+    <!--::end::Footer-->

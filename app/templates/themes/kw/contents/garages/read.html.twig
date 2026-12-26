@@ -1,0 +1,142 @@
+{% extends '@App/themes/kw/bases/full.html.twig' %}
+
+{% block content %}
+
+{% from "@App/themes/kw/contents/garages/_macros.html.twig" import BackgroundColor, TextColor %}
+{% set BackgroundColor, TextColor = BackgroundColor(entity.status)|u.toString|trim, TextColor(entity.status)|u.toString|trim %}
+
+{# GARAGE #}
+{#    {% include('@App/themes/kw/contents/garages/read/garage.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}#}
+{# RANKS #}
+{#    {% include('@App/themes/kw/contents/garages/read/rank.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}#}
+{# BLUEPRINTS #}
+{#    {% include('@App/themes/kw/contents/garages/read/blueprint.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}#}
+{# STATUS #}
+{#    {% include('@App/themes/kw/contents/garages/read/status.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}#}
+{# STATS #}
+{#    {% include('@App/themes/kw/contents/garages/read/stat.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}#}
+{# UPGRADES #}
+{#    {% include('@App/themes/kw/contents/garages/read/upgrade.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}#}
+{# BALANCES #}
+{#    {% include('@App/themes/kw/contents/garages/read/balance.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}#}
+<section class="{{ BackgroundColor }} mt-3">
+    <header class="text-end pt-3 px-3">
+        <h3>
+            {{ 'text.garage'|trans|plural|upper }}&nbsp;<i class="fa-solid fa-gear"></i>
+        </h3>
+    </header>
+    <main class="container-fluid">
+        <table class="table table-bordered table-hover">
+            <tr>
+                <td style="width: 25%">Stars</td>
+                <td style="width: 25%">{{ entity.stars }}</td>
+                <td style="width: 25%">Is Need Key</td>
+                <td style="width: 25%">{{ entity.status.isNeedKey ? 'Yes' : 'No' }}</td>
+            </tr>
+            <tr>
+                <td style="width: 25%">Class</td>
+                <td style="width: 25%">{{ entity.class.value }}</td>
+                <td style="width: 25%">is Unblock</td>
+                <td style="width: 25%">{{ entity.status.isUnblock ? 'Yes' : 'No' }}</td>
+            </tr>
+            <tr>
+                <td style="width: 25%">Game Update</td>
+                <td style="width: 25%">{{ entity.gameUpdate }}</td>
+                <td style="width: 25%">is Gold</td>
+                <td style="width: 25%">{{ entity.status.isGold ? 'Yes' : 'No' }}</td>
+            </tr>
+            <tr>
+                <td style="width: 25%">Gauntlet</td>
+                <td style="width: 25%">{{ entity.gauntletRate.division }}</td>
+                <td style="width: 25%">is Evo</td>
+                <td style="width: 25%">{{ entity.status.isEvo ? 'Yes' : 'No' }}</td>
+            </tr>
+            <tr>
+                <td style="width: 25%">Evo Number</td>
+                <td style="width: 25%">{{ entity.evo }} / 24</td>
+                <td style="width: 25%">is Event Class</td>
+                <td style="width: 25%">{{ entity.status.isEventClass ? 'Yes' : 'No' }}</td>
+            </tr>
+            <tr>
+                <td style="width: 25%">Order By Class</td>
+                <td style="width: 25%">{{ entity.orderCar }} / XX</td>
+                <td style="width: 25%">is To Upgrade</td>
+                <td style="width: 25%">{{ entity.status.isToUpgrade ? 'Yes' : 'No' }}</td>
+            </tr>
+            <tr>
+                <td style="width: 25%">Order By Stat</td>
+                <td style="width: 25%">{{ entity.orderStat }} /XX</td>
+                <td style="width: 25%">is Archived</td>
+                <td style="width: 25%">{{ entity.status.isArchived ? 'Yes' : 'No' }}</td>
+            </tr>
+        </table>
+    </main>
+</section>
+<section class="{{ BackgroundColor }} mt-3">
+    <header class="text-end pt-3 px-3">
+        <h3>
+            {{ 'text.blueprint'|trans|plural|upper }}&nbsp;<i class="fa-solid fa-gear"></i>
+        </h3>
+    </header>
+    <main class="container-fluid">
+        <table class="table table-bordered">
+            <tr class="text-center">
+                <td colspan="2" class="text-warning" style="width: 15%"><i class="{{ icons.star.full }}"></i></td>
+                <td colspan="2" class="text-warning" style="width: 15%">{% for i in 1..2 %}<i class="{{ icons.star.full }}"></i>{% endfor  %}</td>
+                <td colspan="2" class="text-warning" style="width: 15%">{% for i in 1..3 %}<i class="{{ icons.star.full }}"></i>{% endfor  %}</td>
+                <td colspan="2" class="text-warning" style="width: 15%">{% for i in 1..4 %}<i class="{{ icons.star.full }}"></i>{% endfor  %}</td>
+                <td colspan="2" class="text-warning" style="width: 15%">{% for i in 1..5 %}<i class="{{ icons.star.full }}"></i>{% endfor  %}</td>
+                <td colspan="2" class="text-warning" style="width: 15%">{% for i in 1..6 %}<i class="{{ icons.star.full }}"></i>{% endfor  %}</td>
+                <td colspan="2" class="text-warning" style="width: 10%">Total</td>
+            </tr>
+            <tr class="text-center fw-bolder fs-2">
+                <td>&nbsp;{{ entity.blueprint.star1 }}&nbsp;</td>
+                <td>&nbsp;{{ entity.patternBlueprint.star1 }}&nbsp;</td>
+                <td>&nbsp;{{ entity.blueprint.star2 }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.patternBlueprint.star2) }}&nbsp;</td>
+                <td>&nbsp;{{ entity.blueprint.star3 }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.patternBlueprint.star3) }}&nbsp;</td>
+                <td>&nbsp;{{ entity.blueprint.star4 }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.patternBlueprint.star4) }}&nbsp;</td>
+                <td>&nbsp;{{ entity.blueprint.star5 }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.patternBlueprint.star5) }}&nbsp;</td>
+                <td>&nbsp;{{ entity.blueprint.star6 }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.patternBlueprint.star6) }}&nbsp;</td>
+                <td>&nbsp;{{ entity.blueprint.total }}&nbsp;</td>
+                <td>&nbsp;{{ entity.patternBlueprint.total }}&nbsp;</td>
+            </tr>
+            <tr class="text-center fw-bolder fs-2">
+                <td>&nbsp;{{ entity.blueprint.star1 }}&nbsp;</td>
+                <td>&nbsp;{{ entity.patternBlueprint.star1 }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.blueprint.star1+entity.blueprint.star2) }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.patternBlueprint.star1+entity.patternBlueprint.star2) }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.blueprint.star1+entity.blueprint.star2+entity.blueprint.star3) }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.patternBlueprint.star1+entity.patternBlueprint.star2+entity.patternBlueprint.star3) }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.blueprint.star1+entity.blueprint.star2+entity.blueprint.star3+entity.blueprint.star4) }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.patternBlueprint.star1+entity.patternBlueprint.star2+entity.patternBlueprint.star3+entity.patternBlueprint.star4) }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.blueprint.star1+entity.blueprint.star2+entity.blueprint.star3+entity.blueprint.star4+entity.blueprint.star5) }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.patternBlueprint.star1+entity.patternBlueprint.star2+entity.patternBlueprint.star3+entity.patternBlueprint.star4+entity.patternBlueprint.star5) }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.blueprint.star1+entity.blueprint.star2+entity.blueprint.star3+entity.blueprint.star4+entity.blueprint.star5+entity.blueprint.star6) }}&nbsp;</td>
+                <td>&nbsp;{{ (entity.patternBlueprint.star1+entity.patternBlueprint.star2+entity.patternBlueprint.star3+entity.patternBlueprint.star4+entity.patternBlueprint.star5+entity.patternBlueprint.star6) }}&nbsp;</td>
+                <td>&nbsp;{{ entity.blueprint.total }}&nbsp;</td>
+                <td>&nbsp;{{ entity.patternBlueprint.total }}&nbsp;</td>
+            </tr>
+        </table>
+    </main>
+</section>
+<div class="card-footer mt-5">
+    <a class="w-100 btn btn-lg btn-outline-warning" href="{{ path(index) }}">{{ 'btn.back'|trans }}</a>
+</div>
+{% endblock %}
+
+{% block body %} class="layout-fixed collapsed"{% endblock %}
+
+{% block javascripts %}
+    {{ parent() }}
+    <script src="{{ asset('libraries/clipboard.js/2.0.11/clipboard.min.js') }}"></script>
+    <script async defer>
+    document.addEventListener('DOMContentLoaded', function() {
+        var clipboard = new ClipboardJS('.btn-copy');
+    });
+    </script>
+{% endblock %}

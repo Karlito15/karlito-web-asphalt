@@ -1,0 +1,35 @@
+{% extends '@App/base.html.twig' %}
+
+{% block header %}
+    {% include '@App/themes/kw/partials/header.html.twig' %}
+{% endblock %}
+
+{% block sidebar %}
+    {% include '@App/themes/kw/partials/sidebar.html.twig' %}
+{% endblock %}
+
+{% block container %}
+
+    {#begin::breadcrumb#}
+{#    {% block breadcrumb %}#}
+{#        {% include '@App/themes/kw/partials/breadcrumb.html.twig' %}#}
+{#    {% endblock %}#}
+    {#::end::breadcrumb#}
+
+    {#begin::content#}
+    <main class="app-main container-fluid">
+
+    {#Begin::notification#}
+    {% block notification %}
+        {% include '@App/themes/kw/partials/notification.html.twig' %}
+    {% endblock %}
+    {#::End::notification#}
+
+    {% block content %}{% endblock %}
+    </main>
+    {#::end::content#}
+{% endblock %}
+
+{% block footer %}
+    {% include '@App/themes/kw/partials/footer.html.twig' %}
+{% endblock %}

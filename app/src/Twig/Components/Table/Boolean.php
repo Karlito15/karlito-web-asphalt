@@ -9,11 +9,16 @@ use Symfony\UX\TwigComponent\Attribute\{AsTwigComponent, PreMount};
 
 #[AsTwigComponent(
     name: 'TableBoolean',
-    template: '@App/themes/gian/components/table/boolean.html.twig',
+    template: '@App/themes/kw/components/table/boolean.html.twig',
 )]
 final class Boolean
 {
     private bool $value = false;
+
+    public function isValue(): bool
+    {
+        return $this->value;
+    }
 
     /**
      * @param array $data

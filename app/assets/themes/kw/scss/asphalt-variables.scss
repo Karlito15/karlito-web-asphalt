@@ -1,0 +1,21 @@
+// Typography
+$font-family-sans-serif: "Poppins", sans-serif;
+$font-family-monospace: "Fira Code", monospace;
+
+// Buttons
+$btn-font-family: $font-family-monospace;
+$btn-font-weight: 300;
+//$input-btn-padding-y: .375rem !default;
+//$input-btn-padding-x: .75rem !default;
+$btn-padding-y: .175rem;
+$btn-padding-x: .35rem;
+
+// Border-Radius-variables
+$border-radius: .375rem !default;
+
+// Links
+$link-decoration: none !default;
+
+// Grid columns
+$grid-columns: 12 !default;
+$grid-row-columns: 6 !default;

@@ -1,0 +1,115 @@
+-
+  brand: 'Aston Martin'
+  model: Vulcan
+  car_class: A
+  max_stars: 4
+  stock:
+    rank: 1970
+    stats:
+      - 328
+      - 73
+      - 39.63
+      - 50.33
+  no_eip:
+    rank: 2918
+    stats:
+      - 342.1
+      - 78.2
+      - 47.08
+      - 63.51
+  stars:
+    star_1:
+      rank: 2205
+      stats: [331.5, 74.3, 41.49, 53.61]
+    star_2:
+      rank: 2452
+      stats: [335.1, 75.67, 43.44, 57.07]
+    star_3:
+      rank: 2738
+      stats: [339.2, 77.29, 45.75, 60.85]
+    star_4:
+      rank: 3012
+      stats: [343.5, 78.7, 47.8, 64.79]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 16
+      - 85
+    rank: 110
+    stats:
+      - 1.6
+      - 0.6
+      - 0.86
+      - 1.53
+  speed:
+    air: 467
+    nitro:
+      - 357
+      - 357
+      - 357
+      - 357
+  evo: false
+  bp_patterns:
+    star2: 21
+    star3: 28
+    star4: 42
+    star5: null
+    star6: null
+    unlock: 45
+    exp_star2: 17093
+    exp_star3: 22791
+    exp_star4: 34186
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 36628
+  upg_patterns:
+    stars:
+      star_1: [4, 4, 4, 0, 0, 0, 0]
+      star_2: [7, 5, 5, 1, 1, 0, 0]
+      star_3: [9, 5, 5, 3, 5, 1, 0]
+      star_4: [11, 5, 5, 5, 5, 2, 2]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 3220
+      - 5300
+      - 8400
+      - 12600
+      - 18200
+      - 25500
+      - 35500
+      - 50000
+      - 70000
+      - 98000
+      - 137000
+      - null
+      - null
+    parts_cost:
+      - 25000
+      - 50000
+      - 150000
+  upg_exp:
+    lvl_exp:
+      - 184
+      - 303
+      - 480
+      - 720
+      - 1041
+      - 1458
+      - 2030
+      - 2860
+      - 4004
+      - 5605
+      - 7836
+      - null
+      - null
+    parts_exp:
+      - 922
+      - 1768
+      - 4612

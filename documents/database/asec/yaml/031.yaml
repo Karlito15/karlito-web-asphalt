@@ -1,0 +1,115 @@
+-
+  brand: TVR
+  model: Griffith
+  car_class: D
+  max_stars: 4
+  stock:
+    rank: 1307
+    stats:
+      - 322
+      - 64
+      - 39.11
+      - 17.02
+  no_eip:
+    rank: 2688
+    stats:
+      - 338
+      - 69.05
+      - 46.95
+      - 36.58
+  stars:
+    star_1:
+      rank: 1630
+      stats: [326.3, 65.08, 40.8, 22.11]
+    star_2:
+      rank: 2001
+      stats: [330.7, 66.43, 42.9, 27.35]
+    star_3:
+      rank: 2381
+      stats: [335.1, 67.83, 45.05, 32.73]
+    star_4:
+      rank: 2751
+      stats: [338.7, 69.28, 47.31, 37.49]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 4
+      - 21
+    rank: 156
+    stats:
+      - 1.8
+      - 0.57
+      - 0.88
+      - 2.2
+  speed:
+    air: 458
+    nitro:
+      - 352
+      - 352
+      - 352
+      - 352
+  evo: false
+  bp_patterns:
+    star2: 23
+    star3: 33
+    star4: 42
+    star5: null
+    star6: null
+    unlock: 30
+    exp_star2: 7956
+    exp_star3: 11415
+    exp_star4: 14529
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 10378
+  upg_patterns:
+    stars:
+      star_1: [4, 4, 2, 0, 0, 0, 0]
+      star_2: [7, 6, 4, 0, 0, 0, 0]
+      star_3: [9, 7, 5, 2, 2, 0, 0]
+      star_4: [11, 7, 7, 2, 2, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 4370
+      - 7100
+      - 11400
+      - 17100
+      - 24700
+      - 34500
+      - 48500
+      - 68000
+      - 95000
+      - 133000
+      - 186000
+      - null
+      - null
+    parts_cost:
+      - 20000
+      - 40000
+      - 120000
+  upg_exp:
+    lvl_exp:
+      - 73
+      - 119
+      - 191
+      - 287
+      - 414
+      - 579
+      - 814
+      - 1142
+      - 1596
+      - 2234
+      - 3124
+      - null
+      - null
+    parts_exp:
+      - 263
+      - 1768
+      - 3690

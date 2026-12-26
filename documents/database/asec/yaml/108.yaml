@@ -1,0 +1,115 @@
+-
+  brand: Ford
+  model: 'Mustang RTR Spec 5 10th Anniv.'
+  car_class: B
+  max_stars: 4
+  stock:
+    rank: 1840
+    stats:
+      - 322
+      - 67.6
+      - 39.11
+      - 63.13
+  no_eip:
+    rank: 2919
+    stats:
+      - 334
+      - 74.93
+      - 46.19
+      - 72.86
+  stars:
+    star_1:
+      rank: 2059
+      stats: [324.5, 69.08, 40.53, 65.11]
+    star_2:
+      rank: 2398
+      stats: [328.2, 71.39, 42.74, 68.18]
+    star_3:
+      rank: 2731
+      stats: [331.9, 73.61, 44.89, 71.25]
+    star_4:
+      rank: 3025
+      stats: [335.2, 75.65, 46.89, 73.82]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 12
+      - 64
+    rank: 140
+    stats:
+      - 1.6
+      - 0.95
+      - 0.92
+      - 1.26
+  speed:
+    air: 452
+    nitro:
+      - 349
+      - 349
+      - 349
+      - 349
+  evo: false
+  bp_patterns:
+    star2: 35
+    star3: 44
+    star4: 54
+    star5: null
+    star6: null
+    unlock: 55
+    exp_star2: 16487
+    exp_star3: 20726
+    exp_star4: 25437
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 25908
+  upg_patterns:
+    stars:
+      star_1: [4, 2, 2, 0, 0, 0, 0]
+      star_2: [7, 5, 5, 1, 1, 0, 0]
+      star_3: [9, 6, 6, 3, 4, 1, 0]
+      star_4: [11, 6, 6, 4, 4, 2, 2]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 5750
+      - 9400
+      - 15000
+      - 22500
+      - 32500
+      - 45500
+      - 63500
+      - 89000
+      - 125000
+      - 175000
+      - 245000
+      - null
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 147
+      - 240
+      - 384
+      - 576
+      - 832
+      - 1164
+      - 1625
+      - 2278
+      - 3200
+      - 4480
+      - 6272
+      - null
+      - null
+    parts_exp:
+      - 615
+      - 1768
+      - 3690

@@ -1,0 +1,115 @@
+-
+  brand: Honda
+  model: 'Civic Type-R'
+  car_class: D
+  max_stars: 4
+  stock:
+    rank: 1243
+    stats:
+      - 271
+      - 72.1
+      - 41.15
+      - 36.45
+  no_eip:
+    rank: 2634
+    stats:
+      - 284.7
+      - 81.65
+      - 67.2
+      - 61.39
+  stars:
+    star_1:
+      rank: 1578
+      stats: [274.6, 74.15, 46.71, 42.93]
+    star_2:
+      rank: 1951
+      stats: [278.2, 76.71, 53.7, 49.63]
+    star_3:
+      rank: 2334
+      stats: [282, 79.33, 60.87, 56.5]
+    star_4:
+      rank: 2698
+      stats: [285.3, 82.09, 68.41, 62.55]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 4
+      - 21
+    rank: 157
+    stats:
+      - 1.5
+      - 1.08
+      - 2.94
+      - 2.81
+  speed:
+    air: 381
+    nitro:
+      - 297
+      - 297
+      - 297
+      - 297
+  evo: false
+  bp_patterns:
+    star2: 23
+    star3: 33
+    star4: 42
+    star5: null
+    star6: null
+    unlock: 30
+    exp_star2: 7956
+    exp_star3: 11415
+    exp_star4: 14529
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 10378
+  upg_patterns:
+    stars:
+      star_1: [4, 4, 2, 0, 0, 0, 0]
+      star_2: [7, 6, 4, 0, 0, 0, 0]
+      star_3: [9, 7, 5, 2, 2, 0, 0]
+      star_4: [11, 7, 7, 2, 2, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 4370
+      - 7100
+      - 11400
+      - 17100
+      - 24700
+      - 34500
+      - 48500
+      - 68000
+      - 95000
+      - 133000
+      - 186000
+      - null
+      - null
+    parts_cost:
+      - 20000
+      - 40000
+      - 120000
+  upg_exp:
+    lvl_exp:
+      - 73
+      - 119
+      - 191
+      - 287
+      - 414
+      - 579
+      - 814
+      - 1142
+      - 1596
+      - 2234
+      - 3124
+      - null
+      - null
+    parts_exp:
+      - 263
+      - 1768
+      - 3690

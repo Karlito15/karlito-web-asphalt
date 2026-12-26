@@ -1,0 +1,115 @@
+-
+  brand: Lamborghini
+  model: 'Aventador J'
+  car_class: A
+  max_stars: 5
+  stock:
+    rank: 2804
+    stats:
+      - 350
+      - 73
+      - 49.16
+      - 62.92
+  no_eip:
+    rank: 3956
+    stats:
+      - 362
+      - 78.9
+      - 69.89
+      - 75.85
+  stars:
+    star_1:
+      rank: 2957
+      stats: [351.8, 73.7, 51.62, 64.81]
+    star_2:
+      rank: 3166
+      stats: [354.1, 74.69, 55.1, 67.32]
+    star_3:
+      rank: 3417
+      stats: [356, 76.33, 60.9, 69.42]
+    star_4:
+      rank: 3760
+      stats: [359.9, 77.94, 66.51, 73.58]
+    star_5:
+      rank: 4133
+      stats: [363.8, 79.83, 73.1, 77.86]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 16
+      - 85
+    rank: 159
+    stats:
+      - 1.6
+      - 0.82
+      - 2.87
+      - 1.79
+  speed:
+    air: 502
+    nitro:
+      - 378
+      - 378
+      - 378
+      - 378
+  evo: false
+  bp_patterns:
+    star2: 23
+    star3: 27
+    star4: 36
+    star5: 51
+    star6: null
+    unlock: 50
+    exp_star2: 21860
+    exp_star3: 25662
+    exp_star4: 34216
+    exp_star5: 48473
+    exp_star6: null
+    exp_unlock: 47522
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 1, 0, 0, 0, 0]
+      star_2: [6, 4, 2, 0, 0, 0, 0]
+      star_3: [8, 4, 5, 1, 2, 0, 0]
+      star_4: [10, 5, 5, 5, 4, 0, 1]
+      star_5: [12, 6, 6, 5, 5, 3, 3]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 9550
+      - 15600
+      - 24900
+      - 37400
+      - 54000
+      - 75500
+      - 105500
+      - 148000
+      - 207500
+      - 290000
+      - 406000
+      - 569000
+      - null
+    parts_cost:
+      - 60000
+      - 120000
+      - 360000
+  upg_exp:
+    lvl_exp:
+      - 214
+      - 351
+      - 560
+      - 841
+      - 1215
+      - 1698
+      - 2373
+      - 3330
+      - 4668
+      - 6525
+      - 9135
+      - 12802
+      - null
+    parts_exp:
+      - 871
+      - 3528
+      - 6534

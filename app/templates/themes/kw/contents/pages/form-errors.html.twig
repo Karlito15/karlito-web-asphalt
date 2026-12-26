@@ -1,0 +1,14 @@
+
+{# Errors #}
+
+{%- block form_errors -%}
+    {%- if errors|length > 0 -%}
+        {%- for error in errors -%}
+            <div
+                class="{% if form is not rootform %}invalid-feedback{% else %}alert alert-danger p-2 mb-2{% endif %} d-block"
+                id="{{ id ~ '_error---' ~ loop.index }}">
+                {{ error.message }}
+            </div>
+        {%- endfor -%}
+    {%- endif %}
+{%- endblock form_errors %}

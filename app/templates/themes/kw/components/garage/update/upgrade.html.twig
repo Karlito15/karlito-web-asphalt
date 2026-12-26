@@ -1,0 +1,32 @@
+
+{% if this.title() == 'text.common' %}
+    {% set bgColor = '#007dff' %}
+{% elseif this.title() == 'text.rare' %}
+    {% set bgColor = '#a34fff' %}
+{% elseif this.title() == 'text.epic' %}
+    {% set bgColor = '#e3771c' %}
+{% else %}
+    {% set bgColor = '#808080' %}
+{% endif %}
+<article class="box"{# attributes #}>
+    <!-- component html -->
+    {# header #}
+    <div class="box-header text-center">
+        {{ form_label(formulaire) }}
+    </div>
+    {# body #}
+    <div class="box-body px-5">
+        <div class="input-group">
+            {{ form_widget(formulaire) }}
+            <label for="{{ formulaire.vars.id }}" class="d-none">&nbsp;</label>
+            <label for="{{ formulaire.vars.id ~ '_target' }}" class="d-none"></label>
+            <input type="text" id="{{ formulaire.vars.id ~ '_target' }}" class="form-control fira-code-regular py-1 fs-4 text-center text-success" value="{{ this.target() }}" readonly disabled /><!-- box--emeraude-->
+        </div>
+    </div>
+    {# footer #}
+    <div class="box-footer d-block">
+        <div class="progress" role="progressbar" aria-label="" aria-valuenow="{{ this.percent() }}" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar progress-bar-striped text-dark fira-code-regular" style="background-color: {{ bgColor }}; width: {{ this.percent() }}%">{{ this.percent() }}%</div>
+        </div>
+    </div>
+</article>

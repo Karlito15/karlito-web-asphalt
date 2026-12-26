@@ -1,0 +1,115 @@
+-
+  brand: Dodge
+  model: 'Challenger SRT8'
+  car_class: C
+  max_stars: 3
+  stock:
+    rank: 799
+    stats:
+      - 292
+      - 64
+      - 26.45
+      - 23.08
+  no_eip:
+    rank: 1647
+    stats:
+      - 307.8
+      - 71.56
+      - 39.23
+      - 45.19
+  stars:
+    star_1:
+      rank: 1079
+      stats: [297.5, 66.4, 30.51, 30.72]
+    star_2:
+      rank: 1425
+      stats: [303.7, 69.58, 35.89, 39.53]
+    star_3:
+      rank: 1687
+      stats: [308.6, 71.92, 39.84, 46.24]
+    star_4:
+      rank: null
+      stats: [null, null, null, null]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: 410
+    nitro:
+      - 321
+      - 321
+      - 321
+      - 321
+  evo: false
+  bp_patterns:
+    star2: 20
+    star3: 50
+    star4: null
+    star5: null
+    star6: null
+    unlock: 15
+    exp_star2: 7597
+    exp_star3: 18992
+    exp_star4: null
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 5697
+  upg_patterns:
+    stars:
+      star_1: [5, 2, 1, 0, 0, 0, 0]
+      star_2: [8, 4, 4, 1, 1, 0, 0]
+      star_3: [10, 4, 4, 1, 1, 1, 1]
+      star_4: [null, null, null, null, null, null, null]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 1500
+      - 2400
+      - 3900
+      - 5900
+      - 8500
+      - 12000
+      - 16500
+      - 23000
+      - 32500
+      - 45500
+      - null
+      - null
+      - null
+    parts_cost:
+      - 10000
+      - 20000
+      - 60000
+  upg_exp:
+    lvl_exp:
+      - 79
+      - 127
+      - 207
+      - 313
+      - 452
+      - 638
+      - 877
+      - 1223
+      - 1729
+      - 2420
+      - null
+      - null
+      - null
+    parts_exp:
+      - 461
+      - 2306
+      - 2767

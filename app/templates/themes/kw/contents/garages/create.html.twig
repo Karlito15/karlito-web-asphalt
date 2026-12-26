@@ -1,0 +1,55 @@
+{% extends '@App/themes/kw/bases/full.html.twig' %}
+
+{% block content %}
+{{ form_start(form) }}
+<div class="card my-2">
+    <div class="card-header">
+        <div class="text-end mx-auto">
+            <a class="btn btn-outline-light text-uppercase btn-lg fw-bolder" href="{{ path('app.garage.create') }}">{{ 'text.garage.create'|trans }}</a>
+        </div>
+    </div>
+    <div class="card-body">
+        <div class="row row-cols-lg-3">
+            <div class="col">
+                <div class="form-floating border border-white border-opacity-25 rounded-3">
+                    {{ form_widget(form.settingBrand) }}
+                    {{ form_label(form.settingBrand) }}
+                </div>
+            </div>
+            <div class="col">
+                <div class="form-floating border border-white border-opacity-25 rounded-3">
+                    {{ form_widget(form.class) }}
+                    {{ form_label(form.class) }}
+                </div>
+            </div>
+            <div class="col">
+                <div class="form-floating border border-white border-opacity-25 rounded-3">
+                    {{ form_widget(form.stars) }}
+                    {{ form_label(form.stars) }}
+                </div>
+            </div>
+        </div>
+        <div class="my-3">&nbsp;</div>
+        <div class="row row-cols-lg-2 mt-3">
+            <div class="col">
+                <div class="form-floating border border-white border-opacity-25 rounded-3">
+                    {{ form_widget(form.model) }}
+                    {{ form_label(form.model) }}
+                </div>
+            </div>
+            <div class="col">
+                <div class="form-floating border border-white border-opacity-25 rounded-3">
+                    {{ form_widget(form.gameUpdate, {'attr': {'value': game_update_last}}) }}
+                    {{ form_label(form.gameUpdate) }}
+                </div>
+            </div>
+        </div>
+        {{ form_rest(form) }}
+    </div>
+    <div class="card-footer">
+        {# BUTTONS #}
+        {% include('@App/themes/kw/contents/garages/_button.html.twig') %}
+    </div>
+</div>
+{{ form_end(form) }}
+{% endblock %}

@@ -1,0 +1,115 @@
+Category;Label;Filter;Position;Value;Active
+money;Credits;-;1;115000000;1
+money;Credits;-;1;115000000;1
+money;Tokens;-;2;108500;1
+money;Tokens;-;2;108500;1
+money;Epics;-;3;91800;1
+money;Epics;-;3;91800;1
+money;Overlocks;-;4;894;1
+money;Overlocks;-;4;894;1
+money;Seasons;-;5;0;
+money;Seasons;-;5;0;
+money;Gauntlet;-;6;19500;1
+money;Gauntlet;-;6;19500;1
+money;Style;-;7;4;1
+money;Style;-;7;4;1
+money;VIP;-;8;5;1
+money;VIP;-;8;5;1
+joker;"Joker S 5";S;11;5;1
+joker;"Joker S 5";S;11;5;1
+joker;"Joker S 4";S;12;3;1
+joker;"Joker S 4";S;12;3;1
+joker;"Joker S 3";S;13;0;1
+joker;"Joker S 3";S;13;0;1
+joker;"Joker S 2";S;14;7;1
+joker;"Joker S 2";S;14;7;1
+joker;"Joker S 1";S;15;20;1
+joker;"Joker S 1";S;15;20;1
+joker;"Joker A 5";A;21;3;1
+joker;"Joker A 5";A;21;3;1
+joker;"Joker A 4";A;22;0;1
+joker;"Joker A 4";A;22;0;1
+joker;"Joker A 3";A;23;0;1
+joker;"Joker A 3";A;23;0;1
+joker;"Joker A 2";A;24;1;1
+joker;"Joker A 2";A;24;1;1
+joker;"Joker A 1";A;25;1;1
+joker;"Joker A 1";A;25;1;1
+joker;"Joker B 5";B;31;6;1
+joker;"Joker B 5";B;31;6;1
+joker;"Joker B 4";B;32;3;1
+joker;"Joker B 4";B;32;3;1
+joker;"Joker B 3";B;33;0;1
+joker;"Joker B 3";B;33;0;1
+joker;"Joker B 2";B;34;8;1
+joker;"Joker B 2";B;34;8;1
+joker;"Joker B 1";B;35;5;1
+joker;"Joker B 1";B;35;5;1
+joker;"Joker C 5";C;41;0;1
+joker;"Joker C 5";C;41;0;1
+joker;"Joker C 4";C;42;5;1
+joker;"Joker C 4";C;42;5;1
+joker;"Joker C 3";C;43;8;1
+joker;"Joker C 3";C;43;8;1
+joker;"Joker C 2";C;44;4;1
+joker;"Joker C 2";C;44;4;1
+joker;"Joker C 1";C;45;1;1
+joker;"Joker C 1";C;45;1;1
+joker;"Joker D 5";D;51;0;1
+joker;"Joker D 5";D;51;0;1
+joker;"Joker D 4";D;52;8;1
+joker;"Joker D 4";D;52;8;1
+joker;"Joker D 3";D;53;0;1
+joker;"Joker D 3";D;53;0;1
+joker;"Joker D 2";D;54;10;1
+joker;"Joker D 2";D;54;10;1
+joker;"Joker D 1";D;55;10;1
+joker;"Joker D 1";D;55;10;1
+rare;Speed;A;61;199;1
+rare;Speed;A;61;199;1
+rare;Speed;B;62;173;1
+rare;Speed;B;62;173;1
+rare;Speed;C;63;112;1
+rare;Speed;C;63;112;1
+rare;Speed;D;64;91;1
+rare;Speed;D;64;91;1
+rare;Speed;S;65;352;1
+rare;Speed;S;65;352;1
+rare;Acceleration;A;71;193;1
+rare;Acceleration;A;71;193;1
+rare;Acceleration;B;72;148;1
+rare;Acceleration;B;72;148;1
+rare;Acceleration;C;73;102;1
+rare;Acceleration;C;73;102;1
+rare;Acceleration;D;74;80;1
+rare;Acceleration;D;74;80;1
+rare;Acceleration;S;75;356;1
+rare;Acceleration;S;75;356;1
+rare;Handling;A;81;185;1
+rare;Handling;A;81;185;1
+rare;Handling;B;82;154;1
+rare;Handling;B;82;154;1
+rare;Handling;C;83;135;1
+rare;Handling;C;83;135;1
+rare;Handling;D;84;89;1
+rare;Handling;D;84;89;1
+rare;Handling;S;85;342;1
+rare;Handling;S;85;342;1
+rare;Nitro;A;91;193;1
+rare;Nitro;A;91;193;1
+rare;Nitro;B;92;140;1
+rare;Nitro;B;92;140;1
+rare;Nitro;C;93;132;1
+rare;Nitro;C;93;132;1
+rare;Nitro;D;94;72;1
+rare;Nitro;D;94;72;1
+rare;Nitro;S;95;347;1
+rare;Nitro;S;95;347;1
+common;Speed;-;96;214;1
+common;Speed;-;96;214;1
+common;Acceleration;-;97;206;1
+common;Acceleration;-;97;206;1
+common;Handling;-;99;192;1
+common;Handling;-;99;192;1
+common;Nitro;-;99;209;1
+common;Nitro;-;99;209;1

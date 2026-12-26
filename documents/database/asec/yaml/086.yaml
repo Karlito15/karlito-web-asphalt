@@ -1,0 +1,115 @@
+-
+  brand: Maserati
+  model: 'MC20 GT2'
+  car_class: C
+  max_stars: 5
+  stock:
+    rank: 2211
+    stats:
+      - 323
+      - 73.9
+      - 39.2
+      - 28.61
+  no_eip:
+    rank: 3688
+    stats:
+      - 335.1
+      - 82.82
+      - 61.77
+      - 44.95
+  stars:
+    star_1:
+      rank: 2414
+      stats: [324.8, 75.15, 42.34, 30.89]
+    star_2:
+      rank: 2705
+      stats: [327.4, 76.82, 46.57, 34.36]
+    star_3:
+      rank: 2962
+      stats: [329.6, 78.34, 50.41, 37.34]
+    star_4:
+      rank: 3292
+      stats: [331.6, 80.65, 56.28, 40.2]
+    star_5:
+      rank: 3832
+      stats: [336.3, 83.68, 63.95, 46.53]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 170
+    stats:
+      - 1.4
+      - 1.02
+      - 2.59
+      - 1.87
+  speed:
+    air: 454
+    nitro:
+      - 350
+      - 350
+      - 350
+      - 350
+  evo: false
+  bp_patterns:
+    star2: 25
+    star3: 32
+    star4: 36
+    star5: 41
+    star6: null
+    unlock: 0
+    exp_star2: 19916
+    exp_star3: 25493
+    exp_star4: 28680
+    exp_star5: 32663
+    exp_star6: null
+    exp_unlock: 8250
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 0, 0, 0]
+      star_3: [8, 6, 6, 1, 0, 0, 0]
+      star_4: [10, 6, 8, 2, 2, 0, 0]
+      star_5: [12, 9, 9, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7130
+      - 11600
+      - 18600
+      - 27900
+      - 40300
+      - 56500
+      - 79000
+      - 110500
+      - 155000
+      - 216500
+      - 303000
+      - 425000
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 139
+      - 226
+      - 362
+      - 544
+      - 785
+      - 1101
+      - 1540
+      - 2154
+      - 3022
+      - 4221
+      - 5908
+      - 8287
+      - null
+    parts_exp:
+      - 375
+      - 2853
+      - 6432

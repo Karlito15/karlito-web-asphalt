@@ -1,0 +1,115 @@
+-
+  brand: Porsche
+  model: '718 Cayman GT4 Clubsport'
+  car_class: C
+  max_stars: 5
+  stock:
+    rank: 1889
+    stats:
+      - 304
+      - 60.4
+      - 58.34
+      - 44.03
+  no_eip:
+    rank: 3565
+    stats:
+      - 321.8
+      - 72.28
+      - 84.68
+      - 68.21
+  stars:
+    star_1:
+      rank: 2125
+      stats: [306.7, 62.06, 62, 47.4]
+    star_2:
+      rank: 2461
+      stats: [310.5, 64.29, 66.94, 52.53]
+    star_3:
+      rank: 2757
+      stats: [313.7, 66.32, 71.42, 56.94]
+    star_4:
+      rank: 3113
+      stats: [316.8, 69.41, 78.28, 61.18]
+    star_5:
+      rank: 3727
+      stats: [323.6, 73.44, 87.24, 70.55]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 192
+    stats:
+      - 2
+      - 1.36
+      - 3.02
+      - 2.77
+  speed:
+    air: 432
+    nitro:
+      - 337
+      - 337
+      - 337
+      - 337
+  evo: false
+  bp_patterns:
+    star2: 25
+    star3: 32
+    star4: 36
+    star5: 40
+    star6: null
+    unlock: 0
+    exp_star2: 20066
+    exp_star3: 25685
+    exp_star4: 28896
+    exp_star5: 32106
+    exp_star6: null
+    exp_unlock: 8250
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 0, 0, 0]
+      star_3: [8, 6, 6, 1, 0, 0, 0]
+      star_4: [10, 6, 8, 2, 2, 0, 0]
+      star_5: [12, 9, 9, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7130
+      - 11600
+      - 18600
+      - 27900
+      - 40300
+      - 56500
+      - 79000
+      - 110500
+      - 155000
+      - 216500
+      - 303000
+      - 425000
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 139
+      - 226
+      - 362
+      - 544
+      - 785
+      - 1101
+      - 1540
+      - 2154
+      - 3022
+      - 4221
+      - 5908
+      - 8287
+      - null
+    parts_exp:
+      - 375
+      - 2853
+      - 6432

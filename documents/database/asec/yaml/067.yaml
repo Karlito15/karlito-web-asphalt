@@ -1,0 +1,115 @@
+-
+  brand: Porsche
+  model: 'Mission R'
+  car_class: C
+  max_stars: 4
+  stock:
+    rank: 1817
+    stats:
+      - 300
+      - 77.5
+      - 37.23
+      - 38.14
+  no_eip:
+    rank: 3166
+    stats:
+      - 311.6
+      - 87.45
+      - 62.29
+      - 61.62
+  stars:
+    star_1:
+      rank: 2117
+      stats: [302.9, 79.58, 42.5, 43.63]
+    star_2:
+      rank: 2513
+      stats: [306.4, 82.44, 49.74, 50.67]
+    star_3:
+      rank: 2905
+      stats: [309.4, 85.5, 57.45, 57.08]
+    star_4:
+      rank: 3229
+      stats: [312.1, 87.92, 63.47, 62.72]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 173
+    stats:
+      - 1.5
+      - 1.28
+      - 3.22
+      - 3.02
+  speed:
+    air: 414
+    nitro:
+      - 325
+      - 325
+      - 325
+      - 325
+  evo: false
+  bp_patterns:
+    star2: 29
+    star3: 38
+    star4: 48
+    star5: null
+    star6: null
+    unlock: 50
+    exp_star2: 11673
+    exp_star3: 15296
+    exp_star4: 19322
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 20127
+  upg_patterns:
+    stars:
+      star_1: [4, 3, 2, 0, 0, 0, 0]
+      star_2: [7, 5, 5, 1, 0, 0, 0]
+      star_3: [9, 6, 6, 3, 3, 0, 0]
+      star_4: [11, 6, 6, 3, 3, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 5060
+      - 8300
+      - 13200
+      - 19800
+      - 28600
+      - 40000
+      - 56000
+      - 78500
+      - 110000
+      - 154000
+      - 215000
+      - null
+      - null
+    parts_cost:
+      - 30000
+      - 60000
+      - 180000
+  upg_exp:
+    lvl_exp:
+      - 110
+      - 180
+      - 287
+      - 431
+      - 623
+      - 872
+      - 1220
+      - 1711
+      - 2398
+      - 3357
+      - 4687
+      - null
+      - null
+    parts_exp:
+      - 461
+      - 1768
+      - 5535

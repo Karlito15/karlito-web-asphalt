@@ -4,14 +4,13 @@ declare(strict_types=1);
 
 namespace App\Twig\Components\Garage;
 
-use App\Domain\Entity\GarageRank;
 use Symfony\Component\Form\FormView;
 use Symfony\Component\OptionsResolver\OptionsResolver;
 use Symfony\UX\TwigComponent\Attribute\{AsTwigComponent, PreMount};
 
 #[AsTwigComponent(
-    name: 'UpdateRank',
-    template: '@App/themes/gian/components/garage/update-rank.html.twig',
+    name: 'GarageUpdateRank',
+    template: '@App/themes/kw/components/garage/update/rank.html.twig',
 )]
 final class UpdateRank
 {

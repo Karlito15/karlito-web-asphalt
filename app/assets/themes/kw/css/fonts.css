@@ -1,0 +1,371 @@
+
+/* FONT-DISPLAY */
+@font-face {
+    font-display: swap;
+}
+
+/*
+ * BARLOW
+ * Sans-Serif
+ */
+
+@font-face {
+    font-family: "Barlow";
+    src:
+        url('../../../fonts/Barlow-Regular.ttf') format('truetype'),
+        url('../../../fonts/Barlow-Thin.ttf') format('truetype'),
+        url('../../../fonts/Barlow-ExtraLight.ttf') format('truetype'),
+        url('../../../fonts/Barlow-Light.ttf') format('truetype'),
+        url('../../../fonts/Barlow-Medium.ttf') format('truetype'),
+        url('../../../fonts/Barlow-SemiBold.ttf') format('truetype'),
+        url('../../../fonts/Barlow-Bold.ttf') format('truetype'),
+        url('../../../fonts/Barlow-ExtraBold.ttf') format('truetype'),
+        url('../../../fonts/Barlow-Black.ttf') format('truetype');
+}
+
+.barlow-thin {
+    font-family: "Barlow", sans-serif;
+    font-weight: 100;
+}
+
+.barlow-extra-light {
+    font-family: "Barlow", sans-serif;
+    font-weight: 200;
+}
+
+.barlow-light {
+    font-family: "Barlow", sans-serif;
+    font-weight: 300;
+}
+
+.barlow-regular {
+    font-family: "Barlow", sans-serif;
+    font-weight: 400;
+}
+
+.barlow-medium {
+    font-family: "Barlow", sans-serif;
+    font-weight: 500;
+}
+
+.barlow-semi-bold {
+    font-family: "Barlow", sans-serif;
+    font-weight: 600;
+}
+
+.barlow-bold {
+    font-family: "Barlow", sans-serif;
+    font-weight: 700;
+}
+
+.barlow-extra-bold {
+    font-family: "Barlow", sans-serif;
+    font-weight: 800;
+}
+
+.barlow-black {
+    font-family: "Barlow", sans-serif;
+    font-weight: 900;
+}
+
+/*
+ * BARLOW CONDENSED
+ * Sans-Serif
+ */
+
+@font-face {
+    font-family: "Barlow Condensed";
+    src:
+        url('../../../fonts/BarlowCondensed-Regular.ttf') format('truetype'),
+        url('../../../fonts/BarlowCondensed-Thin.ttf') format('truetype'),
+        url('../../../fonts/BarlowCondensed-ExtraLight.ttf') format('truetype'),
+        url('../../../fonts/BarlowCondensed-Light.ttf') format('truetype'),
+        url('../../../fonts/BarlowCondensed-Medium.ttf') format('truetype'),
+        url('../../../fonts/BarlowCondensed-SemiBold.ttf') format('truetype'),
+        url('../../../fonts/BarlowCondensed-Bold.ttf') format('truetype'),
+        url('../../../fonts/BarlowCondensed-ExtraBold.ttf') format('truetype'),
+        url('../../../fonts/BarlowCondensed-Black.ttf') format('truetype');
+}
+
+.barlow-condensed-thin {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 100;
+}
+
+.barlow-condensed-extralight {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 200;
+}
+
+.barlow-condensed-light {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 300;
+}
+
+.barlow-condensed-regular {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 400;
+}
+
+.barlow-condensed-medium {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 500;
+}
+
+.barlow-condensed-semibold {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 600;
+}
+
+.barlow-condensed-bold {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 700;
+}
+
+.barlow-condensed-extrabold {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 800;
+}
+
+.barlow-condensed-black {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 900;
+}
+
+/*
+ * BLACK OPS ONE
+ * Sans-Serif
+ */
+
+@font-face {
+    font-family: "Black Ops One";
+    src:
+        url('../../../fonts/BlackOpsOne-Regular.ttf') format('truetype');
+}
+
+.black-ops-one-regular {
+    font-family: "Black Ops One", sans-serif;
+    font-weight: 400;
+}
+
+/*
+ * MONOTON
+ * Sans-Serif
+ */
+
+@font-face {
+    font-family: "Monoton";
+    src:
+        url('../../../fonts/Monoton-Regular.ttf') format('truetype');
+}
+
+.monoton-regular {
+    font-family: "Monoton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/*
+ * OSWALD
+ * Sans-Serif
+ */
+
+@font-face {
+    font-family: "Oswald";
+    src:
+        url('../../../fonts/Oswald-Regular.ttf') format('truetype'),
+        url('../../../fonts/Oswald-Medium.ttf') format('truetype'),
+        url('../../../fonts/Oswald-Bold.ttf') format('truetype');
+}
+
+.oswald-regular {
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+}
+
+.oswald-medium {
+    font-family: "Oswald", sans-serif;
+    font-weight: 700;
+}
+
+.oswald-bold {
+    font-family: "Oswald", sans-serif;
+    font-weight: 900;
+}
+
+/*
+ * POPPINS
+ * Sans-Serif
+ */
+
+@font-face {
+    font-family: "Poppins";
+    src:
+        url('../../../fonts/Poppins-Regular.ttf') format('truetype'),
+        url('../../../fonts/Poppins-Thin.ttf') format('truetype');
+        url('../../../fonts/Poppins-ExtraLight.ttf') format('truetype'),
+        url('../../../fonts/Poppins-Light.ttf') format('truetype'),
+        url('../../../fonts/Poppins-Medium.ttf') format('truetype'),
+        url('../../../fonts/Poppins-SemiBold.ttf') format('truetype'),
+        url('../../../fonts/Poppins-ExtraBold.ttf') format('truetype'),
+        url('../../../fonts/Poppins-Bold.ttf') format('truetype'),
+        url('../../../fonts/Poppins-Black.ttf') format('truetype'),
+}
+
+.poppins-thin {
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+}
+
+.poppins-extralight {
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+}
+
+.poppins-light {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+}
+
+.poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+}
+
+.poppins-medium {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+
+.poppins-semibold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+.poppins-bold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+}
+
+.poppins-extrabold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+}
+
+.poppins-black {
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+}
+
+/*
+ * TITILLIUM WEB
+ * Sans-Serif
+ */
+
+@font-face {
+    font-family: "Titillium Web";
+    src:
+        url('../../../fonts/TitilliumWeb-Regular.ttf') format('truetype');
+        url('../../../fonts/TitilliumWeb-ExtraLight.ttf') format('truetype'),
+        url('../../../fonts/TitilliumWeb-Bold.ttf') format('truetype'),
+        url('../../../fonts/TitilliumWeb-Black.ttf') format('truetype'),
+}
+
+.titillium-web-extralight {
+    font-family: "Titillium Web", sans-serif;
+    font-weight: 200;
+}
+
+.titillium-web-regular {
+    font-family: "Titillium Web", sans-serif;
+    font-weight: 400;
+}
+
+.titillium-web-bold {
+    font-family: "Titillium Web", sans-serif;
+    font-weight: 700;
+}
+
+.titillium-web-black {
+    font-family: "Titillium Web", sans-serif;
+    font-weight: 900;
+}
+
+/*
+ * FIRA CODE
+ * Monospace
+ */
+
+@font-face {
+    font-family: "Fira Code";
+    src:
+        url('../../../fonts/FiraCode-Regular.ttf') format('truetype'),
+        url('../../../fonts/FiraCode-Bold.ttf') format('truetype');
+}
+
+.fira-code-regular {
+    font-family: "Fira Code", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+}
+
+.fira-code-bold {
+    font-family: "Fira Code", monospace;
+    font-optical-sizing: auto;
+    font-weight: 700;
+}
+
+/*
+ * RUBIK MONO ONE
+ * Monospace
+ */
+
+@font-face {
+    font-family: "Rubik Mono One";
+    src:
+        url('../../../fonts/RubikMonoOne-Regular.ttf') format('truetype');
+}
+
+.rubik-mono-one-regular {
+    font-family: "Rubik Mono One", monospace;
+    font-weight: 400;
+}
+
+/* FONT-STYLE */
+.barlow-thin,
+.barlow-extra-light,
+.barlow-light,
+.barlow-regular,
+.barlow-medium,
+.barlow-semi-bold,
+.barlow-bold,
+.barlow-extra-bold,
+.barlow-black,
+.barlow-condensed-thin,
+.barlow-condensed-extralight,
+.barlow-condensed-light,
+.barlow-condensed-regular,
+.barlow-condensed-medium,
+.barlow-condensed-semibold,
+.barlow-condensed-bold,
+.barlow-condensed-extrabold,
+.barlow-condensed-black,
+.black-ops-one-regular,
+.monoton-regular,
+.oswald-regular,
+.oswald-medium,
+.oswald-bold,
+.poppins-regular,
+.poppins-semibold,
+.poppins-bold,
+.poppins-extrabold,
+.poppins-black,
+.titillium-web-extralight,
+.titillium-web-regular,
+.titillium-web-bold,
+.titillium-web-black,
+.fira-code-regular,
+.fira-code-bold,
+.rubik-mono-one-regular {
+    font-style: normal;
+}

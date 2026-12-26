@@ -1,0 +1,115 @@
+-
+  brand: 'Chevrolet Corvette'
+  model: Stingray
+  car_class: C
+  max_stars: 5
+  stock:
+    rank: 2176
+    stats:
+      - 312
+      - 73
+      - 45.3
+      - 48.59
+  no_eip:
+    rank: 3647
+    stats:
+      - 326.3
+      - 80.8
+      - 58.83
+      - 63.04
+  stars:
+    star_1:
+      rank: 2381
+      stats: [314.1, 74.09, 47.19, 50.6]
+    star_2:
+      rank: 2677
+      stats: [317.1, 75.55, 49.73, 53.65]
+    star_3:
+      rank: 2937
+      stats: [319.7, 76.88, 52.03, 56.29]
+    star_4:
+      rank: 3250
+      stats: [322.2, 78.91, 55.55, 58.82]
+    star_5:
+      rank: 3787
+      stats: [327.7, 81.56, 60.15, 64.44]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 169
+    stats:
+      - 1.7
+      - 0.89
+      - 1.55
+      - 1.66
+  speed:
+    air: 439
+    nitro:
+      - 341
+      - 341
+      - 341
+      - 341
+  evo: false
+  bp_patterns:
+    star2: 15
+    star3: 21
+    star4: 28
+    star5: 35
+    star6: null
+    unlock: 35
+    exp_star2: 12873
+    exp_star3: 18023
+    exp_star4: 24030
+    exp_star5: 30038
+    exp_star6: null
+    exp_unlock: 30038
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 0, 0, 0]
+      star_3: [8, 6, 6, 1, 0, 0, 0]
+      star_4: [10, 6, 8, 2, 2, 0, 0]
+      star_5: [12, 9, 9, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7130
+      - 11600
+      - 18600
+      - 27900
+      - 40300
+      - 56500
+      - 79000
+      - 110500
+      - 155000
+      - 216500
+      - 303000
+      - 425000
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 139
+      - 226
+      - 362
+      - 544
+      - 785
+      - 1101
+      - 1540
+      - 2154
+      - 3022
+      - 4221
+      - 5908
+      - 8287
+      - null
+    parts_exp:
+      - 375
+      - 2853
+      - 6432

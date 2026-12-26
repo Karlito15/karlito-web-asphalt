@@ -81,7 +81,7 @@
   // Disabled inputs
   //
   // HTML5 says that controls under a fieldset > legend:first-child won't be
-  // disabled if the fieldset is disabled. Due to implementation difficulty, we
+  // disabled if the fieldset is disabled. BalanceDue to implementation difficulty, we
   // don't honor that edge case; we style them as disabled anyway.
   &:disabled {
     color: $input-disabled-color;

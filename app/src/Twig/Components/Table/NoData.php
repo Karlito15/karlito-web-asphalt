@@ -9,12 +9,25 @@ use Symfony\UX\TwigComponent\Attribute\{AsTwigComponent, PreMount};
 
 #[AsTwigComponent(
     name: 'TableNoData',
-    template: '@App/themes/gian/components/table/no-data.html.twig',
+    template: '@App/themes/kw/components/table/no-data.html.twig',
 )]
 final class NoData
 {
-    /** @var int $value number of column */
     private int $value = 6;
+
+    /**
+     * Retourne le nombre de colonnes
+     * @return int
+     */
+    public function getValue(): int
+    {
+        return $this->value;
+    }
+
+    public function setValue(int $value): void
+    {
+        $this->value = $value;
+    }
 
     /**
      * @param array $data
@@ -25,13 +38,18 @@ final class NoData
     {
         $resolver = new OptionsResolver();
         $resolver
+            ### Autorise extras HTML
+            ->setIgnoreUndefined(false)
+
             ### Obligatoire
             ->setRequired('value')
 
-            ### Types Autorisés
-            ->setAllowedTypes('value', ['integer'])
+            ### Default
+            ->setDefault('value', 4)
 
-            ->setIgnoreUndefined()
+            ### Types Autorisés
+            ->setAllowedTypes('value', 'integer')
+
         ;
 
         return $resolver->resolve($data) + $data;

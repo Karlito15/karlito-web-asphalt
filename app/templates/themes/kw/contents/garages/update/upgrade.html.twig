@@ -1,0 +1,65 @@
+<section class="{{ BackgroundColor }} mb-4 px-3 py-2">
+    <div class="row">
+        <div class="col-7">
+            {# Upgrade #}
+            <h3 class="display-6 poppins-bold text-custom-gray">{{ 'text.upgrade'|trans|plural }}</h3>
+            <div id="blueprint" style="--column:4;">
+                <twig:GarageUpdateUpgrade
+                    title="{{ form.upgrade.speed.vars.label }}"
+                    target="{{ entity.level }}"
+                    value="{{ form.upgrade.speed.vars.value }}"
+                    entity="{{ entity }}"
+                    formulaire="{{ form.upgrade.speed.vars.form }}"
+                />
+                <twig:GarageUpdateUpgrade
+                    title="{{ form.upgrade.acceleration.vars.label }}"
+                    target="{{ entity.level }}"
+                    value="{{ form.upgrade.acceleration.vars.value }}"
+                    entity="{{ entity }}"
+                    formulaire="{{ form.upgrade.acceleration.vars.form }}"
+                />
+                <twig:GarageUpdateUpgrade
+                    title="{{ form.upgrade.handling.vars.label }}"
+                    target="{{ entity.level }}"
+                    value="{{ form.upgrade.handling.vars.value }}"
+                    entity="{{ entity }}"
+                    formulaire="{{ form.upgrade.handling.vars.form }}"
+                />
+                <twig:GarageUpdateUpgrade
+                    title="{{ form.upgrade.nitro.vars.label }}"
+                    target="{{ entity.level }}"
+                    value="{{ form.upgrade.nitro.vars.value }}"
+                    entity="{{ entity }}"
+                    formulaire="{{ form.upgrade.nitro.vars.form }}"
+                />
+            </div>
+            <div class="mt-3" id="blueprint" style="--column:3;">
+                <twig:GarageUpdateUpgrade
+                    title="{{ form.upgrade.common.vars.label }}"
+                    target="{{ (infos.commons.speed * 4) }}"
+                    value="{{ form.upgrade.common.vars.value }}"
+                    entity="{{ entity }}"
+                    formulaire="{{ form.upgrade.common.vars.form }}"
+                />
+                <twig:GarageUpdateUpgrade
+                    title="{{ form.upgrade.rare.vars.label }}"
+                    target="{{ (infos.rares.speed * 4) }}"
+                    value="{{ form.upgrade.rare.vars.value }}"
+                    entity="{{ entity }}"
+                    formulaire="{{ form.upgrade.rare.vars.form }}"
+                />
+                <twig:GarageUpdateUpgrade
+                    title="{{ form.upgrade.epic.vars.label }}"
+                    target="{{ (infos.epics.speed * 4) }}"
+                    value="{{ form.upgrade.epic.vars.value }}"
+                    entity="{{ entity }}"
+                    formulaire="{{ form.upgrade.epic.vars.form }}"
+                />
+            </div>
+        </div>
+        <div class="col-5">
+            {# Status #}
+            {% include('@App/themes/kw/contents/garages/update/status.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}
+        </div>
+    </div>
+</section>

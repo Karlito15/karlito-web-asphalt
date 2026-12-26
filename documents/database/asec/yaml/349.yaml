@@ -1,0 +1,115 @@
+-
+  brand: BMW
+  model: 'M4 GT4 Evo'
+  car_class: D
+  max_stars: 4
+  stock:
+    rank: 1320
+    stats:
+      - 290
+      - 68.5
+      - 43.07
+      - 16.72
+  no_eip:
+    rank: 2708
+    stats:
+      - 302.4
+      - 78.59
+      - 59.27
+      - 41.9
+  stars:
+    star_1:
+      rank: 1645
+      stats: [293.4, 70.67, 46.53, 23.26]
+    star_2:
+      rank: 2018
+      stats: [296.7, 73.38, 50.89, 30.01]
+    star_3:
+      rank: 2401
+      stats: [300, 79.06, 60.02, 43.07]
+    star_4:
+      rank: 2772
+      stats: [303, 79.06, 60.02, 43.07]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 4
+      - 21
+    rank: 156
+    stats:
+      - 1.4
+      - 1.14
+      - 1.83
+      - 2.84
+  speed:
+    air: '-'
+    nitro:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  evo: false
+  bp_patterns:
+    star2: 30
+    star3: 35
+    star4: 40
+    star5: null
+    star6: null
+    unlock: 15
+    exp_star2: 11070
+    exp_star3: 12915
+    exp_star4: 14760
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 5535
+  upg_patterns:
+    stars:
+      star_1: [4, 4, 2, 0, 0, 0, 0]
+      star_2: [7, 6, 4, 0, 0, 0, 0]
+      star_3: [9, 7, 5, 2, 2, 0, 0]
+      star_4: [11, 7, 7, 2, 2, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 4370
+      - 7100
+      - 11400
+      - 17100
+      - 24700
+      - 34500
+      - 48500
+      - 68000
+      - 95000
+      - 133000
+      - 186000
+      - null
+      - null
+    parts_cost:
+      - 20000
+      - 40000
+      - 120000
+  upg_exp:
+    lvl_exp:
+      - 73
+      - 119
+      - 191
+      - 287
+      - 414
+      - 579
+      - 814
+      - 1142
+      - 1596
+      - 2234
+      - 3124
+      - null
+      - null
+    parts_exp:
+      - 263
+      - 1768
+      - 3690

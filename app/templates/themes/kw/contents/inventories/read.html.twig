@@ -1,0 +1,62 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}InventoryApp{% endblock %}
+
+{% block body %}
+    <h1>InventoryApp</h1>
+
+     <table class="table table-bordered table-striped text-light">
+        <tbody>
+            <tr>
+                <th class="text-center" style="width: 3vw">Id</th>
+                <td>{{ inventory_app.id }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">Category</th>
+                <td>{{ inventory_app.category }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">Label</th>
+                <td>{{ inventory_app.label }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">Filter</th>
+                <td>{{ inventory_app.filter }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">Position</th>
+                <td>{{ inventory_app.position }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">Value</th>
+                <td>{{ inventory_app.value }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">Active</th>
+                <td>{{ inventory_app.active ? 'Yes' : 'No' }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">Slug</th>
+                <td>{{ inventory_app.slug }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">CreatedAt</th>
+                <td>{{ inventory_app.createdAt ? inventory_app.createdAt|date('Y-m-d H:i:s') : '' }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">UpdatedAt</th>
+                <td>{{ inventory_app.updatedAt ? inventory_app.updatedAt|date('Y-m-d H:i:s') : '' }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">DeletedAt</th>
+                <td>{{ inventory_app.deletedAt ? inventory_app.deletedAt|date('Y-m-d H:i:s') : '' }}</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <a href="{{ path('app_inventory_app_index') }}">{{ 'btn.back'|trans }}</a>
+
+    <a href="{{ path('app_inventory_app_edit', {'id': inventory_app.id}) }}" class="btn btn-primary">{{ 'btn.edit'|trans }}</a>
+
+    {{ include('inventory_app/_delete_form.html.twig') }}
+{% endblock %}

@@ -1,0 +1,24 @@
+// Color system
+
+// fusv-disable
+$custom-slategray-100: tint-color($custom-slategray, 80%) !default;
+$custom-slategray-200: tint-color($custom-slategray, 60%) !default;
+$custom-slategray-300: tint-color($custom-slategray, 40%) !default;
+$custom-slategray-400: tint-color($custom-slategray, 20%) !default;
+$custom-slategray-500: $custom-slategray !default;
+$custom-slategray-600: shade-color($custom-slategray, 20%) !default;
+$custom-slategray-700: shade-color($custom-slategray, 40%) !default;
+$custom-slategray-800: shade-color($custom-slategray, 60%) !default;
+$custom-slategray-900: shade-color($custom-slategray, 80%) !default;
+
+$custom-slategrays: (
+  "custom-slategray-100": $custom-slategray-100,
+  "custom-slategray-200": $custom-slategray-200,
+  "custom-slategray-300": $custom-slategray-300,
+  "custom-slategray-400": $custom-slategray-400,
+  "custom-slategray-500": $custom-slategray-500,
+  "custom-slategray-600": $custom-slategray-600,
+  "custom-slategray-700": $custom-slategray-700,
+  "custom-slategray-800": $custom-slategray-800,
+  "custom-slategray-900": $custom-slategray-900
+) !default;

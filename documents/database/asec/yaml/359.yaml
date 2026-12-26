@@ -1,0 +1,115 @@
+-
+  brand: Ferrari
+  model: Amalfi
+  car_class: C
+  max_stars: 5
+  stock:
+    rank: 2220
+    stats:
+      - 320
+      - 70.3
+      - 53.29
+      - 43.72
+  no_eip:
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  stars:
+    star_1:
+      rank: 2431
+      stats: ['-', '-', '-', '-']
+    star_2:
+      rank: '-'
+      stats: ['-', '-', '-', '-']
+    star_3:
+      rank: '-'
+      stats: ['-', '-', '-', '-']
+    star_4:
+      rank: '-'
+      stats: ['-', '-', '-', '-']
+    star_5:
+      rank: 3884
+      stats: [335.2, 77.63, 75.27, 63.13]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: '-'
+    nitro:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  evo: false
+  bp_patterns:
+    star2: 25
+    star3: 30
+    star4: 35
+    star5: 40
+    star6: null
+    unlock: 20
+    exp_star2: 19167
+    exp_star3: 23001
+    exp_star4: 26834
+    exp_star5: 30668
+    exp_star6: null
+    exp_unlock: 15334
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 0, 0, 0]
+      star_3: [8, 6, 6, 1, 0, 0, 0]
+      star_4: [10, 6, 8, 2, 2, 0, 0]
+      star_5: [12, 9, 9, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7130
+      - 11600
+      - 18600
+      - 27900
+      - 40300
+      - 56500
+      - 79000
+      - 110500
+      - 155000
+      - 216500
+      - 303000
+      - 425000
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 139
+      - 226
+      - 362
+      - 544
+      - 785
+      - 1101
+      - 1540
+      - 2154
+      - 3022
+      - 4221
+      - 5908
+      - 8287
+      - null
+    parts_exp:
+      - 375
+      - 2853
+      - 6432

@@ -1,0 +1,42 @@
+{% extends '@App/themes/kw/bases/full.html.twig' %}
+
+{% block title %}EventApp{% endblock %}
+
+{% block body %}
+    <h1>EventApp</h1>
+
+     <table class="table table-bordered table-striped text-light">
+        <tbody>
+            <tr>
+                <th class="text-center" style="width: 3vw">Id</th>
+                <td>{{ event_app.id }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">StartedAt</th>
+                <td>{{ event_app.startedAt ? event_app.startedAt|date('Y-m-d H:i:s') : '' }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">EndedAt</th>
+                <td>{{ event_app.endedAt ? event_app.endedAt|date('Y-m-d H:i:s') : '' }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">Name</th>
+                <td>{{ event_app.name }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">StepNumber</th>
+                <td>{{ event_app.stepNumber }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">Configuration</th>
+                <td>{{ event_app.configuration ? event_app.configuration|json_encode : '' }}</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <a href="{{ path('app_event_app_index') }}">{{ 'btn.back'|trans }}</a>
+
+    <a href="{{ path('app_event_app_edit', {'id': event_app.id}) }}" class="btn btn-primary">{{ 'btn.edit'|trans }}</a>
+
+    {{ include('event_app/_delete_form.html.twig') }}
+{% endblock %}

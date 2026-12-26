@@ -1,0 +1,115 @@
+-
+  brand: McLaren
+  model: P1
+  car_class: A
+  max_stars: 5
+  stock:
+    rank: 2446
+    stats:
+      - 350
+      - 74.8
+      - 39.97
+      - 53.74
+  no_eip:
+    rank: 3446
+    stats:
+      - 362.5
+      - 82.44
+      - 46.51
+      - 61.66
+  stars:
+    star_1:
+      rank: 2579
+      stats: [351.8, 75.71, 40.75, 54.87]
+    star_2:
+      rank: 2759
+      stats: [354.2, 76.99, 41.85, 56.4]
+    star_3:
+      rank: 2980
+      stats: [356.2, 79.13, 43.67, 57.7]
+    star_4:
+      rank: 3279
+      stats: [360.3, 81.2, 45.44, 60.27]
+    star_5:
+      rank: 3602
+      stats: [364.6, 83.64, 47.53, 62.89]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 16
+      - 85
+    rank: 139
+    stats:
+      - 1.8
+      - 1.06
+      - 0.9
+      - 1.1
+  speed:
+    air: 503
+    nitro:
+      - 379
+      - 379
+      - 379
+      - 379
+  evo: false
+  bp_patterns:
+    star2: 12
+    star3: 15
+    star4: 24
+    star5: 36
+    star6: null
+    unlock: 35
+    exp_star2: 17482
+    exp_star3: 21852
+    exp_star4: 34964
+    exp_star5: 52446
+    exp_star6: null
+    exp_unlock: 50989
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 1, 0, 0, 0, 0]
+      star_2: [6, 4, 2, 0, 0, 0, 0]
+      star_3: [8, 4, 5, 1, 2, 0, 0]
+      star_4: [10, 5, 5, 5, 4, 0, 1]
+      star_5: [12, 6, 6, 5, 5, 3, 3]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 4260
+      - 6900
+      - 11100
+      - 16700
+      - 24100
+      - 33500
+      - 47000
+      - 66000
+      - 92500
+      - 129000
+      - 181000
+      - 254000
+      - null
+    parts_cost:
+      - 30000
+      - 60000
+      - 180000
+  upg_exp:
+    lvl_exp:
+      - 215
+      - 348
+      - 560
+      - 843
+      - 1217
+      - 1691
+      - 2373
+      - 3333
+      - 4671
+      - 6539
+      - 9140
+      - 12827
+      - null
+    parts_exp:
+      - 871
+      - 3528
+      - 6534

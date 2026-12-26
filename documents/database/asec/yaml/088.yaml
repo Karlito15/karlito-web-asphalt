@@ -1,0 +1,115 @@
+-
+  brand: Ares
+  model: S1
+  car_class: C
+  max_stars: 5
+  stock:
+    rank: 2206
+    stats:
+      - 296
+      - 75.7
+      - 62.03
+      - 52.29
+  no_eip:
+    rank: 3713
+    stats:
+      - 306.8
+      - 88.33
+      - 77.43
+      - 67.45
+  stars:
+    star_1:
+      rank: 2418
+      stats: [297.5, 77.46, 64.18, 54.4]
+    star_2:
+      rank: 2723
+      stats: [299.7, 79.83, 67.06, 57.61]
+    star_3:
+      rank: 2988
+      stats: [301.6, 81.98, 69.68, 60.37]
+    star_4:
+      rank: 3303
+      stats: [303.5, 85.25, 73.68, 63.02]
+    star_5:
+      rank: 3859
+      stats: [307.8, 89.55, 78.93, 68.93]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: 422
+    nitro:
+      - 321
+      - 321
+      - 333
+      - 321
+  evo: false
+  bp_patterns:
+    star2: 25
+    star3: 32
+    star4: 36
+    star5: 41
+    star6: null
+    unlock: 0
+    exp_star2: 19916
+    exp_star3: 25493
+    exp_star4: 28680
+    exp_star5: 32663
+    exp_star6: null
+    exp_unlock: 8250
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 0, 0, 0]
+      star_3: [8, 6, 6, 1, 0, 0, 0]
+      star_4: [10, 6, 8, 2, 2, 0, 0]
+      star_5: [12, 9, 9, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7130
+      - 11600
+      - 18600
+      - 27900
+      - 40300
+      - 56500
+      - 79000
+      - 110500
+      - 155000
+      - 216500
+      - 303000
+      - 425000
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 139
+      - 226
+      - 362
+      - 544
+      - 785
+      - 1101
+      - 1540
+      - 2154
+      - 3022
+      - 4221
+      - 5908
+      - 8287
+      - null
+    parts_exp:
+      - 375
+      - 2853
+      - 6432

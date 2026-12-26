@@ -1,0 +1,37 @@
+
+{# Modal CRUD (Création / Édition) #}
+<div class="modal fade" id="rankModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xxl modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="black-ops-one-regular">{{ 'text.rank'|trans }}</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <section class="{{ BackgroundColor }} p-3">
+                    {% set column = (entity.stars + 1) %}
+                    <div class="row row-cols-lg-{{ column}}">
+                        <twig:GarageUpdateRank formulaire="{{ form.rank.star0 }}" />
+                        <twig:GarageUpdateRank formulaire="{{ form.rank.star1 }}" />
+                        <twig:GarageUpdateRank formulaire="{{ form.rank.star2 }}" />
+                        <twig:GarageUpdateRank formulaire="{{ form.rank.star3 }}" />
+                        {% if entity.stars >= 4 %}<twig:GarageUpdateRank formulaire="{{ form.rank.star4 }}" />{% endif %}
+                        {% if entity.stars >= 5 %}<twig:GarageUpdateRank formulaire="{{ form.rank.star5 }}" />{% endif %}
+                        {% if entity.stars >= 6 %}<twig:GarageUpdateRank formulaire="{{ form.rank.star6 }}" />{% endif %}
+                    </div>
+                </section>
+            </div>
+            <div class="modal-footer">
+                <button type="submit" class="btn btn-outline-success text-uppercase fw-bolder">{{ 'btn.update'|trans }}</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{ 'text.close'|trans }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('click', async (event) => {
+    const trigger = event.target.closest('[data-rank-modal-open]');
+
+});
+</script>

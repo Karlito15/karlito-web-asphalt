@@ -7,8 +7,8 @@ namespace App\Twig\Components\Garage;
 use Symfony\UX\TwigComponent\Attribute\AsTwigComponent;
 
 #[AsTwigComponent(
-    name: 'ReaderRank',
-    template: '@App/themes/gian/components/garage/rank-read.html.twig',
+    name: 'GarageReadRank',
+    template: '@App/themes/kw/components/table/no-data.html.twig',
 )]
 final class ReadRank
 {

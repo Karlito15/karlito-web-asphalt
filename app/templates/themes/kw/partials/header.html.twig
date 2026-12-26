@@ -1,0 +1,27 @@
+
+{# begin::Récupère les paramètres pour la Route #}
+{% set route = app.request.attributes.get('_route') %}
+
+{% if app.request.attributes.get('slug') is not null %}
+    {# Garage Pages #}
+    {% set link = path(route, {'id': app.request.attributes.get('id'), 'slug': app.request.attributes.get('slug')}) %}
+{% elseif app.request.attributes.get('_route_params').letter is defined and app.request.attributes.get('_route_params').letter is not null %}
+    {# Filter & Order Pages #}
+    {% set link = path(route, {'id': app.request.attributes.get('id'), 'letter': app.request.attributes.get('letter')}) %}
+{% elseif app.request.attributes.get('id') is defined %}
+    {# Other Pages #}
+    {% set link = path(route, {'id': app.request.attributes.get('id')}) %}
+{% else %}
+    {% set link = path(route) %}
+{% endif %}
+{# ::end::Récupère les paramètres pour la Route #}
+
+<!--begin::Header-->
+<header class="app-header container-fluid" xmlns="http://www.w3.org/1999/html">
+    <nav class="navbar navbar-expand-lg py-0">
+        <a href="{{ link }}" class="navbar-brand ps-md-4">
+            <h1 class="m-0 black-ops-one-regular fw-medium text-uppercase text-custom-silver">{{ (metas.title)|trim|raw }}</h1>
+        </a>
+    </nav>
+</header>
+<!--::end::Header-->

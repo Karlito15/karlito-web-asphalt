@@ -1,0 +1,11 @@
+parameters:
+    ### FOLDERS
+    database.folders:                   '%kernel.project_dir%/../documents/database'
+    ### CSV
+    database.folders.database.datas:    '%database.folders%/datas/'
+    database.folders.database.order:    '%database.folders%/order/car-by-class/'
+    ### ASEC
+    asec.folders:                       '%database.folders%/asec'
+    asec.folders.csv:                   '%asec.folders%/csv/'
+    asec.folders.html:                  '%asec.folders%/html/'
+    asec.folders.yaml:                  '%asec.folders%/yaml/'

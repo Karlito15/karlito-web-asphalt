@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="{{ app.locale }}" data-bs-theme="{{ theme }}">
+
+<head>
+    <title>{% block title %}{{ (controller_name|default('Page Title'))|trim|raw }}{% endblock %}</title>
+{% block meta %}
+    {% include '@App/themes/kw/partials/meta.html.twig' %}
+{% endblock %}
+
+{% block favicons %}
+    {% include '@App/themes/kw/partials/favicon.html.twig' %}
+{% endblock %}
+
+{% block stylesheets %}
+    {#Begin::Third Party Plugin(Back To Top)#}
+    <link rel="stylesheet" type="text/css" href="{{ asset('libraries/animated-back-to-top-button/style.css') }}" />
+    {#::End::Third Party Plugin(Back To Top)#}
+
+    {#Begin::Third Party Plugin(Font Awesome)#}
+    <link rel="stylesheet" type="text/css" href="{{ asset('libraries/fontawesome/7.3.1/css/all.min.css') }}" />
+    {#::End::Third Party Plugin(Font Awesome)#}
+
+{% if app.environment == 'dev' %}
+    {# Only for Dev Environment #}
+    <style>
+        .app-main { min-height: 50vh; }
+        .app-header { background-color: rgba(175, 0, 175, 0.35) !important; }
+    </style>
+{% endif %}
+{% endblock %}
+
+{% block javascripts %}
+    {% block importmap %}{{ importmap('app') }}{% endblock %}
+
+    {#Begin::Required Plugin(jQuery 4)#}
+    <script src="{{ asset('libraries/jquery/4.0.0.min.js') }}"></script>
+    {#::End::Required Plugin(jQuery 4)#}
+
+    {#Begin::Required Plugin(Bootstrap 5)#}
+    <script src="{{ asset('libraries/bootstrap/5.3.9/js/bootstrap.bundle.min.js') }}"></script>
+    {#::End::Required Plugin(Bootstrap 5)#}
+
+    {#Begin::Required Plugin(Back To Top)#}
+    <script src="{{ asset('libraries/animated-back-to-top-button/backtotop.js') }}" async defer></script>
+    {#::End::Required Plugin(Back To Top)#}
+
+    {#Begin::Required Plugin(Loader)#}
+    {#<script src="{{ asset('themes/gian/js/loader.js') }}" async defer></script>#}
+    {#::End::Required Plugin(Loader)#}
+{% endblock %}
+
+{% set frankenphp_hot_reload = app.request.server.get('FRANKENPHP_HOT_RELOAD') %}
+{% if frankenphp_hot_reload %}
+<meta name="frankenphp-hot-reload:url" content="{{ frankenphp_hot_reload }}">
+<script src="https://cdn.jsdelivr.net/npm/idiomorph"></script>
+<script src="https://cdn.jsdelivr.net/npm/frankenphp-hot-reload/+esm" type="module"></script>
+{% endif %}
+</head>
+
+<body{% block body %} class="layout-fixed"{% endblock %}>
+{#Begin::Back To Top#}
+{% include '@App/themes/kw/partials/back-to-top.html.twig' %}
+{#::End::Back To Top#}
+
+{#Begin::preloader#}
+{#{% block preloader %}#}
+{#{% include '@App/themes/kw/partials/loader.html.twig' %}#}
+{#{% endblock %}#}
+{#::End::preloader#}
+
+{% block wrapper %}
+{#Begin::App Wrapper#}
+<div class="app-wrapper bg-carbon-premium">
+
+    {% block header %}{% endblock %}
+
+    {% block sidebar %}{% endblock %}
+
+    {% block container %}{% endblock %}
+
+    {% block footer %}{% endblock %}
+</div>
+{#::End::App Wrapper#}
+{% endblock %}
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+-
+  brand: Peugeot
+  model: Inception
+  car_class: D
+  max_stars: 5
+  stock:
+    rank: 1553
+    stats:
+      - 290
+      - 73.9
+      - 49.77
+      - 36.37
+  no_eip:
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  stars:
+    star_1:
+      rank: 1757
+      stats: ['-', '-', '-', '-']
+    star_2:
+      rank: '-'
+      stats: ['-', '-', '-', '-']
+    star_3:
+      rank: '-'
+      stats: ['-', '-', '-', '-']
+    star_4:
+      rank: '-'
+      stats: ['-', '-', '-', '-']
+    star_5:
+      rank: 3118
+      stats: [302.1, 83.18, 72.25, 53.93]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: '-'
+    nitro:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  evo: false
+  bp_patterns:
+    star2: 20
+    star3: 25
+    star4: 30
+    star5: 35
+    star6: null
+    unlock: 15
+    exp_star2: 13382
+    exp_star3: 16728
+    exp_star4: 20073
+    exp_star5: 23419
+    exp_star6: null
+    exp_unlock: 10036
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 3, 3, 0, 0, 0, 0]
+      star_3: [8, 5, 4, 1, 0, 0, 0]
+      star_4: [10, 5, 7, 2, 2, 0, 0]
+      star_5: [12, 8, 8, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 6440
+      - 10500
+      - 16800
+      - 25200
+      - 36400
+      - 51000
+      - 71500
+      - 100000
+      - 140000
+      - 196000
+      - 274000
+      - 384000
+      - null
+    parts_cost:
+      - 30000
+      - 60000
+      - 180000
+  upg_exp:
+    lvl_exp:
+      - 101
+      - 164
+      - 263
+      - 395
+      - 571
+      - 800
+      - 1122
+      - 1570
+      - 2198
+      - 3077
+      - 4301
+      - 6028
+      - null
+    parts_exp:
+      - 307
+      - 2075
+      - 4612

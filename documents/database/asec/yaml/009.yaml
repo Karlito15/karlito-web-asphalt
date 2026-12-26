@@ -1,0 +1,114 @@
+-
+  brand: Dodge
+  model: 'Challenger 392 Hemi Scat Pack'
+  car_class: D
+  max_stars: 3
+  stock:
+    rank: 899
+    stats:
+      - 283
+      - 62.2
+      - 36.1
+      - 50.71
+  no_eip:
+    rank: 2144
+    stats:
+      - 299.3
+      - 72.46
+      - 43.24
+      - 62.34
+  stars:
+    star_1:
+      rank: 1340
+      stats: [289.1, 65.85, 38.63, 54.86]
+    star_2:
+      rank: 1752
+      stats: [294.5, 69.25, 40.99, 58.73]
+    star_3:
+      rank: 2144
+      stats: [299.3, 72.46, 43.24, 62.34]
+    star_4:
+      rank: null
+      stats: [null, null, null, null]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: 399
+    nitro:
+      - 312
+      - 312
+      - 312
+      - 312
+  evo: false
+  bp_patterns:
+    star2: 12
+    star3: 30
+    star4: null
+    star5: null
+    star6: null
+    unlock: 20
+    exp_star2: 4761
+    exp_star3: 11903
+    exp_star4: null
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 7935
+  upg_patterns:
+    stars:
+      star_1: [5, 3, 3, 0, 0, null, null]
+      star_2: [8, 4, 4, 0, 0, null, null]
+      star_3: [10, 5, 5, 1, 1, null, null]
+      star_4: [null, null, null, null, null, null, null]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 1150
+      - 1900
+      - 3000
+      - 4500
+      - 6500
+      - 9000
+      - 12500
+      - 18000
+      - 25000
+      - 35000
+      - null
+      - null
+    parts_cost:
+      - 5000
+      - 10000
+      - null
+  upg_exp:
+    lvl_exp:
+      - 60
+      - 100
+      - 158
+      - 237
+      - 343
+      - 475
+      - 660
+      - 950
+      - 1320
+      - 1848
+      - null
+      - null
+      - null
+    parts_exp:
+      - 307
+      - 1537
+      - null

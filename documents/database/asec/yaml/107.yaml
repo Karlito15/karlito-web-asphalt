@@ -1,0 +1,115 @@
+-
+  brand: Lamborghini
+  model: Asterion
+  car_class: B
+  max_stars: 4
+  stock:
+    rank: 1809
+    stats:
+      - 320
+      - 73
+      - 37.51
+      - 58.07
+  no_eip:
+    rank: 2879
+    stats:
+      - 335.2
+      - 80.33
+      - 44.84
+      - 67.31
+  stars:
+    star_1:
+      rank: 2023
+      stats: [323.2, 74.48, 38.99, 59.95]
+    star_2:
+      rank: 2363
+      stats: [327.8, 76.79, 41.3, 62.86]
+    star_3:
+      rank: 2695
+      stats: [332.6, 79.01, 43.52, 65.77]
+    star_4:
+      rank: 2983
+      stats: [336.6, 81.05, 45.56, 68.21]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 12
+      - 64
+    rank: 139
+    stats:
+      - 2
+      - 0.95
+      - 0.95
+      - 1.19
+  speed:
+    air: 455
+    nitro:
+      - 350
+      - 350
+      - 350
+      - 350
+  evo: false
+  bp_patterns:
+    star2: 18
+    star3: 24
+    star4: 36
+    star5: null
+    star6: null
+    unlock: 40
+    exp_star2: 13509
+    exp_star3: 18012
+    exp_star4: 27018
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 30020
+  upg_patterns:
+    stars:
+      star_1: [4, 2, 2, 0, 0, 0, 0]
+      star_2: [7, 5, 5, 1, 1, 0, 0]
+      star_3: [9, 6, 6, 3, 4, 1, 0]
+      star_4: [11, 6, 6, 4, 4, 2, 2]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 2880
+      - 4700
+      - 7500
+      - 11300
+      - 16300
+      - 23000
+      - 32000
+      - 44500
+      - 62500
+      - 87500
+      - 122000
+      - null
+      - null
+    parts_cost:
+      - 20000
+      - 40000
+      - 120000
+  upg_exp:
+    lvl_exp:
+      - 147
+      - 240
+      - 384
+      - 578
+      - 834
+      - 1177
+      - 1638
+      - 2278
+      - 3200
+      - 4480
+      - 6246
+      - null
+      - null
+    parts_exp:
+      - 615
+      - 1768
+      - 3690

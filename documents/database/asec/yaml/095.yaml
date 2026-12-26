@@ -1,0 +1,115 @@
+-
+  brand: Ferrari
+  model: '296 GTB'
+  car_class: C
+  max_stars: 5
+  stock:
+    rank: 2310
+    stats:
+      - 330
+      - 73.9
+      - 43.46
+      - 25.14
+  no_eip:
+    rank: 3859
+    stats:
+      - 340.6
+      - 80.59
+      - 63.1
+      - 49.75
+  stars:
+    star_1:
+      rank: 2525
+      stats: [331.5, 74.83, 46.2, 28.56]
+    star_2:
+      rank: 2832
+      stats: [333.9, 76.07, 49.88, 33.77]
+    star_3:
+      rank: 3105
+      stats: [335.8, 77.2, 53.23, 38.26]
+    star_4:
+      rank: 3440
+      stats: [337.5, 78.93, 58.33, 42.57]
+    star_5:
+      rank: 4009
+      stats: [341.6, 81.23, 65, 52.13]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 178
+    stats:
+      - 1.2
+      - 0.77
+      - 2.25
+      - 2.82
+  speed:
+    air: 463
+    nitro:
+      - 355
+      - 355
+      - 355
+      - 355
+  evo: false
+  bp_patterns:
+    star2: 25
+    star3: 32
+    star4: 36
+    star5: 41
+    star6: null
+    unlock: 0
+    exp_star2: 19916
+    exp_star3: 25493
+    exp_star4: 28680
+    exp_star5: 32663
+    exp_star6: null
+    exp_unlock: 8250
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 0, 0, 0]
+      star_3: [8, 6, 6, 1, 0, 0, 0]
+      star_4: [10, 6, 8, 2, 2, 0, 0]
+      star_5: [12, 9, 9, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7130
+      - 11600
+      - 18600
+      - 27900
+      - 40300
+      - 56500
+      - 79000
+      - 110500
+      - 155000
+      - 216500
+      - 303000
+      - 425000
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 139
+      - 226
+      - 362
+      - 544
+      - 785
+      - 1101
+      - 1540
+      - 2154
+      - 3022
+      - 4221
+      - 5908
+      - 8287
+      - null
+    parts_exp:
+      - 375
+      - 2853
+      - 6432

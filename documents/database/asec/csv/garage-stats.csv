@@ -1,0 +1,365 @@
+Slug;Brand;Model;MinSpeed;MinAcceleration;MinHandling;MinNitro;MaxSpeed;MaxAcceleration;MaxHandling;MaxNitro
+acura-2017-nsx;Acura;"2017 NSX";306;75.7;48.17;36.81;323.5;84.32;63.02;54.66
+acura-nsx-gt3-evo;Acura;"NSX GT3 Evo";295;60.85;63.92;55.78;314.4;74.29;86.13;73.76
+ajlani-drakuma;Ajlani;Drakuma;419;77.5;38.68;46.25;441;81.56;47.91;60.58
+alfa-romeo-giulia-gtam;"Alfa Romeo";"Giulia GTAm";300;67.6;33.8;25.34;314;77.28;48.23;49.35
+apex-ap-0;Apex;AP-0;320;71.2;60.46;57.11;335.1;80.96;89.37;75.16
+apollo-evo;Apollo;Evo;335;75.7;43.93;45.17;355;85.46;70.34;65.79
+apollo-ie;Apollo;IE;335;75.7;47.64;51.09;348.3;84.65;73.17;69.12
+apollo-n;Apollo;N;360;73;42.36;47.57;374.1;80.32;58.13;60.57
+arash-af10;Arash;AF10;323;73.9;39.2;44.01;337;78.73;50.41;59.6
+arash-af8-falcon-edition;Arash;"AF8 Falcon Edition";321;70.3;53.41;62.99;332.6;76.74;66.01;76.94
+arash-imperium;Arash;Imperium;520;87.4;43.71;12.78;535.3;89.83;55.36;33.57
+ares-panther;Ares;Panther;355;75.7;45.8;14.13;368.6;83.84;70.82;49.07
+ares-s1;Ares;S1;296;75.7;62.03;52.29;307.8;89.55;78.93;68.93
+arrinera-hussarya-33;Arrinera;"Hussarya 33";340;71.2;44.4;25.68;352.1;78.53;59.47;47.71
+art-machines-by-jannarelly-aella-60;"Art Machines by Jannarelly";AElla-60;310;69.4;41.59;42.76;322.5;78.77;75.5;68.41
+artega-scalo-superelletra;Artega;"Scalo Superelletra";300;75.7;39.29;54.6;316.3;85.72;57.94;71.91
+aspark-owl;Aspark;Owl;400;82.99;45.79;35.67;414.7;89.4;51.75;51.27
+aston-martin-db11;"Aston Martin";DB11;322;66.7;38.03;43.92;340.6;74.2;43.21;55.4
+aston-martin-db12;"Aston Martin";DB12;325;67.6;53.87;53.87;343.2;74.11;69.68;77.89
+aston-martin-dbs-770-ultimate;"Aston Martin";"DBS 770 Ultimate";340;69.4;42.15;23.67;353.9;77.55;62.8;43.03
+aston-martin-dbs-gt-zagato;"Aston Martin";"DBS GT Zagato";340;69.4;55.63;49.64;361.9;80.65;75.77;78.17
+aston-martin-dbs-superleggera;"Aston Martin";"DBS Superleggera";339;69.4;48.04;51.53;355.4;79.16;70.74;73.88
+aston-martin-one77;"Aston Martin";ONE77;354;71.2;53.42;38.77;363.5;79.34;68.7;56.61
+aston-martin-v12-speedster;"Aston Martin";"V12 Speedster";300;68.5;37.23;42.72;313;80.12;57.28;62.51
+aston-martin-valhalla-concept-car;"Aston Martin";"Valhalla Concept Car";354;77.41;57.27;43.91;377.4;82.23;81.76;59.55
+aston-martin-valiant;"Aston Martin";Valiant;322;73;52.08;55.44;340.4;85.21;81.39;78.53
+aston-martin-valkyrie;"Aston Martin";Valkyrie;360;73;52.9;57.97;378.2;80.3;77.91;76.7
+aston-martin-valkyrie-amr-pro;"Aston Martin";"Valkyrie AMR Pro";403;79.3;40.96;35.87;415.8;85.38;51.75;51.37
+aston-martin-valour;"Aston Martin";Valour;322;73;39.83;28.55;331;78.23;56.43;60.73
+aston-martin-vantage-gt12;"Aston Martin";"Vantage GT12";322;68.5;64.33;61.21;337.8;78.26;86.85;80.46
+aston-martin-vantage-v12-2022;"Aston Martin";"Vantage V12 2022";322;69.4;31.91;21.82;331.1;75.84;39.15;42.5
+aston-martin-victor;"Aston Martin";Victor;360;70.3;54.85;47.57;371.4;78.33;76.84;69.63
+aston-martin-vulcan;"Aston Martin";Vulcan;328;73;39.63;50.33;343.5;78.7;47.8;64.79
+ats-automobili-corsa-rrturbo;"ATS Automobili";"Corsa RRTurbo";305;81.1;39.39;17.31;321.7;87.51;68.27;46.32
+ats-automobili-gt;"ATS Automobili";GT;380;76.6;40.02;32.17;391.1;81.47;52.12;46.85
+audi-r18-e-tron-quattro-2012;Audi;"R18 e-tron quattro 2012";390;73.9;40.79;37.21;400.4;78.77;55.32;54.21
+audi-r8-coupe-v10-performance-quattro;Audi;"R8 Coupe V10 performance quattro";331;72.1;42.45;17.35;341.2;76.99;64.17;48.62
+audi-r8-lmp1-2000;Audi;"R8 LMP1 2000";400;76.6;53.38;51.41;422.7;83.9;60.28;66.17
+automobili-pininfarina-b95;"Automobili Pininfarina";B95;380;82.99;43.26;12.68;395.9;86.93;60.35;45.07
+automobili-pininfarina-battista;"Automobili Pininfarina";Battista;350;82;56.8;54.76;368.5;88.49;80.45;78.26
+automobili-pininfarina-battista-edizione-nino-farina;"Automobili Pininfarina";"Battista Edizione Nino Farina";350;83.26;45.33;26.22;365.4;89.37;64.44;45.9
+bentley-batur;Bentley;Batur;347.9;71.2;56.55;55.53;363.5;80.84;79.51;75.18
+bentley-continental-gt-speed;Bentley;"Continental GT Speed";335;67.6;58.75;45.17;348.3;76.55;74.23;59.35
+bentley-continental-gt3;Bentley;"Continental GT3";285;65.8;45.88;26.23;300.8;74.74;72.52;52.13
+bentley-mulliner-bacalar;Bentley;"Mulliner Bacalar";322;67.6;46.32;36.23;340.4;77.38;67.26;55.86
+bentley-speed-8;Bentley;"Speed 8";355;79.3;47.34;40.91;367.1;86.53;68.34;58.91
+bertone-runabout;Bertone;Runabout;290;73;37.71;33.69;305.4;81.07;56.57;58.24
+bmw-3-0-csl-hommage;BMW;"3.0 CSL Hommage";280;63.1;44.02;39.88;297.4;73.39;50.08;51.2
+bmw-i8-roadster;BMW;"i8 Roadster";250;58.6;51.16;48.33;278.3;79.72;78.61;66.88
+bmw-m-hybrid-v8;BMW;"M Hybrid V8";335;75.7;45.41;47.14;355.8;81.4;67.1;69.84
+bmw-m4-gt3;BMW;"M4 GT3";320;69.4;45.4;53.29;333.3;79.46;53.36;63.69
+bmw-m4-gt4-evo;BMW;"M4 GT4 Evo";290;68.5;43.07;16.72;303;79.06;60.02;43.07
+bmw-m4-gts;BMW;"M4 GTS";305;65.8;43.9;38.58;326.5;73.72;51.19;52.48
+bmw-z4-lci-e89;BMW;"Z4 LCI E89";250;58.6;39.02;45.09;266.8;68.86;47.43;57.49
+bolwell-mk-x-nagari-500;Bolwell;"MK X Nagari 500";300;73;44.09;37.23;314.6;81.62;65.85;62.99
+brabham-bt62;Brabham;BT62;305;76.6;48.06;45.98;322;83.93;76.11;75.7
+bugatti-bolide;Bugatti;Bolide;489;80.47;40.27;12.34;497.1;84.28;51.07;27.5
+bugatti-centodieci;Bugatti;Centodieci;380;78.4;56.26;58.15;402.7;86.51;62.58;77.09
+bugatti-chiron;Bugatti;Chiron;420;77.5;38.75;53.33;443.4;84.4;45.62;63.63
+bugatti-chiron-pur-sport;Bugatti;"Chiron Pur Sport";380;79.3;58.69;38.66;397.8;87.01;73.62;65.32
+bugatti-chiron-super-sport-300;Bugatti;"Chiron Super Sport 300+";440;78.4;41.54;24.79;453.6;83.27;60.63;41.69
+bugatti-divo;Bugatti;Divo;380;78.4;52.2;57.07;396;85.7;61.48;73.99
+bugatti-eb110;Bugatti;EB110;336;67.6;45.51;39.92;348.4;76.18;66.08;58.82
+bugatti-la-voiture-noire;Bugatti;"La Voiture Noire";420;78.4;47.5;44;443.4;84.89;54.63;63.79
+bugatti-mistral;Bugatti;Mistral;420;77.5;50.12;30;459.8;81.56;57.68;50.42
+bugatti-tourbillon;Bugatti;Tourbillon;445;82;53.54;30.96;496.3;86.87;70.12;51.6
+bugatti-veyron-16-4-grand-sport-vitesse;Bugatti;"Veyron 16.4 Grand Sport Vitesse";410;76.6;40.2;37.48;419;81.06;49.15;50.72
+bxr-bailey-blade-gt1;BXR;"Bailey Blade GT1";434;74.8;40.34;54.29;449.5;80.48;46.87;70.66
+cadillac-cien-concept;Cadillac;"Cien Concept";350;68.5;30.04;50.68;368;76.55;36.14;61.1
+chevrolet-camaro-lt;Chevrolet;"Camaro LT";265;51.4;41.17;48.53;284.1;64.81;48.39;63.29
+chevrolet-camaro-zl1-50th-edition;Chevrolet;"Camaro ZL1 50th Edition";250;63.1;58.14;49.95;271;78.14;83.14;72.33
+chevrolet-corvette-c7-r;"Chevrolet Corvette";C7.R;295;71.2;34.77;35.9;307.6;80.48;47.08;57.03
+chevrolet-corvette-grand-sport;"Chevrolet Corvette";"Grand Sport";314;67.6;70.28;66.74;331.2;76.55;92.99;80.87
+chevrolet-corvette-grand-sport-4th-of-july-ed;"Chevrolet Corvette";"Grand Sport 4th of July Ed.";360;73;57.19;26.76;374.7;81.03;71.13;62.11
+chevrolet-corvette-stingray;"Chevrolet Corvette";Stingray;312;73;45.3;48.59;327.7;81.56;60.15;64.44
+chevrolet-corvette-zr1;"Chevrolet Corvette";ZR1;341;74.8;48.24;59.75;355.4;82.03;60.09;76.33
+chrysler-me412;Chrysler;ME412;385.8;67.6;54.84;48.95;399.1;74.9;66.52;63.39
+citroen-ds-survolt;Citroen;"DS Survolt";276;73;61.09;49.86;291.4;81.82;81.42;64.56
+citroen-gt-by-citroen;Citroen;"GT by Citroen";375;68.5;55.71;50.08;388.7;76.53;64.61;67.2
+czinger-21c;Czinger;21C;407;83.8;39.55;31.58;423.4;89.07;49.38;51.51
+de-tomaso-p72;"De Tomaso";P72;360;73.9;54.07;47.57;375.6;82.74;75.24;71.18
+de-tomaso-p900;"De Tomaso";P900;320;74.8;38.94;24.59;335.2;81.32;60.44;59.52
+deus-vayanne;Deus;Vayanne;420;82.9;37;20.67;438.7;86.55;47.61;47.08
+devel-sixteen;Devel;Sixteen;552;75.7;45.52;25.65;556.5;81.38;56.38;38.47
+dodge-challenger-392-hemi-scat-pack;Dodge;"Challenger 392 Hemi Scat Pack";283;62.2;36.1;50.71;299.3;72.46;43.24;62.34
+dodge-challenger-srt8;Dodge;"Challenger SRT8";292;64;26.45;23.08;308.6;71.92;39.84;46.24
+dodge-charger-srt-hellcat-redeye-widebody;Dodge;"Charger SRT Hellcat Redeye Widebody";327;64.9;39.54;34.68;342.6;76.31;51.13;58.64
+dodge-viper-acr;Dodge;"Viper ACR";285;68.5;55.81;50.95;303.9;77.32;86.2;68.94
+dodge-viper-gts;Dodge;"Viper GTS";340;73;40.65;56.62;353.5;80.33;45.29;67.54
+donkervoort-d8-gto-individual-series;Donkervoort;"D8 GTO Individual Series";286;76.6;52.62;44.88;300.3;85.42;85.09;62.77
+drako-gte;Drako;GTE;332;73;39.97;48.8;346.2;81.85;47.31;61.18
+ds-automobiles-ds-e-tense;"DS Automobiles";"DS E-Tense";250;59.5;45.09;51.56;270.1;76.07;81.27;72.3
+ds-automobiles-ds-e-tense-performance;"DS Automobiles";"DS E-Tense Performance";290.5;82;33.06;23;303.8;86.03;46.54;53.59
+exotic-rides-w70;"Exotic Rides";W70;313;73.9;40.46;43.05;329.7;80.21;45.2;56.71
+faraday-future-ffzero1;"Faraday Future";FFZero1;403;82;37.56;33.6;423;86.06;42.83;51.7
+ferrante-design-elytron;"Ferrante Design";Elytron;480;82;37.96;19.74;507.9;85.24;44.07;40.36
+ferrari-12-cilindri;Ferrari;"12 Cilindri";340;73.9;48.14;51.63;351.3;85.29;70.13;75.09
+ferrari-296-gt3-evo;Ferrari;"296 GT3 Evo";330;73.9;47.12;48.59;346.2;83.66;86.6;72.3
+ferrari-296-gtb;Ferrari;"296 GTB";330;73.9;43.46;25.14;341.6;81.23;65;52.13
+ferrari-488-challenge-evo;Ferrari;"488 Challenge Evo";330;73;47.13;50.55;351.2;82.76;77.11;76.98
+ferrari-488-gtb;Ferrari;"488 GTB";330;73;41.99;56.41;347.6;80.24;48.38;65.84
+ferrari-499p-modificata;Ferrari;"499P Modificata";340;75.7;51.89;51.64;358.6;84.54;85.32;77.85
+ferrari-599xx-evo;Ferrari;"599XX Evo";305;71.2;58.47;49.68;322;80.98;83.65;70.81
+ferrari-812-superfast;Ferrari;"812 Superfast";340;73.9;46.64;60.62;353.6;81.13;63.17;74.33
+ferrari-849-testarossa;Ferrari;"849 Testarossa";375;79.3;41.23;25.42;387.1;84.92;62.84;45.67
+ferrari-amalfi;Ferrari;Amalfi;320;70.3;53.29;43.72;335.2;77.63;75.27;63.13
+ferrari-daytona-sp3;Ferrari;"Daytona SP3";340;74.35;36.91;35.66;348.8;80.46;54.89;60.3
+ferrari-enzo-ferrari;Ferrari;"Enzo Ferrari";350;67.15;49.16;60.88;364.8;75.29;64.95;72.26
+ferrari-f12-berlinetta;Ferrari;"F12 Berlinetta";340;72.1;40.65;47.64;357.2;81.86;61.13;68.14
+ferrari-f12tdf;Ferrari;F12tdf;340;73.9;31.67;69.61;360.5;78.38;40.12;80.18
+ferrari-f40;Ferrari;F40;324;63.1;53.76;40.25;340.6;72.88;69.32;63.5
+ferrari-f50;Ferrari;F50;325;65.8;35.74;42.27;338.9;73.85;43.52;61.42
+ferrari-f8-tributo;Ferrari;"F8 Tributo";340;73.9;66.86;43.65;360.2;83.14;94.22;69.79
+ferrari-f80;Ferrari;F80;380;80.65;45.7;42.99;394;85.11;68.05;62.25
+ferrari-fxx-k;Ferrari;"FXX K";350;76.6;38.45;64.96;363.1;83.9;43.75;72.39
+ferrari-j50;Ferrari;J50;333;73.9;42.27;48.91;350.6;80.41;48.37;64.65
+ferrari-laferrari;Ferrari;LaFerrari;350;73;37.69;62.92;364.6;80.23;43.06;71.4
+ferrari-laferrari-aperta;Ferrari;"LaFerrari Aperta";350;73;60.62;48.65;366.2;81.03;82.48;70.1
+ferrari-monza-sp1;Ferrari;"Monza SP1";300;73.9;42.03;32.66;319.6;82.32;62.53;63.22
+ferrari-roma;Ferrari;Roma;320;69.4;46.11;51.38;331.7;77.45;60.49;66.78
+ferrari-sf90-stradale;Ferrari;"SF90 Stradale";340;77.5;66.86;49.64;355.4;86.83;93.51;69.9
+ferrari-sf90-xx-stradale;Ferrari;"SF90 XX Stradale";349;79.3;50.58;31.25;361.2;85.73;79.17;62.85
+ford-gt;Ford;GT;348;70.3;29.92;38.29;362.8;79.15;34.36;54.49
+ford-gt-frankie-edition;Ford;"GT Frankie Edition";355.3;70.3;45.82;57.42;371.8;79.14;58.82;74.63
+ford-gt-mk-ii;Ford;"GT MK II";300;76.6;57.8;49.12;315.5;86.26;79;67.88
+ford-gt-mk-iv;Ford;"GT MK IV";350;77.5;33.86;32.33;366.5;87.26;49.35;60.2
+ford-gt-mk-iv-tmnt-ed;Ford;"GT MK IV TMNT Ed.";350;77.5;44.57;45.59;367.9;87.14;57.59;63.38
+ford-mustang-mach-e-1400;Ford;"Mustang Mach-E 1400";290;74.8;36.37;36.37;299.8;83.66;53.98;61.36
+ford-mustang-rtr-spec-5-10th-anniv;Ford;"Mustang RTR Spec 5 10th Anniv.";322;67.6;39.11;63.13;335.2;75.65;46.89;73.82
+ford-mustang-rtr-spec-5-fd;Ford;"Mustang RTR Spec 5-FD";403;73.9;46.04;58.48;415;78.77;54.9;74.41
+ford-shelby-gr-1;Ford;"Shelby GR-1";305;64.9;51.53;45.98;321.7;75.32;69.6;66.63
+ford-shelby-gt350r;Ford;"Shelby GT350R";276;64.9;47.58;34.38;299.9;75.06;58.97;52.93
+ford-shelby-super-snake;Ford;"Shelby Super Snake";346.8;76.6;56.43;34.15;363.4;85.44;75.98;59.74
+ford-team-fordzilla-p1;Ford;"Team Fordzilla P1";358;82.9;42.19;41.16;382;87.72;53.75;60.72
+formula-e-gen-2-asphalt-edition;"Formula E";"Gen 2 Asphalt Edition";280;74.8;55.15;48.6;304.6;87.43;83.66;75.04
+formula-e-gen-3-evo-championship-edition;"Formula E";"Gen 3 Evo Championship Edition";322;83.62;46.32;41.99;335.4;90.29;71.21;59.35
+formula-e-gen4;"Formula E";GEN4;335;83.8;40.22;49.11;344.8;90.23;61.37;71.81
+fv-frangivento-asfane;"FV Frangivento";Asfane;360;74.8;46.27;43.41;373.9;82.03;69.13;67.63
+fv-frangivento-gt65;"FV Frangivento";GT65;355;75.7;34.21;26.49;371.1;81.8;51.98;54.39
+fv-frangivento-sorpasso-gt3;"FV Frangivento";"Sorpasso GT3";382.2;78.4;48.34;17.08;391.3;85.7;56.68;47.35
+genty-akylone;Genty;Akylone;354;75.7;49.56;53.16;371.7;82.93;67.81;70.35
+ginetta-akula;Ginetta;Akula;350;73.9;49.16;36.41;369.8;83.66;72.83;66.79
+ginetta-g60;Ginetta;G60;275;57.7;54.48;46.29;290.7;71.51;74.81;62.66
+glickenhaus-003s;Glickenhaus;003S;350;73;32.33;50.68;368.8;79.44;38.58;63.11
+glickenhaus-004c;Glickenhaus;004C;298;70.3;40.47;36.15;311.2;76.75;56.89;60.87
+glickenhaus-007s;Glickenhaus;007S;340;82.9;59.38;31.67;358.6;89.33;82.63;55.24
+hennessey-venom-f5;Hennessey;"Venom F5";500;76.6;41.76;24.07;512.3;80.66;49.07;45.61
+hennessey-venom-gt;Hennessey;"Venom GT";435;75.7;42.17;23.44;447.3;79.76;50.18;36.88
+honda-civic-type-r;Honda;"Civic Type-R";271;72.1;41.15;36.45;285.3;82.09;68.41;62.55
+htt-locus-plethore-lc750;HTT;"Locus Plethore LC750";398;74.8;59.9;55.7;414.5;78.04;75.86;84.58
+hyundai-ioniq-5-n;Hyundai;"Ioniq 5 N";260;75.03;41.28;18.03;275.9;88.63;80.51;63.38
+hyundai-n-vision-74;Hyundai;"N Vision 74";390;70.3;40.79;35;404.5;75.17;51.92;54.42
+icona-vulcano-spyder;Icona;"Vulcano Spyder";415;79.3;41.87;32.04;430.7;83.6;55.64;51.99
+icona-vulcano-titanium;Icona;"Vulcano Titanium";370;75.7;35.26;53.84;381.7;81.38;43.38;65.89
+inferno-automobili-inferno;"Inferno Automobili";Inferno;395;75.7;47.45;62.07;412.6;83.05;54.88;76.62
+inferno-automobili-settimo-cerchio;"Inferno Automobili";"Settimo Cerchio";410;81.1;46.64;23.73;447.1;84.34;61.43;39.21
+infinity-project-black-s;Infinity;"Project Black S";246.2;64;47.65;44.65;281.2;76.19;66.97;64.68
+italdesign-davinci;Italdesign;DaVinci;250;68.5;45.09;35.38;278.3;83.53;73.57;55.35
+italdesign-zerouno;Italdesign;Zerouno;330;71.2;47.13;38.82;341;79.25;58.34;54.1
+jaguar-c-x75;Jaguar;C-X75;354;66.7;57.27;57.27;369.2;75.54;73.17;74.12
+jaguar-f-type-svr;Jaguar;"F-Type SVR";322;66.7;43.33;34.31;341;75.55;49.28;50.12
+jaguar-xe-sv-project-8;Jaguar;"XE SV Project 8";322;68.5;33.35;37.19;338.7;78.28;48.14;62.98
+jaguar-xj220s-twr;Jaguar;"XJ220S TWR";368;70.3;50.19;67.37;383.2;75.17;60.57;82.21
+jaguar-xjr-15;Jaguar;XJR-15;307;71.2;48.28;44.33;320.4;80.82;70.91;61.06
+jaguar-xjr-9;Jaguar;XJR-9;394;60.4;53.61;64.18;412.3;69.24;59.33;84.95
+jaguar-xkr-s-gt;Jaguar;"XKR S GT";300;64.9;38.6;36.32;321.2;72.92;52.08;60.42
+kepler-motion;Kepler;Motion;322;78.4;40.55;40.07;338.5;86.45;48.72;61.18
+kimera-evo37;Kimera;EVO37;280;72.1;64.96;34.65;297.8;80.98;78.18;57.43
+koenigsegg-agera-rs;Koenigsegg;"Agera RS";447.2;74.8;49.16;43.12;484.8;79.67;60.03;58.86
+koenigsegg-cc850;Koenigsegg;CC850;465;77.5;40.99;24.33;478.3;82.37;54.39;40.57
+koenigsegg-ccxr;Koenigsegg;CCXR;400;72.1;56.75;53.66;412.2;79.4;79.09;71.51
+koenigsegg-chimera;Koenigsegg;Chimera;490;75.7;51.76;32.69;511.3;83.81;66.31;46.09
+koenigsegg-gemera;Koenigsegg;Gemera;400;82.9;50.01;28.92;413.1;88.58;66.06;48.36
+koenigsegg-jesko;Koenigsegg;Jesko;484;74.8;41.93;42.56;496.6;80.07;48.19;58.23
+koenigsegg-jesko-absolut;Koenigsegg;"Jesko Absolut";530;79.3;45.21;20.92;541;83.36;61.28;33.34
+koenigsegg-one-1;Koenigsegg;One:1;440;77.5;50.51;23.59;454.8;83.18;59.7;43.83
+koenigsegg-regera;Koenigsegg;Regera;440;74.8;41.54;42.73;457.1;80.88;48.75;52.48
+koenigsegg-sadair-s-spear;Koenigsegg;"Sadair's Spear";500;81.1;45.14;25.36;516.9;85.97;53.14;37.71
+ktm-x-bow-gtx;KTM;"X-Bow GTX";231;64.9;42.69;50.35;247.5;83.84;64.99;66.99
+lamborghini-asterion;Lamborghini;Asterion;320;73;37.51;58.07;336.6;81.05;45.56;68.21
+lamborghini-autentica;Lamborghini;Autentica;350;74.8;41.94;53.27;366.9;78.86;47.25;68.87
+lamborghini-aventador-j;Lamborghini;"Aventador J";350;73;49.16;62.92;363.8;79.83;73.1;77.86
+lamborghini-aventador-sv-coupe;Lamborghini;"Aventador SV Coupe";350;74.8;41.5;59.86;367.9;80.83;50.14;70.6
+lamborghini-aventador-svj-roadster;Lamborghini;"Aventador SVJ Roadster";351;73.9;40.83;42.62;364.7;81.13;73.73;73.93
+lamborghini-centenario;Lamborghini;Centenario;350;74.8;39.22;61.9;363.9;80.48;47.46;70.31
+lamborghini-countach-25th-anniversary;Lamborghini;"Countach 25th Anniversary";293;59.5;43.38;14.14;304.9;71.69;55.89;36.3
+lamborghini-countach-lpi-800-4;Lamborghini;"Countach LPI 800-4";355;74.8;55.84;52.24;373.4;81.23;85.96;72.4
+lamborghini-diablo-gt;Lamborghini;"Diablo GT";338;66.7;44.21;37.5;348.6;74.03;62.5;58.63
+lamborghini-egoista;Lamborghini;Egoista;350;78.4;49.16;65.98;366.4;84.48;61.54;72.02
+lamborghini-essenza-scv12;Lamborghini;"Essenza SCV12";318.3;76.15;49.51;47.37;340.8;85.1;75.84;74.27
+lamborghini-gallardo-lp-560-4;Lamborghini;"Gallardo LP 560-4";325;67.6;50.25;38.4;340.7;76.56;75.81;59.69
+lamborghini-huracan-evo-spyder;Lamborghini;"Huracan Evo Spyder";325;72.1;46.62;51.94;344;84.31;75.97;82.43
+lamborghini-huracan-sterrato;Lamborghini;"Huracan Sterrato";300;73.9;39.29;27.17;308.1;83.58;52.57;54.45
+lamborghini-huracan-sto;Lamborghini;"Huracan STO";310;73;50.01;39.02;320.3;85.88;73.05;57.09
+lamborghini-huracan-super-trofeo-evo;Lamborghini;"Huracan Super Trofeo Evo";290;72.1;46.42;31.01;303.7;82.59;63.48;54.41
+lamborghini-invencible;Lamborghini;Invencible;322;77.5;49.92;45.84;340.4;88.49;75.74;67.64
+lamborghini-manifesto;Lamborghini;Manifesto;350;82;56.04;38.45;372.1;87.62;83.71;59.33
+lamborghini-miura-concept;Lamborghini;"Miura Concept";330;65.8;39.8;38.82;346.2;72.32;54.97;60.38
+lamborghini-murcielago-lp-640-roadster;Lamborghini;"Murcielago LP 640 Roadster";342.3;69.4;49.88;37.84;354.1;77.54;67.18;61.13
+lamborghini-reventon-roadster;Lamborghini;"Reventon Roadster";340;69.4;51.14;55.63;356.3;78.35;67.65;74.41
+lamborghini-revuelto;Lamborghini;Revuelto;350;76.6;46.86;16.02;361.5;86.36;76.33;54.22
+lamborghini-sc18;Lamborghini;SC18;350;74.8;45.33;64.96;362.1;82.03;64;82.48
+lamborghini-sc20;Lamborghini;SC20;353.4;73.63;51.04;40.77;370.7;81.9;72.51;68.9
+lamborghini-sc63;Lamborghini;SC63;340;74.8;44.4;27.67;353.8;85.38;70.15;56.43
+lamborghini-sesto-elemento;Lamborghini;"Sesto Elemento";325;77.5;40.46;44.2;346.5;87.26;70.27;74.76
+lamborghini-sian-fkp-37;Lamborghini;"Sian FKP 37";350;74.8;68.27;69.04;368.1;82.1;91.28;81.18
+lamborghini-temerario;Lamborghini;Temerario;343;77.5;41.66;27.85;359.1;87.26;71.33;62.7
+lamborghini-terzo-millennio;Lamborghini;"Terzo Millennio";379;77.5;44;52.63;394.3;82.77;52.84;69.29
+lamborghini-veneno;Lamborghini;Veneno;355;73.9;53.52;61.51;370.2;81.2;62.39;78.79
+lego-technic-aston-martin-valkyrie;"LEGO Technic";"Aston Martin Valkyrie";360;73;50.17;43.41;372.3;81.04;65.74;59.77
+lego-technic-bmw-m4-gt3-evo;"LEGO Technic";"BMW M4 GT3 Evo";320;69.4;56.88;55.2;333.5;80.79;82.01;74.7
+lego-technic-bugatti-chiron-pur-sport;"LEGO Technic";"Bugatti Chiron Pur Sport";380;79.3;52.19;55.98;394.8;84.98;61.19;73.64
+lego-technic-chevrolet-corvette-stingray;"LEGO Technic";"Chevrolet Corvette Stingray";312;73;52.35;37.32;327.7;82.76;80.66;70.4
+lego-technic-ferrari-fxx-k;"LEGO Technic";"Ferrari FXX K";350;76.6;38.45;50.68;364.5;81.72;45.97;64.46
+lego-technic-lamborghini-revuelto;"LEGO Technic";"Lamborghini Revuelto";350;76.6;43.03;13.98;368.2;83.11;64.07;50.97
+lego-technic-mclaren-senna-gtr;"LEGO Technic";"McLaren Senna GTR";335;74.8;57.64;49.12;349.8;82.43;79.32;65.28
+lexus-electrified-sport-concept;Lexus;"Electrified Sport Concept";363;82;33.2;33.2;379.2;88.43;50.26;55.59
+lexus-lfa-nurburgring-package;Lexus;"LFA Nurburgring Package";325;67.6;43;30.67;337.3;74.12;61.05;62.13
+lotus-e-r9;Lotus;E-R9;353.4;79.3;47.96;26.4;365.2;87.44;68.4;51.8
+lotus-elise-sprint-220;Lotus;"Elise Sprint 220";234;59.5;54.8;47.82;270;82.25;83.47;72.71
+lotus-emeya;Lotus;Emeya;250;63.1;51.15;46.7;276.5;81.79;75.33;67.23
+lotus-emira;Lotus;Emira;290;59.5;43.07;31.91;307.2;70.87;57.45;53.42
+lotus-evija;Lotus;Evija;350;73;45.33;42.53;368.1;81.14;65.02;63.31
+lotus-evora-sport-410;Lotus;"Evora Sport 410";300;62.2;44.08;36.31;317.7;71.7;50.93;47.04
+lucid-air-sapphire;Lucid;"Air Sapphire";330;82;32.47;21.23;341.9;88.11;51.05;51.35
+maserati-alfieri;Maserati;Alfieri;305;60.4;29.33;51.53;335.7;74.43;41.38;72.91
+maserati-mc12;Maserati;MC12;330;66.7;47.13;9.5;342.9;76.48;72.36;38.94
+maserati-mc20;Maserati;MC20;325;73.9;61.13;45.65;335.7;81.63;90.78;75.84
+maserati-mc20-gt2;Maserati;"MC20 GT2";323;73.9;39.2;28.61;336.3;83.68;63.95;46.53
+mazda-furai;Mazda;Furai;290;71.2;43.07;30.12;305.5;80.95;57.23;49.67
+mazda-rx-7-spirit-r;Mazda;"RX-7 Spirit R";290;63.1;39.72;17.61;303.8;72.85;59.81;39.91
+mazzanti-evantra-millecavalli;Mazzanti;"Evantra Millecavalli";403;75.7;52.41;49.44;412.5;82.6;63.86;64.86
+mclaren-570s-spider;McLaren;"570S Spider";356;71.2;46.08;47.38;377.2;79.23;66.06;64.75
+mclaren-600lt-spider;McLaren;"600LT Spider";324;73.9;49.41;42.18;340.5;86.11;83.17;74.54
+mclaren-650s-gt3;McLaren;"650S GT3";340;73.9;59.38;57.63;357;84.34;85.82;78.22
+mclaren-750s-coupe;McLaren;"750S Coupe";332;75.7;51.01;50.76;348.8;83.02;65.3;67.36
+mclaren-765lt;McLaren;765LT;330;74.8;54.46;34.91;349.5;80.5;70.61;62.26
+mclaren-artura;McLaren;Artura;330;73;50.79;29.05;337.7;81.05;68.33;47.34
+mclaren-elva;McLaren;Elva;326;74.8;50.36;49.15;339.1;81.31;75.51;65.9
+mclaren-f1-lm;McLaren;"F1 LM";362;64.9;50.37;51.94;377.6;74.66;66.61;73.12
+mclaren-gt;McLaren;GT;326;71.2;53.99;34.61;339.1;80.98;69.09;57.31
+mclaren-p1;McLaren;P1;350;74.8;39.97;53.74;364.6;83.64;47.53;62.89
+mclaren-sabre;McLaren;Sabre;351;76.6;49.26;40.57;363.1;87.04;68.06;58.45
+mclaren-senna;McLaren;Senna;340;74.8;73.57;53.07;358.7;82.91;101.81;78.25
+mclaren-senna-gtr;McLaren;"Senna GTR";335;74.8;51.34;66.9;358;82.03;60.84;77.62
+mclaren-solus-gt;McLaren;"Solus GT";322;77.5;51.36;37.19;335.4;89.3;83.12;76.83
+mclaren-speedtail;McLaren;Speedtail;403;73;46.04;53.96;416.7;81.11;56.65;74.2
+mcmurtry-speirling;McMurtry;Speirling;320;86.5;49.7;37.03;331.7;90.52;80.62;61.7
+mercedes-benz-2022-showcar-vision-amg;Mercedes-Benz;"2022 Showcar Vision AMG";321;64.9;34.71;26.57;334.7;75.1;51.51;58.86
+mercedes-benz-amg-gt-s;Mercedes-Benz;"AMG GT S";310;65.8;35.63;39.96;329.4;71.34;42.69;54.66
+mercedes-benz-c-63-amg-dtm;Mercedes-Benz;"C 63 AMG DTM";306;69.4;48.17;48.86;322.1;80.81;72.85;68.98
+mercedes-benz-c11;Mercedes-Benz;C11;400;73;43.26;42.41;414.7;79.49;56.98;58.2
+mercedes-benz-clk-gtr;Mercedes-Benz;CLK-GTR;320;66.7;42.53;32.25;332.7;78.92;70.49;57.24
+mercedes-benz-mercedes-amg-gt-black-series;Mercedes-Benz;"Mercedes-AMG GT Black Series";325;71.2;43;50.97;335.7;81.79;60.83;67.41
+mercedes-benz-mercedes-amg-one;Mercedes-Benz;"Mercedes-AMG One";352;73.9;53.2;49.87;362.4;81.53;76.78;77.12
+mercedes-benz-silver-lightning;Mercedes-Benz;"Silver Lightning";380;76.6;54.63;27.83;392.6;83.03;76.07;54.32
+mercedes-benz-slr-mclaren;Mercedes-Benz;"SLR McLaren";334;67.6;43.84;54.93;353.3;78.18;66.6;79.54
+mercedes-benz-vision-one-eleven;Mercedes-Benz;"Vision One-Eleven";364.5;77.5;50.62;35.4;381;83.93;76.35;57.95
+mitsubishi-lancer-evolution-x-tekken-ed;Mitsubishi;"Lancer Evolution X Tekken Ed.";327.5;70.12;43.23;41.52;337.5;81.93;64.44;62.25
+mitsubishi-lancer-x-evolution;Mitsubishi;"Lancer X Evolution";250;42.4;46.3;54.8;270.1;55.03;53.79;68.19
+mosler-super-gt;Mosler;"Super GT";491;78.4;39.41;27.64;506.7;83.27;49.79;44.54
+naran-hyper-coupe;Naran;"Hyper Coupe";370;79.3;51.18;48.53;383.4;85.79;67.31;65.58
+nilu27-nilu;NILU27;Nilu;400;73;41.57;48.04;414.3;78.68;50.51;64.99
+nio-ep9;Nio;EP9;313;75.7;52.47;49.64;326.1;83.03;70.49;68.68
+nissan-370z-neon-ed;Nissan;"370Z Neon Ed.";250;53.2;49.95;35.38;271.1;83.26;82.91;65.22
+nissan-370z-nismo;Nissan;"370Z Nismo";250;53.2;52.37;41.85;268.5;66.61;81.83;67.07
+nissan-gt-r-neon-ed;Nissan;"GT-R Neon Ed.";333.5;76.6;47.48;35.17;361.4;87.55;89.35;67.55
+nissan-gt-r-nismo;Nissan;"GT-R Nismo";315;77.5;48.8;43.24;329.7;84.83;60.69;60.6
+nissan-gtr-50-italdesign;Nissan;"GTR-50 Italdesign";330;76.6;44.93;39.8;349.5;86.36;73.86;64.59
+nissan-leaf-nismo-rc;Nissan;"Leaf Nismo RC";220;69.4;38.17;48.27;244.5;78.87;59.91;65.03
+nissan-r390gt1;Nissan;R390GT1;354;69.4;45.71;34.66;373.5;76.72;52.63;55.45
+nissan-skyline-gt-r-r34;Nissan;"Skyline GT-R R34";383;74.8;52.5;12.76;396.2;81.23;76.33;39.08
+nissan-z-gt4;Nissan;"Z GT4";335;73;35.04;39.24;345;81.15;54.32;62.04
+noble-m600-speedster;Noble;"M600 Speedster";361;73;62;30.98;375.7;81.03;85.47;61.71
+pagani-huayra-bc;Pagani;"Huayra BC";350;71.2;46.1;73.11;365.4;80.04;63.11;86.75
+pagani-huayra-r;Pagani;"Huayra R";360;73;42.36;43.41;376.6;83.17;58.41;64.38
+pagani-imola;Pagani;Imola;360;73;47.83;51.73;378.9;80.23;72.17;71.14
+pagani-utopia-coupe;Pagani;"Utopia Coupe";350;73;60.62;50.68;367.9;81.03;80.63;77.19
+pagani-zonda-cinque;Pagani;"Zonda Cinque";351;69.4;50.02;46.7;369.7;79.84;74.76;73.22
+pagani-zonda-hp-barchetta;Pagani;"Zonda HP Barchetta";338;73;51.67;59.37;350.1;79.43;73.54;73.67
+pagani-zonda-r;Pagani;"Zonda R";353;75.7;41.77;48.95;368.3;84.54;57.29;67.54
+peugeot-9x8;Peugeot;9x8;330;82;61.79;48.59;344.3;90.03;94.15;69.94
+peugeot-inception;Peugeot;Inception;290;73.9;49.77;36.37;302.1;83.18;72.25;53.93
+peugeot-onyx;Peugeot;Onyx;360;73.9;63.83;35.08;370.6;81.93;84.82;59.61
+peugeot-sr1;Peugeot;SR1;290;57.7;32.35;8.68;310.5;71.51;52.39;31.19
+pininfarina-h2-speed;Pininfarina;"H2 Speed";300;69.4;57.8;39.06;316.3;78.22;86.05;58.34
+pininfarina-teorema;Pininfarina;Teorema;401.5;73.9;47.61;33.51;422.9;77.14;55.74;51.7
+porsche-718-cayman;Porsche;"718 Cayman";275;55.9;51.9;39.4;295.7;70.52;61.92;60.28
+porsche-718-cayman-gt4-clubsport;Porsche;"718 Cayman GT4 Clubsport";304;60.4;58.34;44.03;323.6;73.44;87.24;70.55
+porsche-718-cayman-pac-man-ed;Porsche;"718 Cayman Pac-Man Ed.";336.5;73;44.81;45.31;360;81.95;64.77;68.37
+porsche-911-50-years-porsche-design;Porsche;"911 50 Years Porsche Design";300;68.5;57.8;47.29;312.1;79.72;84.61;70.45
+porsche-911-carrera-rs-3-8;Porsche;"911 Carrera RS 3.8";270;55.9;39.13;11.68;296.9;70.52;65.24;35.55
+porsche-911-gt1-evolution;Porsche;"911 GT1 Evolution";310;66.7;45.1;55.83;329.8;75.15;53.7;68.88
+porsche-911-gt2-rs-clubsport;Porsche;"911 GT2 RS Clubsport";340;74.8;55.63;49.64;356.9;83.64;85.42;73.65
+porsche-911-gt3-r-rennsport;Porsche;"911 GT3 R rennsport";310;73;50.71;33.41;322.5;81.15;74.4;65.78
+porsche-911-gt3-rs;Porsche;"911 GT3 RS";312;71.2;52.35;52.35;339.4;85.84;92.97;86.39
+porsche-911-gt3-rs-2023;Porsche;"911 GT3 RS (2023)";296;73;57.27;45.04;316.2;83.58;82.56;66.09
+porsche-911-gts-coupe;Porsche;"911 GTS Coupe";312;64.9;41.08;42.95;328.8;71.21;45.85;56.6
+porsche-911-targa-4s;Porsche;"911 Targa 4S";303;64;29.2;18.15;315.1;75.37;41.57;38.35
+porsche-911-turbo-50-years;Porsche;"911 Turbo 50 Years";330;75.7;32.47;34.91;343.5;82.94;53.72;59.39
+porsche-917-living-legend;Porsche;"917 Living Legend";330;74.8;61.79;48.59;342.8;86.19;83.98;69.96
+porsche-918-spyder;Porsche;"918 Spyder";345;76.6;41.84;66.31;362.4;83.03;51.8;79.97
+porsche-918-spyder-asphalt-ed;Porsche;"918 Spyder Asphalt Ed.";394.6;77.05;49.5;43.1;408.7;81.92;60.9;65.95
+porsche-919-street;Porsche;"919 Street";360;80.2;55.63;37.16;372.3;87.83;85.29;62.21
+porsche-935-2019;Porsche;"935 (2019)";340;75.7;55.63;55.63;352;84.94;87.96;72.61
+porsche-935-dragonforce-ed;Porsche;"935 DragonForce Ed.";355;71.2;53.52;55.33;366.8;79.23;76.05;75.55
+porsche-963;Porsche;963;345;77.5;49.41;19.89;361;88.08;71.62;58.38
+porsche-boxster-25th;Porsche;"Boxster 25th";288;64;39.54;35.31;298.4;71.92;45.93;53.86
+porsche-carrera-gt;Porsche;"Carrera GT";330;68.5;61.79;60.32;347.8;78.67;84.88;82.91
+porsche-mission-r;Porsche;"Mission R";300;77.5;37.23;38.14;312.1;87.92;63.47;62.72
+porsche-panamera-turbo-s;Porsche;"Panamera Turbo S";315;81.1;38.51;26.22;326.3;88.03;72.48;58.56
+porsche-taycan-turbo-s;Porsche;"Taycan Turbo S";260;74.8;52.49;37.96;279.2;83.74;75.77;57.18
+praga-bohema;Praga;Bohema;300;68.5;54.37;47.29;315.7;80.72;80.22;69.65
+praga-r1;Praga;R1;268;74.8;42.12;38.73;283.3;87.8;62.25;60.92
+puritalia-berlinetta;Puritalia;Berlinetta;330;75.7;50.79;34.91;349.5;83.43;82.74;69.66
+raesr-aglaia;RAESR;Aglaia;425.2;80.2;39;32.54;439.3;85.88;47.8;46.08
+raesr-tachyon-speed;RAESR;"Tachyon Speed";389;73.45;44.85;43.75;400.3;77.91;53.44;59.94
+raesr-tartarus;RAESR;Tartarus;530;87.4;42.62;18.26;538.7;90.64;61.77;30.57
+renault-dezir;Renault;DeZir;275.7;55;44.86;51.55;293.2;65.56;69.43;68.44
+renault-r-s-01;Renault;"R.S. 01";300;73.9;42.37;54.6;320.7;83.68;61.38;72.01
+renault-trezor;Renault;TreZor;280;64;42.06;41.62;294.5;78.62;61.93;61.07
+rezvani-beast-x;Rezvani;"Beast X";282;73;48.48;46.21;299.5;84.62;69.2;63.68
+rimac-concept-one;Rimac;Concept_One;355;77.5;59.7;33.7;368.5;86.34;84.08;54.53
+rimac-concept-s;Rimac;"Concept S";365;78.85;46.73;41.74;376.3;84.53;79.09;69.86
+rimac-nevera;Rimac;Nevera;412;82.27;41.64;37.62;421.6;87.71;51.33;56.51
+rimac-nevera-r;Rimac;"Nevera R";431;84.52;39.3;18.59;444.5;87.93;48.12;36.29
+rimac-nevera-time-attack;Rimac;"Nevera Time Attack";400;84.34;45.79;28.92;409.7;89.13;63.68;45.99
+saleen-s1;Saleen;S1;290;67.6;57.15;58.71;305.3;76.74;82.8;74.07
+saleen-s7-twin-turbo;Saleen;"S7 Twin Turbo";402;62.2;62.89;60.64;429.9;69.5;68.97;77.31
+sin-r1-550;Sin;"R1 550";350;68.5;36.92;63.94;370.6;77.04;45.74;85
+spania-gta-2015-gta-spano;"Spania GTA";"2015 GTA Spano";373;73.9;49.08;53.09;383.7;81.2;59.72;69.97
+ssc-tuatara;SSC;Tuatara;482.8;74.8;42.34;38.72;490.6;82.51;48.77;62.04
+ssc-tuatara-striker;SSC;"Tuatara Striker";435;76.42;52.87;32.96;459;80.64;58.62;58.32
+ssc-ultimate-aero-tt;SSC;"Ultimate Aero TT";414;74.98;40.93;45.83;428.8;79.69;49.02;63.89
+techrules-at96-track-version;Techrules;"AT96 Track Version";350;77.5;52.98;46.61;364.6;85.53;75.74;69.65
+torino-design-super-sport;"Torino Design";"Super Sport";389;76.6;51.46;63.57;405.3;82.28;62.3;75.81
+toroidion-1mw;Toroidion;1MW;451;74.8;44.84;36.04;460.6;81.29;60.32;54.19
+toyota-gr-super-sport-concept;Toyota;"GR Super Sport Concept";350;77.5;37.69;16.02;364.8;85.64;56.7;45.09
+toyota-gr-supra-2023;Toyota;"GR Supra 2023";250;64.9;45.09;32.14;274.9;79.52;71.49;59.27
+toyota-gr-supra-racing-concept;Toyota;"GR Supra Racing Concept";298;63.1;43.89;30.69;312;71.98;61.16;53.66
+toyota-gt-one-road-version-ts020;Toyota;"GT-One Road Version (TS020)";371;67.6;59.26;48.62;385;78.45;71.91;69.55
+toyota-supra-rz-mark-iv;Toyota;"Supra RZ Mark IV";350;73;41.51;26.22;363.1;80.32;63.99;49.71
+trion-nemesis;Trion;Nemesis;434;73.9;39.45;35.29;450.7;79.98;48.49;44.79
+tushek-aeon-e;Tushek;"Aeon E";480;83.8;39.84;12.2;491.5;86.23;46.03;25.94
+tushek-aeon-r;Tushek;"Aeon R";450;85.33;37.97;26.31;465.1;89.63;50.8;37.95
+tushek-ts-900-racer-pro;Tushek;"TS 900 Racer Pro";380;79.3;55.44;44.08;395.2;86;73.71;61.51
+tvr-cerbera-speed-12;TVR;"Cerbera Speed 12";386;73.9;56.09;62.11;403.3;82.42;79.44;85.67
+tvr-griffith;TVR;Griffith;322;64;39.11;17.02;338.7;69.28;47.31;37.49
+tvr-sagaris;TVR;Sagaris;298;66.7;49.35;56.17;312.8;75.52;69.34;78.28
+ultima-rs;Ultima;RS;402;75.7;50.19;47.09;418.2;81.38;63.54;63.24
+vanda-electrics-dendrobium;"Vanda Electrics";Dendrobium;320;76.6;53.29;59.03;339.9;86.24;95.92;84.92
+vencer-sarthe;Vencer;Sarthe;340;67.6;48.14;29.67;350.5;74.12;62.87;46.83
+vision-1789;Vision;1789;380;74.8;44.08;47.32;390.2;81.29;59.91;72.19
+vlf-force-1-v10;VLF;"Force 1 V10";350;73.9;43.04;60.88;368.8;80.33;54.68;74.63
+volkswagen-electric-r;Volkswagen;"Electric R";270;82.45;37.85;50.84;290.5;88.5;57.91;67.93
+volkswagen-w12-coupe;Volkswagen;"W12 Coupe";357;68.5;57.23;30.21;370.5;79.08;84.44;54.64
+volkswagen-xl-sport-concept;Volkswagen;"XL Sport Concept";270;46.9;49.65;42.32;291.2;60.31;62.02;61.94
+w-motors-fenyr-supersport;"W Motors";"Fenyr Supersport";405;75.7;37.7;60.97;416.9;82.19;43.24;68.6
+w-motors-lykan-hypersport;"W Motors";"Lykan Hypersport";395;74.8;37;39.79;407.5;80.48;40.97;58.26
+w-motors-lykan-neon-edition;"W Motors";"Lykan Neon Edition";395;74.8;37.84;37.56;429.3;82.91;52.87;65.41
+zenvo-aurora-agil;Zenvo;"Aurora Agil";365;77.5;50.67;41.74;379.5;83.12;70.29;64.25
+zenvo-aurora-tur;Zenvo;"Aurora Tur";450;79.3;52.05;27.52;467.5;81.73;56.53;42.65
+zenvo-ts1-gt-anniversary;Zenvo;"TS1 GT Anniversary";402;74.8;37.49;47.09;418.2;81.29;46.66;63.43
+zenvo-tsr-s;Zenvo;TSR-S;325;74.8;50.25;40.34;342.4;85.38;82.88;67.36

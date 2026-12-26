@@ -1,0 +1,73 @@
+:root {
+    /* Generic */
+    --opacity: 0.350;
+    /* Sidebar */
+    --lte-sidebar-width: 250px;
+    /* Background */
+    --color-card-background: #1A202A;
+    --color-card-border: #293B4C;
+    /* Text */
+    --color-text: #F3F3F3;
+    /* Muted */
+    --color-muted: #8497A9;
+    /* Red */
+    --color-red: #C94B50;
+    --color-red-rgba: rgba(201, 75, 80, var(--opacity));
+    --color-red-border: #96363C;
+    --color-red-950: #320C11;
+    --color-red-900: #5E080B;
+    --color-red-700: #970F15;
+    --color-red-600: #BC1219;
+    --color-red-500: #DA1A22;
+    /* Gold */
+    --color-gold: #C6A15B;
+    --color-gold-rgba: rgba(198, 161, 91, var(--opacity));
+    --color-gold-border: #96763D;
+    --color-gold-950: #49300F;
+    --color-gold-900: #806024;
+    --color-gold-700: #B18A3A;
+    --color-gold-600: #D5AD55;
+    --color-gold-400: #F2D58A;
+    /* Blue */
+    --color-blue: #3978B9;
+    --color-blue-rgba: rgba(57, 120, 185, var(--opacity));
+    --color-blue-border: #285783;
+    --color-blue-950: #10243D;
+    --color-blue-900: #153F70;
+    --color-blue-700: #1765A5;
+    --color-blue-600: #168FD0;
+    --color-blue-400: #35C5F5;
+    /* Green */
+    --color-green: #328568;
+    --color-green-rgba: rgba(50, 133, 104, var(--opacity));
+    --color-green-border: #23634D;
+    --color-green-950: #102D25;
+    --color-green-900: #15513B;
+    --color-green-700: #16804F;
+    --color-green-600: #20AC68;
+    --color-green-400: #55E69A;
+    /* Grey */
+    --color-grey-950: #202329;
+    --color-grey-900: #414750;
+    --color-grey-700: #69727D;
+    --color-grey-500: #A0A8B1;
+    --color-grey-200: #DCE1E6;
+    /* Orange */
+    --color-orange-950: #66320B;
+    --color-orange-900: #A94F08;
+    --color-orange-700: #C8750B;
+    --color-orange-600: #E99A0B;
+    --color-orange-400: #FFD21A;
+    /* Purple */
+    --color-purple-950: #25133F;
+    --color-purple-900: #482477;
+    --color-purple-700: #7136AD;
+    --color-purple-600: #9848E8;
+    --color-purple-400: #C17AFF;
+    /* Yellow */
+    --color-yellow-950: #594600;
+    --color-yellow-900: #967000;
+    --color-yellow-700: #C99A00;
+    --color-yellow-600: #F0C000;
+    --color-yellow-400: #FFE52E;
+}

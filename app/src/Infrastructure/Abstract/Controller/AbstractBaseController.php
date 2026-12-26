@@ -9,6 +9,23 @@ use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 abstract class AbstractBaseController extends AbstractController
 {
     /**
+     * Page 404
+     *
+     * @param bool $bool
+     * @return void
+     */
+    protected function return404(bool $bool): void
+    {
+        if (!$bool) {
+            throw $this->createNotFoundException($this->translator->trans('error.class'));
+        }
+    }
+
+    /** STATIC METHODS */
+
+    /**
+     * Retourne un tableau pour le fil d'Arianne
+     *
      * @param array $datas
      * @return array
      */
@@ -27,21 +44,6 @@ abstract class AbstractBaseController extends AbstractController
 
         return $breadcrumb;
     }
-
-    /**
-     * Page 404
-     *
-     * @param bool $bool
-     * @return void
-     */
-    protected function return404(bool $bool): void
-    {
-        if (!$bool) {
-            throw $this->createNotFoundException($this->translator->trans('error.class'));
-        }
-    }
-
-    /** STATIC METHODS */
 
     /**
      * Retourne la lettre de la Class en minuscule

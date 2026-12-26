@@ -1,0 +1,34 @@
+{% extends '@App/themes/kw/bases/full.html.twig' %}
+
+{% block content %}
+    <div class="card my-2">
+        <div class="card-header">
+            <h1>{{ controller_name|raw }}</h1>
+        </div>
+
+        <div class="card-body">
+        {{ form_start(form) }}
+            {{ form_row(form) }}
+            {{ form_rest(form) }}
+        {#<span class="form-help">#}
+        {#	{{ form_help(form) }}#}
+        {#</span>#}
+        {#<div class="form-error">#}
+        {#	{{ form_errors(form) }}#}
+        {#</div>#}
+            <button class="btn btn-outline-success text-uppercase w-100">
+                {% if (app.current_route ends with 'update') %}{{ 'btn.update'|trans }}{% else %}{{ 'btn.create'|trans }}{% endif %}
+            </button>
+        {{ form_end(form) }}
+        </div>
+
+        <div class="card-footer">
+            <a class="btn btn-outline-warning text-uppercase w-100" href="{{ path(index|default('app.dashboard.index')) }}">
+                {{ 'btn.back'|trans }}
+            </a>
+{% if (app.current_route ends with 'update') %}
+            {% include '@App/themes/kw/contents/pages/_form_delete.html.twig' with {'entity': entity, 'link': delete} only %}
+{% endif %}
+        </div>
+    </div>
+{% endblock %}

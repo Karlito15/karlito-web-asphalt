@@ -1,0 +1,23 @@
+
+<div class="col">
+    <article class="box box--accent-top" id="three-columns"{# attributes #}>
+        {# Header #}
+        <div class="box-header">
+            <div class="box-icon">{{ this.icon() }}</div>
+            <div>
+                <div class="box-name text-uppercase">{{ this.title() }}</div>
+                <div class="box-desc">{{ this.desc() }}</div>
+            </div>
+            <div class="box-label">Intervalle<br>formMin.value – formMax.value</div>
+        </div>
+        {# Body #}
+        <div class="box-body">
+            <div class="{{ this.border() }}">
+                {{ form_label(form) }}
+                {{ form_widget(form) }}
+            </div>
+        </div>
+        {# Footer #}
+        <div class="box-footer"></div>
+    </article>
+</div>

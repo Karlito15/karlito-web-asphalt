@@ -1,0 +1,115 @@
+-
+  brand: Ferrari
+  model: F40
+  car_class: C
+  max_stars: 5
+  stock:
+    rank: 2054
+    stats:
+      - 324
+      - 63.1
+      - 53.76
+      - 40.25
+  no_eip:
+    rank: 3398
+    stats:
+      - 339.2
+      - 72.02
+      - 67.94
+      - 61.44
+  stars:
+    star_1:
+      rank: 2242
+      stats: [326.2, 64.35, 55.73, 43.22]
+    star_2:
+      rank: 2512
+      stats: [329.5, 66.02, 58.38, 47.69]
+    star_3:
+      rank: 2750
+      stats: [332.2, 67.54, 60.79, 51.55]
+    star_4:
+      rank: 3036
+      stats: [334.8, 69.86, 64.48, 55.26]
+    star_5:
+      rank: 3530
+      stats: [340.6, 72.88, 69.32, 63.5]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 154
+    stats:
+      - 1.7
+      - 1.02
+      - 1.63
+      - 2.43
+  speed:
+    air: 462
+    nitro:
+      - 354
+      - 354
+      - 354
+      - 354
+  evo: false
+  bp_patterns:
+    star2: 15
+    star3: 21
+    star4: 28
+    star5: 35
+    star6: null
+    unlock: 35
+    exp_star2: 12873
+    exp_star3: 18023
+    exp_star4: 24030
+    exp_star5: 30038
+    exp_star6: null
+    exp_unlock: 30038
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 0, 0, 0]
+      star_3: [8, 6, 6, 1, 0, 0, 0]
+      star_4: [10, 6, 8, 2, 2, 0, 0]
+      star_5: [12, 9, 9, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7130
+      - 11600
+      - 18600
+      - 27900
+      - 40300
+      - 56500
+      - 79000
+      - 110500
+      - 155000
+      - 216500
+      - 303000
+      - 425000
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 139
+      - 226
+      - 362
+      - 544
+      - 785
+      - 1101
+      - 1540
+      - 2154
+      - 3022
+      - 4221
+      - 5908
+      - 8287
+      - null
+    parts_exp:
+      - 375
+      - 2853
+      - 6432

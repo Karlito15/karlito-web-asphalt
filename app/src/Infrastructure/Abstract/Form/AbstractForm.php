@@ -6,7 +6,7 @@ namespace App\Infrastructure\Abstract\Form;
 
 use Symfony\Component\Form\AbstractType;
 
-abstract class AbstractForm extends AbstractType
+class AbstractForm extends AbstractType
 {
     /**
      * @return string
@@ -17,21 +17,31 @@ abstract class AbstractForm extends AbstractType
     }
 
     /**
+     * @return string
+     */
+    public static function attrClass(): string
+    {
+        return 'poppins-bold fs-5 text-white-50';
+    }
+
+    /**
+     * @return array
+     */
+    public static function attrSelectClass(): array
+    {
+        return [
+            'class' => self::attrClass(),
+        ];
+    }
+
+    /**
      * @return array<string, string>
      */
     public static function labelClass(): array
     {
         return [
-            'class' => 'fw-light',
+            'class' => 'fs-4 poppins-bold',
         ];
-    }
-
-    /**
-     * @return string
-     */
-    public static function attrClass(): string
-    {
-        return '';
     }
 
     /**
@@ -39,21 +49,7 @@ abstract class AbstractForm extends AbstractType
      */
     public static function labelAttrStat(): array
     {
-        return [
-            'class'     => 'fw-light text-center',
-        ];
-    }
-
-    /**
-     * @return array
-     */
-    public static function attrClassStat(): array
-    {
-        return [
-            'class'     => 'poppins-bold fs-4 text-center',
-            'min'       => 0,
-            'inputmode' => 'decimal',
-        ];
+        return [];
     }
 
     /**

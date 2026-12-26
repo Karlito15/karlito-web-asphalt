@@ -1,0 +1,115 @@
+-
+  brand: Lamborghini
+  model: Invencible
+  car_class: B
+  max_stars: 5
+  stock:
+    rank: 2319
+    stats:
+      - 322
+      - 77.5
+      - 49.92
+      - 45.84
+  no_eip:
+    rank: 3935
+    stats:
+      - 338.8
+      - 87.51
+      - 73.46
+      - 65.72
+  stars:
+    star_1:
+      rank: 2564
+      stats: [324.7, 78.87, 53.15, 49.04]
+    star_2:
+      rank: 2913
+      stats: [328.2, 81.07, 58.35, 53.19]
+    star_3:
+      rank: 3216
+      stats: [331.2, 83.1, 63.15, 56.76]
+    star_4:
+      rank: 3662
+      stats: [335.9, 85.81, 69.5, 62.37]
+    star_5:
+      rank: 4091
+      stats: [340.4, 88.49, 75.74, 67.64]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 12
+      - 64
+    rank: 188
+    stats:
+      - 1.9
+      - 1.16
+      - 2.73
+      - 2.31
+  speed:
+    air: 461
+    nitro:
+      - 354
+      - 354
+      - 354
+      - 354
+  evo: false
+  bp_patterns:
+    star2: 17
+    star3: 23
+    star4: 32
+    star5: 45
+    star6: null
+    unlock: 45
+    exp_star2: 15359
+    exp_star3: 20780
+    exp_star4: 28912
+    exp_star5: 40658
+    exp_star6: null
+    exp_unlock: 40658
+  upg_patterns:
+    stars:
+      star_1: [3, 3, 2, 0, 0, 0, 0]
+      star_2: [6, 6, 4, 0, 1, 0, 0]
+      star_3: [8, 7, 6, 1, 2, 0, 0]
+      star_4: [10, 7, 8, 5, 3, 0, 1]
+      star_5: [12, 8, 8, 5, 5, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7820
+      - 12800
+      - 20400
+      - 30600
+      - 44200
+      - 62000
+      - 86500
+      - 121500
+      - 170000
+      - 237500
+      - 333000
+      - 466000
+      - null
+    parts_cost:
+      - 50000
+      - 100000
+      - 300000
+  upg_exp:
+    lvl_exp:
+      - 176
+      - 289
+      - 461
+      - 691
+      - 998
+      - 1401
+      - 1954
+      - 2745
+      - 3842
+      - 5367
+      - 7525
+      - 10531
+      - null
+    parts_exp:
+      - 538
+      - 2905
+      - 8071

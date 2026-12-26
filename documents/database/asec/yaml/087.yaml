@@ -1,0 +1,115 @@
+-
+  brand: Ferrari
+  model: '599XX Evo'
+  car_class: C
+  max_stars: 5
+  stock:
+    rank: 2202
+    stats:
+      - 305
+      - 71.2
+      - 58.47
+      - 49.68
+  no_eip:
+    rank: 3697
+    stats:
+      - 320.4
+      - 80.12
+      - 81.43
+      - 68.95
+  stars:
+    star_1:
+      rank: 2412
+      stats: [307.3, 72.45, 61.66, 52.37]
+    star_2:
+      rank: 2716
+      stats: [310.6, 74.12, 65.96, 56.45]
+    star_3:
+      rank: 2982
+      stats: [313.4, 75.64, 69.87, 59.96]
+    star_4:
+      rank: 3290
+      stats: [316, 77.96, 75.84, 63.34]
+    star_5:
+      rank: 3843
+      stats: [322, 80.98, 83.65, 70.81]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 172
+    stats:
+      - 1.8
+      - 1.02
+      - 2.63
+      - 2.21
+  speed:
+    air: 429
+    nitro:
+      - 335
+      - 335
+      - 335
+      - 335
+  evo: false
+  bp_patterns:
+    star2: 25
+    star3: 32
+    star4: 36
+    star5: 41
+    star6: null
+    unlock: 0
+    exp_star2: 19916
+    exp_star3: 25493
+    exp_star4: 28680
+    exp_star5: 32663
+    exp_star6: null
+    exp_unlock: 8250
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 0, 0, 0]
+      star_3: [8, 6, 6, 1, 0, 0, 0]
+      star_4: [10, 6, 8, 2, 2, 0, 0]
+      star_5: [12, 9, 9, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7130
+      - 11600
+      - 18600
+      - 27900
+      - 40300
+      - 56500
+      - 79000
+      - 110500
+      - 155000
+      - 216500
+      - 303000
+      - 425000
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 139
+      - 226
+      - 362
+      - 544
+      - 785
+      - 1101
+      - 1540
+      - 2154
+      - 3022
+      - 4221
+      - 5908
+      - 8287
+      - null
+    parts_exp:
+      - 375
+      - 2853
+      - 6432

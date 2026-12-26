@@ -1,0 +1,365 @@
+Brand;Model;UpgSpeed;UpgAcceleration;UpgHandling;UpgNitro;UpgCommon;UpgRare;UpgEpic
+Acura;"2017 NSX";11;11;11;11;24;12;4
+"Aston Martin";DB11;10;10;10;10;24;4;4
+"Aston Martin";Vulcan;11;11;11;11;20;20;8
+BMW;"3.0 CSL Hommage";10;10;10;10;16;4;4
+BMW;"M4 GTS";10;10;10;10;16;4;4
+BMW;"Z4 LCI E89";10;10;10;10;20;4;0
+Bugatti;Chiron;13;13;13;13;28;20;16
+Cadillac;"Cien Concept";11;11;11;11;24;16;8
+Chevrolet;"Camaro LT";10;10;10;10;20;4;0
+Chevrolet;"Camaro ZL1 50th Edition";10;10;10;10;16;4;4
+"Chevrolet Corvette";"Grand Sport";12;12;12;12;32;20;8
+Dodge;"Challenger 392 Hemi Scat Pack";10;10;10;10;20;4;0
+Dodge;"Challenger SRT8";10;10;10;10;16;4;4
+Dodge;"Viper ACR";11;11;11;11;24;12;4
+Dodge;"Viper GTS";11;11;11;11;20;20;8
+"DS Automobiles";"DS E-Tense";10;10;10;10;20;4;0
+"Exotic Rides";W70;10;10;10;10;24;4;4
+Ferrari;"488 GTB";11;11;11;11;24;16;8
+Ferrari;"FXX K";12;12;12;12;28;20;12
+Ferrari;LaFerrari;12;12;12;12;24;20;12
+Ferrari;F12tdf;12;12;12;12;32;20;8
+Ford;GT;11;11;11;11;24;16;8
+Ford;"Shelby GT350R";11;11;11;11;28;8;4
+Glickenhaus;003S;11;11;11;11;24;16;8
+Icona;"Vulcano Titanium";12;12;12;12;28;20;12
+Jaguar;"F-Type SVR";11;11;11;11;24;16;8
+Koenigsegg;Regera;13;13;13;13;28;20;16
+Lamborghini;"Aventador SV Coupe";12;12;12;12;24;20;12
+Lamborghini;Centenario;12;12;12;12;28;20;12
+Lamborghini;"Terzo Millennio";13;13;13;13;28;20;16
+Lamborghini;Egoista;13;13;13;13;28;20;16
+Lamborghini;Asterion;11;11;11;11;24;16;6
+Lotus;"Evora Sport 410";10;10;10;10;16;4;4
+McLaren;P1;12;12;12;12;24;20;12
+Mercedes-Benz;"AMG GT S";10;10;10;10;16;4;4
+Mitsubishi;"Lancer X Evolution";10;10;10;10;20;4;0
+Nissan;"370Z Nismo";10;10;10;10;20;4;0
+Nissan;"GT-R Nismo";11;11;11;11;20;20;8
+Pagani;"Huayra BC";13;13;13;13;24;20;16
+Pininfarina;"H2 Speed";11;11;11;11;24;12;4
+Porsche;"911 GTS Coupe";10;10;10;10;24;4;4
+Porsche;"718 Cayman";11;11;11;11;28;8;4
+Porsche;"918 Spyder";12;12;12;12;24;20;12
+Rezvani;"Beast X";11;11;11;11;24;12;4
+Trion;Nemesis;13;13;13;13;28;20;16
+VLF;"Force 1 V10";12;12;12;12;24;20;12
+Volkswagen;"XL Sport Concept";10;10;10;10;20;4;0
+"W Motors";"Fenyr Supersport";13;13;13;13;28;20;12
+"W Motors";"Lykan Hypersport";12;12;12;12;28;20;12
+Ferrari;J50;11;11;11;11;20;20;8
+Lotus;"Elise Sprint 220";11;11;11;11;28;8;4
+Genty;Akylone;13;13;13;13;24;20;16
+Maserati;Alfieri;11;11;11;11;24;12;4
+McLaren;"570S Spider";13;13;13;13;24;20;16
+Sin;"R1 550";12;12;12;12;32;20;8
+Apollo;N;12;12;12;12;32;20;8
+Vencer;Sarthe;12;12;12;12;36;16;8
+Zenvo;"TS1 GT Anniversary";13;13;13;13;28;20;9
+Lamborghini;"Huracan Evo Spyder";12;12;12;12;32;20;8
+Lamborghini;"Aventador J";12;12;12;12;24;20;12
+Mercedes-Benz;"SLR McLaren";12;12;12;12;32;20;8
+Ferrari;"812 Superfast";12;12;12;12;24;20;12
+Ferrari;"LaFerrari Aperta";13;13;13;13;24;20;16
+Ginetta;G60;11;11;11;11;28;8;4
+Koenigsegg;Jesko;13;13;13;13;28;20;12
+Porsche;"911 Targa 4S";11;11;11;11;28;8;4
+Arrinera;"Hussarya 33";12;12;12;12;36;16;8
+Artega;"Scalo Superelletra";11;11;11;11;24;12;4
+"Aston Martin";"Vantage GT12";12;12;12;12;32;20;8
+McLaren;Senna;13;13;13;13;28;20;16
+Porsche;"911 GT3 RS";13;13;13;13;32;20;12
+TVR;Griffith;11;11;11;11;28;8;4
+"Aston Martin";"DBS Superleggera";12;12;12;12;32;20;8
+"Automobili Pininfarina";Battista;13;13;13;13;28;20;16
+"Vanda Electrics";Dendrobium;13;13;13;13;24;20;16
+"Chevrolet Corvette";ZR1;12;12;12;12;24;20;12
+Ford;"Shelby GR-1";11;11;11;11;24;12;4
+Italdesign;Zerouno;11;11;11;11;24;16;8
+Mazda;Furai;11;11;11;11;28;8;4
+Nissan;"Leaf Nismo RC";10;10;10;10;20;4;0
+Rimac;Nevera;13;13;13;13;28;20;11
+Techrules;"AT96 Track Version";13;13;13;13;24;20;16
+Honda;"Civic Type-R";11;11;11;11;28;8;4
+Lotus;Evija;9;9;9;9;18;6;0
+Porsche;"Carrera GT";12;12;12;12;32;20;8
+Porsche;"718 Cayman GT4 Clubsport";12;12;12;12;36;16;8
+Porsche;"Taycan Turbo S";11;11;11;11;28;8;4
+Porsche;"911 GT1 Evolution";11;11;11;11;24;16;8
+Porsche;"911 GT2 RS Clubsport";13;13;13;13;24;20;16
+Lamborghini;"Sian FKP 37";12;12;12;12;26;16;0
+Lamborghini;Veneno;13;13;13;13;28;20;4
+Lamborghini;"Gallardo LP 560-4";12;12;12;12;36;16;8
+Lamborghini;SC18;10;10;10;10;20;16;0
+McLaren;"F1 LM";13;13;13;13;32;20;12
+BXR;"Bailey Blade GT1";13;13;13;13;28;20;16
+"Chevrolet Corvette";C7.R;12;12;12;12;36;16;2
+"Chevrolet Corvette";Stingray;10;10;10;10;16;8;0
+Ford;"GT MK II";9;9;9;9;24;14;0
+SSC;Tuatara;13;13;13;13;28;20;16
+Apex;AP-0;12;12;12;12;32;20;8
+"Aston Martin";"Valhalla Concept Car";13;13;13;13;24;20;16
+Bentley;"Continental GT3";11;11;11;11;28;8;1
+Bentley;"Mulliner Bacalar";12;12;12;12;36;16;8
+Jaguar;C-X75;4;4;4;4;6;0;0
+McLaren;Speedtail;12;12;12;12;26;16;4
+Ferrari;"F8 Tributo";8;8;8;8;20;8;0
+Ferrari;"599XX Evo";12;12;12;12;36;16;2
+Ferrari;"Enzo Ferrari";12;12;12;12;32;20;8
+Ferrari;"SF90 Stradale";13;13;13;13;28;20;16
+Ferrari;"488 Challenge Evo";13;13;13;13;32;20;3
+Ferrari;F40;12;12;12;12;36;16;2
+Apollo;IE;12;12;12;12;32;20;8
+BMW;"i8 Roadster";9;9;9;9;20;2;0
+Bugatti;Divo;3;2;2;2;1;0;0
+Bugatti;"La Voiture Noire";8;8;8;8;24;8;0
+Citroen;"GT by Citroen";12;12;12;12;20;18;8
+Lamborghini;"Huracan Super Trofeo Evo";12;12;12;12;32;16;7
+Peugeot;Onyx;12;12;12;12;20;18;0
+Acura;"NSX GT3 Evo";12;12;12;12;36;16;0
+Aspark;Owl;13;13;13;13;28;20;16
+"Inferno Automobili";Inferno;8;8;8;8;24;8;0
+"Inferno Automobili";"Settimo Cerchio";0;0;0;0;0;0;0
+Infinity;"Project Black S";6;9;6;6;16;2;0
+Nio;EP9;7;7;6;6;19;2;0
+"ATS Automobili";"Corsa RRTurbo";11;11;11;11;24;12;4
+Ferrari;Roma;9;9;9;9;20;16;2
+Italdesign;DaVinci;4;4;4;4;12;0;0
+Lamborghini;"Murcielago LP 640 Roadster";12;12;12;12;32;20;8
+Lamborghini;"Essenza SCV12";12;12;12;12;32;20;8
+Mazzanti;"Evantra Millecavalli";0;0;0;0;0;0;0
+Pagani;Imola;12;12;12;12;20;18;1
+"Aston Martin";Victor;12;12;12;12;20;18;2
+"Aston Martin";Valkyrie;8;8;8;8;16;8;0
+Renault;"R.S. 01";12;12;12;12;36;16;8
+Volkswagen;"W12 Coupe";13;13;13;13;32;20;12
+Zenvo;TSR-S;12;12;12;12;32;20;2
+"Aston Martin";"V12 Speedster";11;11;11;11;24;12;4
+Bugatti;"Veyron 16.4 Grand Sport Vitesse";2;2;2;2;0;0;0
+Hennessey;"Venom F5";0;0;0;0;0;0;0
+Lamborghini;"Aventador SVJ Roadster";7;7;7;7;16;4;0
+Lamborghini;SC20;6;6;6;6;16;4;0
+McLaren;Elva;9;9;9;9;26;12;0
+Drako;GTE;5;5;5;5;8;0;0
+"LEGO Technic";"McLaren Senna GTR";2;2;2;2;0;0;0
+Pagani;"Zonda HP Barchetta";12;12;12;12;24;20;0
+RAESR;"Tachyon Speed";4;4;3;3;12;0;0
+Renault;TreZor;9;9;8;9;23;1;0
+Rimac;Concept_One;12;12;12;12;20;18;8
+Toroidion;1MW;0;0;0;0;0;0;0
+Volkswagen;"Electric R";6;6;6;6;12;0;0
+Arash;AF10;11;11;11;11;24;16;8
+Glickenhaus;004C;12;12;12;12;36;16;8
+Glickenhaus;007S;13;13;13;13;24;20;16
+Koenigsegg;Gemera;13;13;13;13;28;20;4
+Lotus;Emira;11;11;11;11;28;8;4
+McLaren;GT;12;12;12;12;36;16;8
+Naran;"Hyper Coupe";0;0;0;0;0;0;0
+Nissan;"GTR-50 Italdesign";12;12;12;12;32;20;8
+Pagani;"Zonda R";5;5;5;5;12;0;0
+Saleen;S1;7;7;7;7;20;2;0
+"Aston Martin";ONE77;12;12;12;12;32;20;8
+McLaren;"Senna GTR";12;12;12;12;24;20;12
+Puritalia;Berlinetta;12;12;12;12;32;20;8
+Ultima;RS;13;13;13;13;28;20;16
+Vision;1789;12;12;12;12;26;16;0
+Arash;"AF8 Falcon Edition";5;5;5;5;8;0;0
+Bolwell;"MK X Nagari 500";0;0;0;0;0;0;0
+Brabham;BT62;8;8;8;8;24;0;0
+Tushek;"TS 900 Racer Pro";0;0;0;0;0;0;0
+Lamborghini;"Sesto Elemento";13;13;13;13;32;20;12
+Lamborghini;"Countach 25th Anniversary";2;2;2;2;0;0;0
+Lamborghini;"Countach LPI 800-4";10;10;10;10;20;10;0
+Lamborghini;"Miura Concept";9;9;9;9;24;2;0
+Lamborghini;"Diablo GT";12;12;12;12;36;16;8
+Lamborghini;"Reventon Roadster";8;8;8;8;26;6;0
+Bentley;"Continental GT Speed";1;1;1;1;0;0;0
+Bugatti;EB110;12;12;12;12;36;16;8
+Bugatti;Centodieci;6;6;6;6;16;4;0
+Ferrari;"Monza SP1";11;11;11;11;24;12;4
+McLaren;"600LT Spider";12;12;12;12;32;20;3
+McLaren;765LT;12;12;12;12;32;20;8
+Pagani;"Huayra R";6;6;6;6;10;0;0
+Renault;DeZir;7;7;7;7;20;0;0
+Ajlani;Drakuma;0;0;0;0;0;0;0
+Jaguar;"XE SV Project 8";0;0;0;0;0;0;0
+Koenigsegg;"Agera RS";13;13;13;13;28;20;5
+Nissan;R390GT1;8;8;8;8;26;6;0
+Peugeot;SR1;6;6;6;6;12;0;0
+Ares;S1;12;12;12;12;36;16;8
+Bugatti;Bolide;13;13;13;13;28;20;8
+Chrysler;ME412;0;0;0;0;0;0;0
+"Faraday Future";FFZero1;2;2;2;2;0;0;0
+Jaguar;"XJ220S TWR";0;0;0;0;0;0;0
+McLaren;"650S GT3";7;7;7;7;16;4;0
+Peugeot;9x8;13;13;13;13;24;20;16
+Porsche;"Boxster 25th";2;2;2;2;0;0;0
+Praga;R1;7;7;7;7;20;0;0
+Donkervoort;"D8 GTO Individual Series";11;11;11;11;24;12;4
+Ferrari;F50;4;3;3;4;3;0;0
+Mercedes-Benz;"Mercedes-AMG GT Black Series";12;12;12;12;36;16;8
+"Spania GTA";"2015 GTA Spano";0;0;0;0;0;0;0
+"Torino Design";"Super Sport";8;8;8;8;24;8;0
+"FV Frangivento";"Sorpasso GT3";3;3;3;3;12;0;0
+Jaguar;XJR-9;5;5;5;5;12;0;0
+Kepler;Motion;0;0;0;0;0;0;0
+Koenigsegg;CCXR;3;3;3;3;12;0;0
+KTM;"X-Bow GTX";10;10;10;10;20;4;0
+Lamborghini;Revuelto;13;13;13;13;32;20;12
+Maserati;MC12;6;6;6;6;18;0;0
+Apollo;Evo;5;5;5;5;10;0;0
+BMW;"M4 GT3";6;6;6;6;0;0;0
+"De Tomaso";P72;6;6;6;6;16;4;0
+Mercedes-Benz;CLK-GTR;7;7;7;7;12;0;0
+Porsche;"Panamera Turbo S";11;11;11;11;30;12;0
+Porsche;"935 (2019)";13;13;13;13;24;20;16
+Jaguar;XJR-15;0;0;0;0;0;0;0
+Koenigsegg;CC850;0;0;0;0;0;0;0
+McLaren;"Solus GT";12;12;12;12;32;20;8
+Nissan;"370Z Neon Ed.";4;4;4;4;12;0;0
+Noble;"M600 Speedster";9;9;9;9;20;8;0
+Saleen;"S7 Twin Turbo";3;3;3;3;12;0;0
+Bugatti;"Chiron Super Sport 300+";8;8;8;8;24;8;0
+Deus;Vayanne;3;3;3;3;12;0;0
+Ford;"Mustang Mach-E 1400";12;12;12;12;32;20;0
+Maserati;MC20;8;8;8;8;26;6;0
+McLaren;Artura;6;6;6;6;12;0;0
+Rimac;"Concept S";6;6;6;6;16;0;0
+"Aston Martin";"DBS GT Zagato";3;3;3;3;12;0;0
+Devel;Sixteen;13;13;13;13;28;20;16
+Ferrari;"296 GTB";12;12;12;12;36;16;8
+Ford;"Team Fordzilla P1";4;4;4;4;8;0;0
+Lamborghini;Invencible;12;12;12;12;32;20;8
+Mercedes-Benz;"2022 Showcar Vision AMG";9;9;8;8;22;7;0
+"Alfa Romeo";"Giulia GTAm";6;6;6;6;12;0;0
+"ATS Automobili";GT;2;2;2;2;0;0;0
+Ferrari;"Daytona SP3";10;10;10;10;24;2;0
+"Formula E";"Gen 2 Asphalt Edition";12;12;12;12;36;16;8
+Lamborghini;"Huracan STO";0;0;0;0;0;0;0
+Pagani;"Utopia Coupe";5;5;5;5;12;0;0
+"W Motors";"Lykan Neon Edition";0;0;0;0;0;0;0
+"Aston Martin";"Vantage V12 2022";7;6;6;6;12;0;0
+"De Tomaso";P900;12;12;12;12;36;16;4
+"FV Frangivento";Asfane;8;8;8;8;20;8;0
+Lamborghini;SC63;11;11;11;11;30;18;4
+Porsche;"911 Carrera RS 3.8";11;11;11;11;28;8;4
+Zenvo;"Aurora Tur";13;13;13;13;28;20;1
+"Aston Martin";DB12;2;3;2;2;0;0;0
+Lotus;E-R9;13;13;13;13;32;20;12
+Maserati;"MC20 GT2";6;6;6;6;18;0;0
+McMurtry;Speirling;7;7;7;7;12;0;0
+Nissan;"GT-R Neon Ed.";5;5;5;5;12;0;0
+Bugatti;"Chiron Pur Sport";13;13;13;13;28;20;16
+Ferrari;"SF90 XX Stradale";8;8;8;8;20;8;0
+Ford;"GT Frankie Edition";8;8;8;8;18;6;0
+Ford;"Mustang RTR Spec 5 10th Anniv.";0;0;0;0;0;0;0
+Koenigsegg;"Jesko Absolut";0;0;0;0;0;0;0
+Lamborghini;Autentica;10;10;10;10;26;1;0
+Porsche;"Mission R";6;6;6;6;14;0;0
+"Aston Martin";Valour;7;7;7;7;20;4;0
+"Automobili Pininfarina";"Battista Edizione Nino Farina";13;13;13;13;24;20;16
+Bugatti;Mistral;10;10;10;10;26;10;4
+Czinger;21C;13;13;13;13;28;20;7
+Lamborghini;Temerario;13;13;13;13;32;20;12
+Mercedes-Benz;"Vision One-Eleven";13;13;13;13;24;20;16
+Rimac;"Nevera Time Attack";13;13;13;13;28;20;16
+TVR;Sagaris;9;9;9;9;16;0;0
+"DS Automobiles";"DS E-Tense Performance";8;8;8;8;18;2;0
+Ferrari;"499P Modificata";13;13;13;13;28;20;16
+Ford;"Shelby Super Snake";2;2;2;2;0;0;0
+Jaguar;"XKR S GT";8;8;8;8;20;2;0
+McLaren;Sabre;13;13;13;13;24;20;6
+Pininfarina;Teorema;0;0;0;0;0;0;0
+Porsche;"911 Turbo 50 Years";0;0;0;0;0;0;0
+RAESR;Tartarus;0;0;0;0;0;0;0
+"FV Frangivento";GT65;10;10;10;10;30;16;2
+HTT;"Locus Plethore LC750";6;6;6;5;15;2;0
+Kimera;EVO37;10;10;10;10;24;8;0
+"LEGO Technic";"Chevrolet Corvette Stingray";7;7;7;7;22;2;0
+Porsche;"911 50 Years Porsche Design";4;4;4;0;7;0;0
+Praga;Bohema;0;0;0;0;0;0;0
+Ford;"GT MK IV";6;6;6;6;14;2;0
+Hyundai;"Ioniq 5 N";9;9;9;9;22;8;0
+Hyundai;"N Vision 74";3;3;3;3;12;0;0
+Lexus;"Electrified Sport Concept";8;8;8;8;16;4;0
+SSC;"Tuatara Striker";4;4;4;4;12;0;0
+Toyota;"GR Super Sport Concept";3;3;3;3;10;0;0
+Toyota;"GR Supra 2023";7;7;7;7;16;0;0
+"Formula E";"Gen 3 Evo Championship Edition";12;12;12;12;32;20;8
+"LEGO Technic";"Aston Martin Valkyrie";3;3;3;3;6;0;0
+Mercedes-Benz;"Mercedes-AMG One";10;10;10;10;20;16;1
+Nissan;"Z GT4";12;12;12;12;36;16;8
+SSC;"Ultimate Aero TT";10;10;10;10;26;10;4
+Toyota;"GR Supra Racing Concept";7;7;7;7;12;0;0
+Arash;Imperium;3;3;3;3;8;0;0
+Citroen;"DS Survolt";7;7;7;7;20;2;0
+Ferrari;"F12 Berlinetta";10;10;10;10;30;16;0
+"LEGO Technic";"Ferrari FXX K";6;6;6;6;12;0;0
+"LEGO Technic";"Lamborghini Revuelto";0;0;0;0;0;0;0
+Mercedes-Benz;"Silver Lightning";13;13;13;13;28;20;10
+Mosler;"Super GT";10;10;10;10;26;10;0
+Pagani;"Zonda Cinque";3;3;3;3;12;0;0
+"Aston Martin";"DBS 770 Ultimate";8;8;8;8;24;2;0
+"Automobili Pininfarina";B95;6;6;6;6;16;0;0
+BMW;"M Hybrid V8";10;10;10;10;30;16;2
+Ford;"Mustang RTR Spec 5-FD";8;8;8;8;16;8;0
+Koenigsegg;One:1;2;2;2;2;0;0;0
+Lotus;Emeya;1;1;1;1;0;0;0
+RAESR;Aglaia;6;6;6;6;16;4;0
+Dodge;"Charger SRT Hellcat Redeye Widebody";6;6;6;6;18;0;0
+Koenigsegg;Chimera;3;3;3;3;8;0;0
+"LEGO Technic";"Bugatti Chiron Pur Sport";3;3;3;3;12;0;0
+McLaren;"750S Coupe";8;8;8;8;26;6;0
+Mercedes-Benz;"C 63 AMG DTM";6;6;6;6;18;0;0
+Tushek;"Aeon E";2;2;2;2;7;0;0
+Zenvo;"Aurora Agil";10;10;10;10;20;16;0
+Icona;"Vulcano Spyder";0;0;0;0;0;0;0
+"LEGO Technic";"BMW M4 GT3 Evo";0;0;0;0;0;0;0
+Lexus;"LFA Nurburgring Package";8;8;8;8;24;2;0
+NILU27;Nilu;0;0;0;1;0;0;0
+Porsche;"935 DragonForce Ed.";0;0;0;0;0;0;0
+Rimac;"Nevera R";3;3;3;3;8;0;0
+Ares;Panther;11;11;11;11;26;12;2
+"Ferrante Design";Elytron;2;2;2;2;0;0;0
+Ferrari;"12 Cilindri";8;8;8;8;18;6;0
+Lamborghini;"Huracan Sterrato";3;3;3;3;8;0;0
+Mercedes-Benz;C11;1;1;1;1;0;0;0
+Porsche;"917 Living Legend";6;6;6;6;20;2;0
+Porsche;"918 Spyder Asphalt Ed.";5;5;5;5;12;0;0
+Porsche;"919 Street";10;10;10;10;20;16;0
+Porsche;"911 GT3 R rennsport";10;10;10;10;28;8;0
+Audi;"R18 e-tron quattro 2012";2;2;2;2;0;0;0
+Audi;"R8 Coupe V10 performance quattro";8;8;8;8;23;2;0
+Audi;"R8 LMP1 2000";3;3;3;3;8;0;0
+Bentley;"Speed 8";2;2;2;2;0;0;0
+"Chevrolet Corvette";"Grand Sport 4th of July Ed.";0;0;0;0;0;0;0
+Ginetta;Akula;6;6;6;6;12;0;0
+TVR;"Cerbera Speed 12";10;10;10;10;26;10;0
+"Art Machines by Jannarelly";AElla-60;6;6;6;6;18;0;0
+"Aston Martin";"Valkyrie AMR Pro";5;5;5;5;12;0;0
+Hennessey;"Venom GT";3;3;3;3;12;0;0
+Lucid;"Air Sapphire";6;6;6;6;18;0;0
+Mazda;"RX-7 Spirit R";2;2;2;2;0;0;0
+Nissan;"Skyline GT-R R34";2;2;2;2;0;0;0
+Porsche;"911 GT3 RS (2023)";2;2;2;2;0;0;0
+Porsche;"718 Cayman Pac-Man Ed.";0;0;0;0;0;0;0
+Toyota;"GT-One Road Version (TS020)";5;5;5;5;12;0;0
+Toyota;"Supra RZ Mark IV";3;2;1;1;3;0;0
+Tushek;"Aeon R";3;3;3;3;8;0;0
+Bentley;Batur;0;0;0;0;0;0;0
+BMW;"M4 GT4 Evo";0;0;0;0;0;0;0
+Bugatti;Tourbillon;0;0;0;0;0;0;0
+Ferrari;F80;6;6;6;6;12;4;0
+Ferrari;"849 Testarossa";6;6;6;6;16;4;0
+Ferrari;"296 GT3 Evo";8;8;8;8;26;12;0
+"Formula E";GEN4;0;0;0;0;0;0;0
+Mitsubishi;"Lancer Evolution X Tekken Ed.";8;8;8;8;24;2;0
+"Aston Martin";Valiant;0;0;0;0;0;0;0
+Bertone;Runabout;0;0;0;0;0;0;0
+Ferrari;Amalfi;1;1;1;1;0;0;0
+Ford;"GT MK IV TMNT Ed.";0;0;0;0;0;0;0
+Koenigsegg;"Sadair's Spear";0;0;0;0;0;0;0
+Lamborghini;Manifesto;0;0;0;0;0;0;0
+Peugeot;Inception;0;0;0;0;0;0;0
+Porsche;963;0;0;0;0;0;0;0

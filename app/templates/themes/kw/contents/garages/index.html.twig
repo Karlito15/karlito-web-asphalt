@@ -1,0 +1,100 @@
+{% extends '@App/themes/kw/bases/full.html.twig' %}
+
+{% block content %}
+<div class="card my-2">
+    <div class="card-header">
+        <div class="d-flex justify-content-between align-items-center">
+            <h2 class="poppins-black">{{ controller_name }}</h2>
+            {% if app.request.attributes.get('_route') != 'app.garage.index' %}
+            <twig:GarageFilterClass path="{{ app.request.attributes.get('_route') }}" letter="{{ app.request.attributes.get('letter') }}" />
+            {% endif %}
+            <div class="text-end">
+                <a class="btn btn-outline-light px-3" href="{{ path('app.garage.create') }}">
+                    {{ 'btn.create'|trans }}&nbsp;<i class="fa-solid fa-plus-square"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="card-body">
+        <table
+{#            {% if app.request.attributes.get('_route') == 'app.garage.index' %} id="Garage"{% endif %}#}
+            class="table table-bordered table-striped"
+        >
+            <thead>
+                <tr class="align-middle">
+                    <th class="text-center" style="width: 5vw">{{ 'text.game.update'|trans }}</th>
+                    <th style="width: 12vw">{{ 'text.brand'|trans }}</th>
+                    <th style="width: auto">{{ 'text.model'|trans }}</th>
+                    <th class="text-center" class="text-center" style="width: 9vw">{{ 'text.stars'|trans }}</th>
+                    <th class="text-center" style="width: 5vw">{{ 'text.class'|trans }}</th>
+                    <th class="text-center" style="width: 5vw">{{ 'text.key'|trans }}</th>
+                    <th class="text-center" style="width: 5vw">{{ 'text.unblock'|trans }}</th>
+                    <th class="text-center" style="width: 5vw">{{ 'text.gold'|trans }}</th>
+                    <th class="text-center" style="width: 5vw">{{ 'text.to'|trans }} {{ 'text.upgrade'|trans|trans|u.truncate(3, '.', true) }}</th>
+                    <th class="text-center" style="width: 5vw">{{ 'text.event.class'|trans|u.truncate(5, '', true) }}</th>
+                    <th class="text-center" style="width: 5vw">{{ 'text.archived'|trans }}</th>
+                    <th class="text-center" style="width: 8vw">{{ 'text.action'|trans }}</th>
+                </tr>
+            </thead>
+            <tbody>
+            {% for item in entities %}
+
+                {% set badge_class = {
+                  'A': 'text-primary fa-solid fa-a',
+                  'B': 'text-success fa-solid fa-b',
+                  'C': 'text-warning fa-solid fa-c',
+                  'D': 'text-info fa-solid fa-d',
+                  'S': 'text-danger fa-solid fa-s'
+                }[item.class.value] ?? 'fa-regular fa-face-kiss-wink-heart' %}
+
+                <tr class="align-middle">
+                    <td class="text-center">{{ item.gameUpdate }}</td>
+                    <td>{{ item.brand }}</td>
+                    <td>{{ item.model|u.truncate(26, '...', true) }}</td>
+                    <td class="text-start">{% for i in 1..item.stars %}<twig:TableIcon value="text-warning fa-solid fa-star" />{% endfor %}</td>
+                    <td class="text-center"><twig:TableIcon value="{{ badge_class }}" /></td>
+                    <td class="text-center"><twig:TableBoolean value="{{ item.status_key }}" /></td>
+                    <td class="text-center"><twig:TableBoolean value="{{ item.status_unblock }}" /></td>
+                    <td class="text-center"><twig:TableBoolean value="{{ item.status_gold }}" /></td>
+                    <td class="text-center"><twig:TableBoolean value="{{ item.status_to_upgrade }}" /></td>
+                    <td class="text-center"><twig:TableBoolean value="{{ item.status_event_class }}" /></td>
+                    <td class="text-center"><twig:TableBoolean value="{{ item.status_archived }}" /></td>
+                    <td class="d-flex justify-content-between">
+                        <a href="{{ path('app.garage.read', {'id': item.id, 'slug': item.slug}) }}" class="btn btn-warning" target="_blank">{{ 'btn.read'|trans }}</a>
+                        <a href="{{ path('app.garage.update', {'id': item.id, 'slug': item.slug}) }}" class="btn btn-primary" target="_blank">{{ 'btn.edit'|trans }}</a>
+                    </td>
+                </tr>
+            {% else %}
+                <twig:TableNoData value="{{ 12 }}" />
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <div class="card-footer">
+        <p>&nbsp;</p>
+    </div>
+</div>
+{% endblock %}
+
+{% block stylesheets %}
+    {{ parent() }}
+
+    {#Begin::Third Party Plugin(Bootstrap Icons)#}
+    <link rel="stylesheet" type="text/css" href="{{ asset('libraries/bootstrap-icons/1.13.1/bootstrap-icons.min.css') }}" />
+    {#::End::Third Party Plugin(Bootstrap Icons)#}
+
+    {#Begin::Third Party Plugin(Bootstrap Table)#}
+    <link rel="stylesheet" type="text/css" href="{{ asset('libraries/bootstrap-table/1.27/dist/bootstrap-table.min.css') }}">
+    {#::End::Third Party Plugin(Bootstrap Table)#}
+
+    <link rel="stylesheet" type="text/css" href="{{ asset('themes/kw/css/garage/index.css') }}">
+{% endblock %}
+
+{% block javascripts %}
+    {{ parent() }}
+
+    {#Begin::Third Party Plugin(Bootstrap Table)#}
+    <script src="{{ asset('libraries/bootstrap-table/1.27/dist/bootstrap-table.min.js') }}"></script>
+    <script src="{{ asset('themes/kw/js/garage/index.js') }}"></script>
+    {#::End::Third Party Plugin(Bootstrap Table)#}
+{% endblock %}

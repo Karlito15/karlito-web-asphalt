@@ -1,0 +1,115 @@
+-
+  brand: Porsche
+  model: 'Boxster 25th'
+  car_class: C
+  max_stars: 3
+  stock:
+    rank: 920
+    stats:
+      - 288
+      - 64
+      - 39.54
+      - 35.31
+  no_eip:
+    rank: 1802
+    stats:
+      - 297.9
+      - 71.56
+      - 45.64
+      - 53.02
+  stars:
+    star_1:
+      rank: 1210
+      stats: [291.4, 66.4, 41.48, 41.35]
+    star_2:
+      rank: 1571
+      stats: [295.3, 69.58, 44.05, 48.39]
+    star_3:
+      rank: 1844
+      stats: [298.4, 71.92, 45.93, 53.86]
+    star_4:
+      rank: null
+      stats: [null, null, null, null]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: 398
+    nitro:
+      - 311
+      - 311
+      - 311
+      - 311
+  evo: false
+  bp_patterns:
+    star2: 38
+    star3: 90
+    star4: null
+    star5: null
+    star6: null
+    unlock: 55
+    exp_star2: 6704
+    exp_star3: 15879
+    exp_star4: null
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 9703
+  upg_patterns:
+    stars:
+      star_1: [5, 2, 1, 0, 0, 0, 0]
+      star_2: [8, 4, 4, 1, 1, 0, 0]
+      star_3: [10, 4, 4, 1, 1, 1, 1]
+      star_4: [null, null, null, null, null, null, null]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 1500
+      - 2400
+      - 3900
+      - 5900
+      - 8500
+      - 12000
+      - 16500
+      - 23000
+      - 32500
+      - 45500
+      - null
+      - null
+      - null
+    parts_cost:
+      - 10000
+      - 20000
+      - 60000
+  upg_exp:
+    lvl_exp:
+      - 79
+      - 127
+      - 207
+      - 313
+      - 452
+      - 638
+      - 877
+      - 1223
+      - 1729
+      - 2420
+      - null
+      - null
+      - null
+    parts_exp:
+      - 461
+      - 2306
+      - 2767

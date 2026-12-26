@@ -1,0 +1,115 @@
+-
+  brand: Bugatti
+  model: EB110
+  car_class: C
+  max_stars: 5
+  stock:
+    rank: 2265
+    stats:
+      - 336
+      - 67.6
+      - 45.51
+      - 39.92
+  no_eip:
+    rank: 3796
+    stats:
+      - 347.4
+      - 75.38
+      - 64.26
+      - 57.1
+  stars:
+    star_1:
+      rank: 2478
+      stats: [337.5, 68.74, 48.13, 41.79]
+    star_2:
+      rank: 2781
+      stats: [340, 70.27, 51.65, 45.54]
+    star_3:
+      rank: 3051
+      stats: [342, 71.55, 54.83, 48.78]
+    star_4:
+      rank: 3387
+      stats: [344, 73.68, 59.69, 51.9]
+    star_5:
+      rank: 3946
+      stats: [348.4, 76.18, 66.08, 58.82]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 176
+    stats:
+      - 1.3
+      - 1.32
+      - 2.15
+      - 2.02
+  speed:
+    air: 475
+    nitro:
+      - 362
+      - 362
+      - 362
+      - 362
+  evo: false
+  bp_patterns:
+    star2: 25
+    star3: 32
+    star4: 36
+    star5: 41
+    star6: null
+    unlock: 0
+    exp_star2: 19916
+    exp_star3: 25493
+    exp_star4: 28680
+    exp_star5: 32663
+    exp_star6: null
+    exp_unlock: 8250
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 0, 0, 0]
+      star_3: [8, 6, 6, 1, 0, 0, 0]
+      star_4: [10, 6, 8, 2, 2, 0, 0]
+      star_5: [12, 9, 9, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7130
+      - 11600
+      - 18600
+      - 27900
+      - 40300
+      - 56500
+      - 79000
+      - 110500
+      - 155000
+      - 216500
+      - 303000
+      - 425000
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 139
+      - 226
+      - 362
+      - 544
+      - 785
+      - 1101
+      - 1540
+      - 2154
+      - 3022
+      - 4221
+      - 5908
+      - 8287
+      - null
+    parts_exp:
+      - 375
+      - 2853
+      - 6432

@@ -1,0 +1,115 @@
+-
+  brand: Porsche
+  model: '911 Turbo 50 Years'
+  car_class: B
+  max_stars: 4
+  stock:
+    rank: 2193
+    stats:
+      - 330
+      - 75.7
+      - 32.47
+      - 34.91
+  no_eip:
+    rank: 3377
+    stats:
+      - 342.3
+      - 82.3
+      - 51.82
+      - 57.21
+  stars:
+    star_1:
+      rank: 2432
+      stats: [332.6, 77.03, 36.39, 39.42]
+    star_2:
+      rank: 2805
+      stats: [336.5, 79.1, 42.49, 46.44]
+    star_3:
+      rank: 3172
+      stats: [340.3, 81.09, 48.34, 53.45]
+    star_4:
+      rank: 3495
+      stats: [343.5, 82.94, 53.72, 59.39]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 12
+      - 64
+    rank: 154
+    stats:
+      - 1.6
+      - 0.86
+      - 2.5
+      - 2.89
+  speed:
+    air: 467
+    nitro:
+      - 357
+      - 357
+      - 357
+      - 357
+  evo: false
+  bp_patterns:
+    star2: 35
+    star3: 44
+    star4: 54
+    star5: null
+    star6: null
+    unlock: 55
+    exp_star2: 16487
+    exp_star3: 20726
+    exp_star4: 25437
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 25908
+  upg_patterns:
+    stars:
+      star_1: [4, 2, 2, 0, 0, 0, 0]
+      star_2: [7, 5, 5, 1, 1, 0, 0]
+      star_3: [9, 6, 6, 3, 4, 1, 0]
+      star_4: [11, 6, 6, 4, 4, 2, 2]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 5750
+      - 9400
+      - 15000
+      - 22500
+      - 32500
+      - 45500
+      - 63500
+      - 89000
+      - 125000
+      - 175000
+      - 245000
+      - null
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 147
+      - 240
+      - 384
+      - 576
+      - 832
+      - 1164
+      - 1625
+      - 2278
+      - 3200
+      - 4480
+      - 6272
+      - null
+      - null
+    parts_exp:
+      - 615
+      - 1768
+      - 3690

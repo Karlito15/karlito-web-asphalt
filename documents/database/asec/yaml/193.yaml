@@ -1,0 +1,115 @@
+-
+  brand: Porsche
+  model: '918 Spyder'
+  car_class: A
+  max_stars: 5
+  stock:
+    rank: 2843
+    stats:
+      - 345
+      - 76.6
+      - 41.84
+      - 66.31
+  no_eip:
+    rank: 3931
+    stats:
+      - 360
+      - 82.16
+      - 50.45
+      - 78.14
+  stars:
+    star_1:
+      rank: 2989
+      stats: [347.3, 77.26, 42.87, 68.01]
+    star_2:
+      rank: 3190
+      stats: [350.2, 78.19, 44.33, 70.31]
+    star_3:
+      rank: 3419
+      stats: [352.7, 79.75, 46.72, 72.24]
+    star_4:
+      rank: 3746
+      stats: [357.5, 81.26, 49.06, 76.06]
+    star_5:
+      rank: 4099
+      stats: [362.4, 83.03, 51.8, 79.97]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 16
+      - 85
+    rank: 151
+    stats:
+      - 2.1
+      - 0.77
+      - 1.19
+      - 1.63
+  speed:
+    air: 499
+    nitro:
+      - 377
+      - 377
+      - 377
+      - 377
+  evo: false
+  bp_patterns:
+    star2: 12
+    star3: 15
+    star4: 24
+    star5: 36
+    star6: null
+    unlock: 35
+    exp_star2: 17482
+    exp_star3: 21852
+    exp_star4: 34964
+    exp_star5: 52446
+    exp_star6: null
+    exp_unlock: 50989
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 1, 0, 0, 0, 0]
+      star_2: [6, 4, 2, 0, 0, 0, 0]
+      star_3: [8, 4, 5, 1, 2, 0, 0]
+      star_4: [10, 5, 5, 5, 4, 0, 1]
+      star_5: [12, 6, 6, 5, 5, 3, 3]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 4260
+      - 6900
+      - 11100
+      - 16700
+      - 24100
+      - 33500
+      - 47000
+      - 66000
+      - 92500
+      - 129000
+      - 181000
+      - 254000
+      - null
+    parts_cost:
+      - 30000
+      - 60000
+      - 180000
+  upg_exp:
+    lvl_exp:
+      - 215
+      - 348
+      - 560
+      - 843
+      - 1217
+      - 1691
+      - 2373
+      - 3333
+      - 4671
+      - 6539
+      - 9140
+      - 12827
+      - null
+    parts_exp:
+      - 871
+      - 3528
+      - 6534

@@ -1,0 +1,6 @@
+{% for label, messages in app.flashes %}
+    {% for message in messages %}
+        <twig:NotificationBootstrap type="{{ label }}" message="{{ message }}" />
+{#        <twig:NotificationSweetAlert type="{{ label }}" message="{{ message }}" />#}
+    {% endfor %}
+{% endfor %}

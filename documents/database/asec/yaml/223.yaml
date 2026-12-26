@@ -1,0 +1,115 @@
+-
+  brand: 'Aston Martin'
+  model: 'Valhalla Concept Car'
+  car_class: A
+  max_stars: 6
+  stock:
+    rank: 3232
+    stats:
+      - 354
+      - 77.41
+      - 57.27
+      - 43.91
+  no_eip:
+    rank: 4285
+    stats:
+      - 373.4
+      - 81.35
+      - 77.36
+      - 56.75
+  stars:
+    star_1:
+      rank: 3403
+      stats: [357.3, 78.06, 60.53, 45.98]
+    star_2:
+      rank: 3604
+      stats: [361.1, 78.82, 64.38, 48.44]
+    star_3:
+      rank: 3789
+      stats: [364.4, 79.51, 67.92, 50.7]
+    star_4:
+      rank: 4034
+      stats: [368.3, 80.54, 73.13, 53.34]
+    star_5:
+      rank: 4278
+      stats: [372.6, 81.48, 77.95, 56.24]
+    star_6:
+      rank: 4517
+      stats: [377.4, 82.23, 81.76, 59.55]
+  oc:
+    cost:
+      - 16
+      - 85
+    rank: 155
+    stats:
+      - 2.8
+      - 0.58
+      - 2.95
+      - 1.87
+  speed:
+    air: 525
+    nitro:
+      - 392
+      - 392
+      - 392
+      - 392
+  evo: false
+  bp_patterns:
+    star2: 23
+    star3: 27
+    star4: 36
+    star5: 52
+    star6: 77
+    unlock: 50
+    exp_star2: 20817
+    exp_star3: 24437
+    exp_star4: 32583
+    exp_star5: 47064
+    exp_star6: 69692
+    exp_unlock: 45254
+  upg_patterns:
+    stars:
+      star_1: [3, 3, 3, 0, 0, 0, 0]
+      star_2: [6, 4, 4, 1, 1, 0, 0]
+      star_3: [8, 5, 5, 2, 2, 0, 0]
+      star_4: [10, 5, 5, 4, 4, 0, 1]
+      star_5: [12, 5, 5, 5, 4, 1, 3]
+      star_6: [13, 6, 6, 5, 5, 4, 4]
+  upg_cost:
+    lvl_cost:
+      - 16100
+      - 26300
+      - 42000
+      - 63000
+      - 91000
+      - 127500
+      - 178500
+      - 249500
+      - 349500
+      - 489500
+      - 685000
+      - 959000
+      - 1575000
+    parts_cost:
+      - 80000
+      - 160000
+      - 480000
+  upg_exp:
+    lvl_exp:
+      - 199
+      - 326
+      - 520
+      - 781
+      - 1128
+      - 1581
+      - 2213
+      - 3093
+      - 4333
+      - 6069
+      - 8494
+      - 11891
+      - 19530
+    parts_exp:
+      - 1665
+      - 5996
+      - 9993

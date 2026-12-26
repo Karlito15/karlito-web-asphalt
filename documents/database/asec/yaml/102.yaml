@@ -1,0 +1,115 @@
+-
+  brand: Jaguar
+  model: 'F-Type SVR'
+  car_class: B
+  max_stars: 4
+  stock:
+    rank: 1454
+    stats:
+      - 322
+      - 66.7
+      - 43.33
+      - 34.31
+  no_eip:
+    rank: 2406
+    stats:
+      - 339.4
+      - 74.75
+      - 48.74
+      - 48.7
+  stars:
+    star_1:
+      rank: 1645
+      stats: [325.6, 68.33, 44.42, 37.21]
+    star_2:
+      rank: 1943
+      stats: [331, 70.87, 46.12, 41.72]
+    star_3:
+      rank: 2237
+      stats: [336.3, 73.32, 47.76, 46.25]
+    star_4:
+      rank: 2500
+      stats: [341, 75.55, 49.28, 50.12]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 12
+      - 64
+    rank: 123
+    stats:
+      - 2.2
+      - 1.05
+      - 0.7
+      - 1.87
+  speed:
+    air: 462
+    nitro:
+      - 355
+      - 355
+      - 355
+      - 355
+  evo: false
+  bp_patterns:
+    star2: 18
+    star3: 24
+    star4: 36
+    star5: null
+    star6: null
+    unlock: 30
+    exp_star2: 14760
+    exp_star3: 19680
+    exp_star4: 29520
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 24600
+  upg_patterns:
+    stars:
+      star_1: [4, 2, 2, 0, 0, 0, 0]
+      star_2: [7, 5, 5, 1, 1, 0, 0]
+      star_3: [9, 6, 6, 3, 4, 1, 0]
+      star_4: [11, 6, 6, 4, 4, 2, 2]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 2880
+      - 4700
+      - 7500
+      - 11300
+      - 16300
+      - 23000
+      - 32000
+      - 44500
+      - 62500
+      - 87500
+      - 122000
+      - null
+      - null
+    parts_cost:
+      - 20000
+      - 40000
+      - 120000
+  upg_exp:
+    lvl_exp:
+      - 147
+      - 240
+      - 384
+      - 578
+      - 834
+      - 1177
+      - 1638
+      - 2278
+      - 3200
+      - 4480
+      - 6246
+      - null
+      - null
+    parts_exp:
+      - 615
+      - 1768
+      - 3690

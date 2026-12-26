@@ -1,0 +1,115 @@
+-
+  brand: Mercedes-Benz
+  model: 'AMG GT S'
+  car_class: C
+  max_stars: 3
+  stock:
+    rank: 1193
+    stats:
+      - 310
+      - 65.8
+      - 35.63
+      - 39.96
+  no_eip:
+    rank: 2232
+    stats:
+      - 328.5
+      - 71.09
+      - 42.37
+      - 53.99
+  stars:
+    star_1:
+      rank: 1536
+      stats: [316.3, 67.49, 37.76, 44.74]
+    star_2:
+      rank: 1961
+      stats: [323.6, 69.72, 40.61, 50.23]
+    star_3:
+      rank: 2281
+      stats: [329.4, 71.34, 42.69, 54.66]
+    star_4:
+      rank: null
+      stats: [null, null, null, null]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 149
+    stats:
+      - 2.7
+      - 0.76
+      - 0.97
+      - 2.01
+  speed:
+    air: 442
+    nitro:
+      - 343
+      - 343
+      - 343
+      - 343
+  evo: false
+  bp_patterns:
+    star2: 20
+    star3: 50
+    star4: null
+    star5: null
+    star6: null
+    unlock: 30
+    exp_star2: 6457
+    exp_star3: 16143
+    exp_star4: null
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 9686
+  upg_patterns:
+    stars:
+      star_1: [5, 2, 1, 0, 0, 0, 0]
+      star_2: [8, 4, 4, 1, 1, 0, 0]
+      star_3: [10, 4, 4, 1, 1, 1, 1]
+      star_4: [null, null, null, null, null, null, null]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 1500
+      - 2400
+      - 3900
+      - 5900
+      - 8500
+      - 12000
+      - 16500
+      - 23000
+      - 32500
+      - 45500
+      - null
+      - null
+      - null
+    parts_cost:
+      - 10000
+      - 20000
+      - 60000
+  upg_exp:
+    lvl_exp:
+      - 79
+      - 127
+      - 207
+      - 313
+      - 452
+      - 638
+      - 877
+      - 1223
+      - 1729
+      - 2420
+      - null
+      - null
+      - null
+    parts_exp:
+      - 461
+      - 2306
+      - 2767
