@@ -53,7 +53,6 @@ class GarageCommand
     #[AsCommand(
         name: 'export',
         description: 'Exporte les données pour les Garages',
-        aliases: ['asphalt-app-garage-export'],
         hidden: false,
         help: 'Help export',
     )]
@@ -76,7 +75,6 @@ class GarageCommand
     #[AsCommand(
         name: 'import',
         description: 'Importe les données pour les Garages',
-        aliases: ['asphalt-app-garage-import'],
         hidden: false,
         help: 'Help import',
     )]
@@ -102,9 +100,6 @@ class GarageCommand
                 $this->logger->error($e->getMessage());
             }
 
-            ### Garage App
-            ### Progress Bar Start
-            $io->progressStart(count($records));
             ### Handling
             foreach ($records as $record)
             {
@@ -113,18 +108,12 @@ class GarageCommand
 
                 ### Persist Entity
                 $this->entityManager->persist($entity);
-
-                ### Progress Bar +1
-                $io->progressAdvance();
             }
-            ### Progress Bar Stop
-            $io->progressFinish();
+
             ### Transaction
             $this->transaction($filepath);
 
             ### Balance
-            ### Progress Bar Start
-            $io->progressStart(count($records));
             foreach ($records as $record)
             {
                 ### Create Entity
@@ -140,12 +129,8 @@ class GarageCommand
                 $this->entityManager->persist($Paid);
                 $this->entityManager->persist($Gauntlet);
                 $this->entityManager->persist($Progress);
-
-                ### Progress Bar +1
-                $io->progressAdvance();
             }
-            ### Progress Bar Stop
-            $io->progressFinish();
+
             ### Transaction
             $result = $this->transaction($filepath);
 

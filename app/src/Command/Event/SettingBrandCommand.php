@@ -20,7 +20,6 @@ use Symfony\Component\EventDispatcher\EventDispatcherInterface;
 #[AsCommand(
     name: 'asphalt:event:setting:brand',
     description: 'Mets à jour les Marques',
-    aliases: ['asphalt-event-status'],
     hidden: false,
 )]
 class SettingBrandCommand extends Command

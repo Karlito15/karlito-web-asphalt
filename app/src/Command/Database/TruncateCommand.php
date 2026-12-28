@@ -23,7 +23,6 @@ use Symfony\Component\Console\Style\SymfonyStyle;
 #[AsCommand(
     name: 'asphalt:database:truncate',
     description: 'Vide la base de données',
-    aliases: ['asphalt-database-truncate'],
     hidden: false,
 )]
 class TruncateCommand extends Command

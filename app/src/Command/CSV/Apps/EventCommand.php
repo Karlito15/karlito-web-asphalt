@@ -55,7 +55,6 @@ class EventCommand
     #[AsCommand(
         name: 'export',
         description: 'Exporte les données pour les Events',
-        aliases: ['asphalt-app-event-export'],
         hidden: false,
         help: 'Help export',
     )]
@@ -67,7 +66,7 @@ class EventCommand
         ### Make Export
         $result = $this->exportFromDBtoCSV($this->folderRoot);
         $io->newLine(2);
-        $io->success("Les données pour les Brands sont exportées");
+        $io->success("Les données pour les Events sont exportées");
 
         return ($result) ? Command::SUCCESS : Command::FAILURE;
     }
@@ -78,7 +77,6 @@ class EventCommand
     #[AsCommand(
         name: 'import',
         description: 'Importe les données pour les Events',
-        aliases: ['asphalt-app-event-import'],
         hidden: false,
         help: 'Help import',
     )]
@@ -105,9 +103,6 @@ class EventCommand
                 $this->logger->error($e->getMessage());
             }
 
-            ### Progress Bar Start
-            $io->progressStart(count($records));
-
             ### Handling
             foreach ($records as $record)
             {
@@ -116,18 +111,12 @@ class EventCommand
 
                 ### Persist Entity
                 $this->entityManager->persist($entity);
-
-                ### Progress Bar +1
-                $io->progressAdvance();
             }
-
-            ### Progress Bar Stop
-            $io->progressFinish();
 
             ### Transaction
             $result = $this->transaction($filepath);
             $io->newLine(2);
-            $io->success("Les données pour les Brands sont importées");
+            $io->success("Les données pour les Events sont importées");
         } else {
             $io->newLine(2);
             $io->error('CSV File does not exist');

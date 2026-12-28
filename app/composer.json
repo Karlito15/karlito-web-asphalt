@@ -1,13 +1,13 @@
 {
     "name": "karlito-web/asphalt",
-    "homepage": "https://github.com/Karlito15/asphalt",
+    "homepage": "https://github.com/Karlito15/karlito-web-asphalt",
     "description": "Asphalt Legends",
     "keywords": ["php", "apache", "symfony", "composer", "bootstrap", "font-awesome"],
     "authors": [
         {
             "name": "Karlito15",
             "email": "giancarlo.palumbo@free.fr",
-            "homepage": "https://www.giancarlo-palumbo.myds.me/",
+            "homepage": "https://asphalt.giancarlo-palumbo.myds.me/",
             "role": "Freelance"
         }
     ],
@@ -53,6 +53,7 @@
         "symfony/string": "8.1.*",
         "symfony/translation": "8.1.*",
         "symfony/twig-bundle": "8.1.*",
+        "symfony/uid": "8.1.*",
         "symfony/ux-autocomplete": "^3.9",
         "symfony/ux-twig-component": "^3.9.1",
         "symfony/validator": "8.1.*",

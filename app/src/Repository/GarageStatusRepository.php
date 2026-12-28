@@ -29,6 +29,7 @@ class GarageStatusRepository extends ServiceEntityRepository
             ->select([
                 'b.name AS Brand',
                 'g.model AS Model',
+                'g.uuid AS UUID',
                 'gs.isNeedKey AS isNeedKey',
                 'gs.isUnblock AS isUnblock',
                 'gs.isGold AS isGold',

@@ -29,6 +29,7 @@ class GarageUpgradeRepository extends ServiceEntityRepository
             ->select([
                 'b.name AS Brand',
                 'g.model AS Model',
+                'g.uuid AS UUID',
                 'gu.speed AS UpgSpeed',
                 'gu.acceleration AS UpgAcceleration',
                 'gu.handling AS UpgHandling',

@@ -62,7 +62,6 @@ class RankCommand
     #[AsCommand(
         name: 'export',
         description: 'Exporte les données pour les Ranks',
-        aliases: ['asphalt-setting-brand-export'],
         hidden: false,
         help: 'Help export',
     )]
@@ -85,7 +84,6 @@ class RankCommand
     #[AsCommand(
         name: 'import',
         description: 'Importe les données pour les Ranks',
-        aliases: ['asphalt-setting-brand-import'],
         hidden: false,
         help: 'Help import',
     )]
@@ -112,9 +110,6 @@ class RankCommand
                 $this->logger->error($e->getMessage());
             }
 
-            ### Progress Bar Start
-            $io->progressStart(count($records));
-
             ### Handling
             foreach ($records as $record)
             {
@@ -123,13 +118,7 @@ class RankCommand
 
                 ### Persist Entity
                 $this->entityManager->persist($entity);
-
-                ### Progress Bar +1
-                $io->progressAdvance();
             }
-
-            ### Progress Bar Stop
-            $io->progressFinish();
 
             ### Transaction
             $result = $this->transaction($filepath);

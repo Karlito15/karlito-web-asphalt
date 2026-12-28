@@ -150,7 +150,7 @@ class GarageStatMin
         return $this;
     }
 
-    public function getGarage(): GarageApp
+    public function getGarage(): ?GarageApp
     {
         return $this->garage;
     }

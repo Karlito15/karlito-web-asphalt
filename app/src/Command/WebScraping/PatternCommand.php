@@ -42,7 +42,6 @@ class PatternCommand
     #[AsCommand(
         name: 'blueprint',
         description: "Extrait les données des Patterns Blueprint",
-        aliases: ['a:a:g:b'],
     )]
     public function extractBlueprints(InputInterface $input, OutputInterface $output): int
     {
@@ -106,7 +105,6 @@ class PatternCommand
     #[AsCommand(
         name: 'cost',
         description: "Extrait les données des Patterns Costs",
-        aliases: ['a:a:g:b'],
     )]
     public function extractCosts(InputInterface $input, OutputInterface $output): int
     {
@@ -177,7 +175,6 @@ class PatternCommand
     #[AsCommand(
         name: 'upgrade',
         description: "Extrait les données des Patterns Upgrades",
-        aliases: ['a:a:g:b'],
     )]
     public function extractUpgrades(InputInterface $input, OutputInterface $output): int
     {

@@ -1,0 +1,25 @@
+https://www.toutes-les-couleurs.com/les-couleurs.php
+
+
+status-default:         #C94B50;
+status-gold:            #C6A15B;
+status-to-upgrade:      #3978B9;
+status-unblock:         #328568;
+/* *** *** *** *** *** *** *** */
+garage-acceleration:    #142974;
+garage-handling:        #17092B;
+garage-nitro:           #D96228;
+garage-speed:           #9B2226;
+/* *** *** *** *** *** *** *** */
+money-credit:           #FEC500;
+money-epic:             #B1003A;
+money-gauntlet:         #30EDFB;
+money-overlock:         #E05000;
+money-tokens:           #0090FF;
+/* *** *** *** *** *** *** *** */
+silver
+gray
+slategray
+/* *** *** *** *** *** *** *** */
+money-style
+money-vip

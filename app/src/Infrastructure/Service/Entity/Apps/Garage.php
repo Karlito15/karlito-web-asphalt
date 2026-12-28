@@ -278,6 +278,7 @@ final class Garage
         $entity->setEpic((int) $datas['Epic']);
         $entity->setEvo((int) $datas['Evo']);
         $entity->setClass($class);
+        $entity->setUuid($datas['UUID']);
     }
 
     /**
@@ -295,7 +296,12 @@ final class Garage
             throw new RuntimeException('Model cannot be null :: ' . $datas['Model']);
         }
 
-        return $manager->getRepository(GarageApp::class)->findOneByBrandAndModel($datas['Brand'], $datas['Model']);
+        // return $manager->getRepository(GarageApp::class)->findOneByBrandAndModel($datas['Brand'], $datas['Model']);
+        $query = $manager->getRepository(GarageApp::class)->findOneBy(['uuid' => $datas['UUID']]);
+        if (is_null($query)) {
+            throw new RuntimeException('Garage cannot be null :: ' . $datas['Brand'] . ' ' . $datas['Model']);
+        }
+        return $manager->getRepository(GarageApp::class)->findOneBy(['uuid' => $datas['UUID']]);
     }
 
     /**

@@ -22,9 +22,6 @@ php bin/console asphalt:asec:pattern:upgrade
 ```
 ## Extrait les données restantes des Voitures 
 ``` shell
-php bin/console asphalt:asec:garage:app
-```
-``` shell
 php bin/console asphalt:asec:garage:blueprint
 ```
 ``` shell

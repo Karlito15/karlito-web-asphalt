@@ -18,7 +18,6 @@ use Symfony\Component\Console\Style\SymfonyStyle;
 #[AsCommand(
     name: 'asphalt:database:purge',
     description: 'Purge la base de données',
-    aliases: ['asphalt-database-purge'],
     hidden: false
 )]
 class PurgeCommand extends Command

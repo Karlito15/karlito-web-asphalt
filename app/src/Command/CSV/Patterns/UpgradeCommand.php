@@ -58,7 +58,6 @@ class UpgradeCommand
     #[AsCommand(
         name: 'export',
         description: 'Exporte les données pour les Upgrades',
-        aliases: ['asphalt-pattern-upgrade-export'],
         hidden: false,
         help: 'Help export',
     )]
@@ -119,7 +118,6 @@ class UpgradeCommand
     #[AsCommand(
         name: 'import',
         description: 'Importe les données pour les Upgrades',
-        aliases: ['asphalt-pattern-upgrade-import'],
         hidden: false,
         help: 'Help import',
     )]
@@ -146,9 +144,6 @@ class UpgradeCommand
                 $this->logger->error($e->getMessage());
             }
 
-            ### Progress Bar Start
-            $io->progressStart(count($records));
-
             ### Handling
             foreach ($records as $record)
             {
@@ -157,13 +152,7 @@ class UpgradeCommand
 
                 ### Persist Entity
                 $this->entityManager->persist($entity);
-
-                ### Progress Bar +1
-                $io->progressAdvance();
             }
-
-            ### Progress Bar Stop
-            $io->progressFinish();
 
             ### Transaction
             $result = $this->transaction($filepath);

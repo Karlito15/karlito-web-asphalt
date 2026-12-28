@@ -14,6 +14,7 @@ use League\Csv\Exception;
 use League\Csv\InvalidArgument;
 use League\Csv\UnavailableStream;
 use Psr\Log\LoggerInterface;
+use Symfony\Component\Console\Attribute\Argument;
 use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
@@ -22,6 +23,7 @@ use Symfony\Component\DependencyInjection\ParameterBag\ParameterBagInterface;
 use Symfony\Component\Filesystem\Filesystem;
 use Symfony\Component\Serializer\Exception\ExceptionInterface;
 use Symfony\Component\Serializer\SerializerInterface;
+use Symfony\Component\Uid\Uuid;
 use Throwable;
 
 #[AsCommand(
@@ -42,7 +44,6 @@ class GarageCommand
     #[AsCommand(
         name: 'blueprint',
         description: "Extrait les données des Blueprints",
-        aliases: ['a:a:g:b'],
     )]
     public function extractBlueprints(InputInterface $input, OutputInterface $output): int
     {
@@ -108,7 +109,6 @@ class GarageCommand
     #[AsCommand(
         name: 'cost',
         description: "Extrait les données des Costs",
-        aliases: ['a:a:g:b'],
     )]
     public function extractCosts(InputInterface $input, OutputInterface $output): int
     {
@@ -174,7 +174,6 @@ class GarageCommand
     #[AsCommand(
         name: 'rank',
         description: "Extrait les données des Ranks",
-        aliases: ['a:a:g:b'],
     )]
     public function extractRanks(InputInterface $input, OutputInterface $output): int
     {
@@ -240,7 +239,6 @@ class GarageCommand
     #[AsCommand(
         name: 'stat',
         description: "Extrait les données des Stats",
-        aliases: ['a:a:g:b'],
     )]
     public function extractStats(InputInterface $input, OutputInterface $output): int
     {
@@ -309,7 +307,6 @@ class GarageCommand
     #[AsCommand(
         name: 'upgrade',
         description: "Extrait les données des Upgrades",
-        aliases: ['a:a:g:b'],
     )]
     public function extractUpgrades(InputInterface $input, OutputInterface $output): int
     {

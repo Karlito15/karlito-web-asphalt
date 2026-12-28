@@ -56,7 +56,6 @@ class RaceCommand
     #[AsCommand(
         name: 'export',
         description: 'Exporte les données pour les Races',
-        aliases: ['asphalt-app-race-export'],
         hidden: false,
         help: 'Help export',
     )]
@@ -68,7 +67,7 @@ class RaceCommand
         ### Make Export
         $result = $this->exportFromDBtoCSV($this->folderRoot);
         $io->newLine(2);
-        $io->success("Les données pour les Brands sont exportées");
+        $io->success("Les données pour les Races sont exportées");
 
         return ($result) ? Command::SUCCESS : Command::FAILURE;
     }
@@ -76,7 +75,6 @@ class RaceCommand
     #[AsCommand(
         name: 'import',
         description: 'Importe les données pour les Races',
-        aliases: ['asphalt-app-race-import'],
         hidden: false,
         help: 'Help import',
     )]
@@ -103,9 +101,6 @@ class RaceCommand
                 $this->logger->error($e->getMessage());
             }
 
-            ### Progress Bar Start
-            $io->progressStart(count($records));
-
             ### Handling
             foreach ($records as $record)
             {
@@ -114,18 +109,12 @@ class RaceCommand
 
                 ### Persist Entity
                 $this->entityManager->persist($entity);
-
-                ### Progress Bar +1
-                $io->progressAdvance();
             }
-
-            ### Progress Bar Stop
-            $io->progressFinish();
 
             ### Transaction
             $result = $this->transaction($filepath);
             $io->newLine(2);
-            $io->success("Les données pour les Brands sont importées");
+            $io->success("Les données pour les Races sont importées");
         } else {
             $io->newLine(2);
             $io->error('CSV File does not exist');

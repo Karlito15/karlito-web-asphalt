@@ -55,7 +55,6 @@ class BlueprintCommand
     #[AsCommand(
         name: 'export',
         description: 'Exporte les données pour les Blueprints',
-        aliases: ['asphalt-pattern-blueprint-export'],
         hidden: false,
         help: 'Help export',
     )]
@@ -78,7 +77,6 @@ class BlueprintCommand
     #[AsCommand(
         name: 'import',
         description: 'Importe les données pour les Blueprints',
-        aliases: ['asphalt-pattern-blueprint-import'],
         hidden: false,
         help: 'Help import',
     )]
@@ -105,9 +103,6 @@ class BlueprintCommand
                 $this->logger->error($e->getMessage());
             }
 
-            ### Progress Bar Start
-            $io->progressStart(count($records));
-
             ### Handling
             foreach ($records as $record)
             {
@@ -116,13 +111,7 @@ class BlueprintCommand
 
                 ### Persist Entity
                 $this->entityManager->persist($entity);
-
-                ### Progress Bar +1
-                $io->progressAdvance();
             }
-
-            ### Progress Bar Stop
-            $io->progressFinish();
 
             ### Transaction
             $result = $this->transaction($filepath);

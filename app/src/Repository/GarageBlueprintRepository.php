@@ -29,6 +29,7 @@ class GarageBlueprintRepository extends ServiceEntityRepository
             ->select([
                 'b.name AS Brand',
                 'g.model AS Model',
+                'g.uuid AS UUID',
                 'gb.star1 AS Star1',
                 'gb.star2 AS Star2',
                 'gb.star3 AS Star3',

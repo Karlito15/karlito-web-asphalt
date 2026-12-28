@@ -1,22 +1,27 @@
 # CRON
 
 
-### XXX
+### Mets à jour les Voitures
 ``` shell
-php bin/console asphalt:XXX:XXX:XXX
+php bin/console asphalt:event:balance
 ```
 
-### XXX
+### Mets à jour les Voitures
 ``` shell
-php bin/console asphalt:XXX:XXX:XXX
+php bin/console asphalt:event:garage
 ```
 
-### XXX
+### Mets à jour les Voitures
 ``` shell
-php bin/console asphalt:XXX:XXX:XXX
+php bin/console asphalt:event:progress
 ```
 
-### XXX
+### Mets à jour les Voitures
 ``` shell
-php bin/console asphalt:XXX:XXX:XXX
+php bin/console asphalt:asphalt:event:status
+```
+
+### Mets à jour les Marques
+``` shell
+php bin/console asphalt:event:setting:brand
 ```

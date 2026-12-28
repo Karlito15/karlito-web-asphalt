@@ -56,7 +56,6 @@ class MissionCommand
     #[AsCommand(
         name: 'export',
         description: 'Exporte les données pour les Missions',
-        aliases: ['asphalt-app-mission-export'],
         hidden: false,
         help: 'Help export',
     )]
@@ -68,7 +67,7 @@ class MissionCommand
         ### Make Export
         $result = $this->exportFromDBtoCSV($this->folderRoot);
         $io->newLine(2);
-        $io->success("Les données pour les Brands sont exportées");
+        $io->success("Les données pour les Missions sont exportées");
 
         return ($result) ? Command::SUCCESS : Command::FAILURE;
     }
@@ -76,7 +75,6 @@ class MissionCommand
     #[AsCommand(
         name: 'import',
         description: 'Importe les données pour les Missions',
-        aliases: ['asphalt-app-mission-import'],
         hidden: false,
         help: 'Help import',
     )]
@@ -103,9 +101,6 @@ class MissionCommand
                 $this->logger->error($e->getMessage());
             }
 
-            ### Progress Bar Start
-            $io->progressStart(count($records));
-
             ### Handling
             foreach ($records as $record)
             {
@@ -114,18 +109,12 @@ class MissionCommand
 
                 ### Persist Entity
                 $this->entityManager->persist($entity);
-
-                ### Progress Bar +1
-                $io->progressAdvance();
             }
-
-            ### Progress Bar Stop
-            $io->progressFinish();
 
             ### Transaction
             $result = $this->transaction($filepath);
             $io->newLine(2);
-            $io->success("Les données pour les Brands sont importées");
+            $io->success("Les données pour les Missions sont importées");
         } else {
             $io->newLine(2);
             $io->error('CSV File does not exist');

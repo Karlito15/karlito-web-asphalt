@@ -12,9 +12,11 @@ use Doctrine\Persistence\Event\LifecycleEventArgs;
 use Gedmo\Mapping\Annotation as Gedmo;
 use Gedmo\SoftDeleteable\Traits\SoftDeleteableEntity;
 use Gedmo\Timestampable\Traits\TimestampableEntity;
+use RuntimeException;
 use Symfony\Bridge\Doctrine\Validator\Constraints\UniqueEntity;
 use Symfony\Component\Serializer\Attribute\Groups;
 use Symfony\Component\String\Slugger\AsciiSlugger;
+use Symfony\Component\Uid\Uuid;
 use Symfony\Component\Validator\Constraints as Assert;
 
 #[ORM\Entity(repositoryClass: GarageAppRepository::class)]
@@ -104,7 +106,6 @@ class GarageApp
     private string $model;
 
     #[ORM\Column(type: Types::STRING, length: 1, nullable: false, enumType: SettingClass::class)]
-//    #[Assert\Length(min: 1, max: 1)]
     #[Groups(['index', 'migration'])]
     private SettingClass $class;
 
@@ -114,6 +115,11 @@ class GarageApp
     #[Assert\Type(type: 'string')]
     #[Groups(['index', 'migration'])]
     private string $slug;
+
+    #[ORM\Column(type: Types::STRING, length: 255, unique: true, nullable: true)]
+    #[Assert\Type(type: 'string')]
+    #[Groups(['index', 'migration'])]
+    private ?string $uuid = null;
 
     #[ORM\OneToOne(targetEntity: GarageBalanceAmount::class, mappedBy: 'garage', cascade: ['persist'], orphanRemoval: true)]
     #[Groups(['index', 'migration'])]
@@ -190,6 +196,11 @@ class GarageApp
     public function __toString(): string
     {
         return $this->getSlug();
+    }
+
+    public function __construct()
+    {
+        $this->uuid = Uuid::v7()->toString();
     }
 
     public function getId(): ?int
@@ -318,12 +329,28 @@ class GarageApp
     public function setSlug(): static
     {
         if ($this->getSettingBrand() === null) {
-            dd('La Brand is not trouvé pour le Model :: ' .  $this->getModel());
+            throw new RuntimeException('La Brand is not trouvé pour le Model :: ' .  $this->getModel());
         }
 
         $brand      = $this->getSettingBrand()->getName();
         $slugger    = new AsciiSlugger();
         $this->slug = $slugger->slug($brand)->lower() . '-' . $slugger->slug($this->getModel())->lower();
+
+        return $this;
+    }
+
+    public function getUuid(): ?string
+    {
+        return $this->uuid;
+    }
+
+    public function setUuid(?string $uuid = null): static
+    {
+        if ($uuid !== null) {
+            $this->uuid = $uuid;
+        } else {
+            $this->uuid = Uuid::v7()->toString();
+        }
 
         return $this;
     }
@@ -628,7 +655,7 @@ class GarageApp
         return $this;
     }
 
-    public function getSettingBrand(): SettingBrand
+    public function getSettingBrand(): ?SettingBrand
     {
         return $this->settingBrand;
     }

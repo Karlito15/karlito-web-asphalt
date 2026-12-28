@@ -20,7 +20,6 @@ use Symfony\Component\EventDispatcher\EventDispatcherInterface;
 #[AsCommand(
     name: 'asphalt:event:balance',
     description: 'Mets à jour les Voitures',
-    aliases: ['asphalt-event-balance'],
     hidden: false,
 )]
 class GarageBalanceCommand extends Command

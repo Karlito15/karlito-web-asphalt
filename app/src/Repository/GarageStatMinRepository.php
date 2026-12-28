@@ -29,6 +29,7 @@ class GarageStatMinRepository extends ServiceEntityRepository
             ->select([
                 'b.name AS Brand',
                 'g.model AS Model',
+                'g.uuid AS UUID',
                 'gs.speed AS Speed',
                 'gs.acceleration AS Acceleration',
                 'gs.handling AS Handling',

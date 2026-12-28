@@ -29,6 +29,7 @@ class GarageRankRepository extends ServiceEntityRepository
             ->select([
                 'b.name AS Brand',
                 'g.model AS Model',
+                'g.uuid AS UUID',
                 'gr.star0 AS Rank0',
                 'gr.star1 AS Rank1',
                 'gr.star2 AS Rank2',

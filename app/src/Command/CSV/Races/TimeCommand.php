@@ -23,120 +23,109 @@ use Symfony\Component\DependencyInjection\ParameterBag\ParameterBagInterface;
 use Throwable;
 
 #[AsCommand(
-    name: 'asphalt:race:time',
+	name: 'asphalt:race:time',
 )]
 class TimeCommand
 {
-    use ConfigureCommand, CSVCommand, DatabaseCommand, InitializeCommand, InteractCommand;
+	use ConfigureCommand, CSVCommand, DatabaseCommand, InitializeCommand, InteractCommand;
 
-    private string $folderRoot;
-    private string $folderTarget;
-    private string $fileName;
-    private array $header;
+	private string $folderRoot;
+	private string $folderTarget;
+	private string $fileName;
+	private array $header;
 
-    public function __construct(
-        private readonly ContainerInterface     $container,
-        private readonly EntityManagerInterface $entityManager,
-        private readonly LoggerInterface        $logger,
-        private readonly ParameterBagInterface  $parameter,
-        private readonly RaceTimeRepository     $repository,
-    )
-    {
-        ### Init variables
-        $this->folderTarget = 'races';
-        $this->header       = $this->parameter->get('csv.header.race.time');
-        $this->folderRoot   = $this->parameter->get('database.folders.database.datas');
-        $this->fileName     = $this->parameter->get('csv.file.race.time');
-    }
+	public function __construct(
+		private readonly ContainerInterface     $container,
+		private readonly EntityManagerInterface $entityManager,
+		private readonly LoggerInterface        $logger,
+		private readonly ParameterBagInterface  $parameter,
+		private readonly RaceTimeRepository     $repository,
+	)
+	{
+		### Init variables
+		$this->folderTarget = 'races';
+		$this->header       = $this->parameter->get('csv.header.race.time');
+		$this->folderRoot   = $this->parameter->get('database.folders.database.datas');
+		$this->fileName     = $this->parameter->get('csv.file.race.time');
+	}
 
-    /**
-     * @throws Throwable
-     */
-    #[AsCommand(
-        name: 'export',
-        description: 'Exporte les données pour les Times',
-        aliases: ['asphalt-race-time-export'],
-        hidden: false,
-        help: 'Help export',
-    )]
-    public function export(InputInterface $input, OutputInterface $output):int
-    {
-        ### Init variables
-        $io     = $this->initializeIO($input, $output);
+	/**
+	 * @throws Throwable
+	 */
+	#[AsCommand(
+		name: 'export',
+		description: 'Exporte les données pour les Times',
+		hidden: false,
+		help: 'Help export',
+	)]
+	public function export(InputInterface $input, OutputInterface $output):int
+	{
+		### Init variables
+		$io     = $this->initializeIO($input, $output);
 
-        ### Make Export
-        $result = $this->exportFromDBtoCSV($this->folderRoot);
-        $io->newLine(2);
-        $io->success("Les données pour les Times sont exportées");
+		### Make Export
+		$result = $this->exportFromDBtoCSV($this->folderRoot);
+		$io->newLine(2);
+		$io->success("Les données pour les Times sont exportées");
 
-        return ($result) ? Command::SUCCESS : Command::FAILURE;
-    }
+		return ($result) ? Command::SUCCESS : Command::FAILURE;
+	}
 
-    /**
-     * @throws \Doctrine\DBAL\Exception
-     */
-    #[AsCommand(
-        name: 'import',
-        description: 'Importe les données pour les Times',
-        aliases: ['asphalt-race-time-import'],
-        hidden: false,
-        help: 'Help import',
-    )]
-    public function import(InputInterface $input, OutputInterface $output):int
-    {
-        ### Init variables
-        $result     = false;
-        $records    = 0;
-        $io         = $this->initializeIO($input, $output);
-        $fs         = $this->initializeFileSystem();
+	/**
+	 * @throws \Doctrine\DBAL\Exception
+	 */
+	#[AsCommand(
+		name: 'import',
+		description: 'Importe les données pour les Times',
+		hidden: false,
+		help: 'Help import',
+	)]
+	public function import(InputInterface $input, OutputInterface $output):int
+	{
+		### Init variables
+		$result     = false;
+		$records    = 0;
+		$io         = $this->initializeIO($input, $output);
+		$fs         = $this->initializeFileSystem();
 
-        ### Find Last Directory
-        $folderRoot = Directory::getLastDirectory($this->folderRoot);
+		### Find Last Directory
+		$folderRoot = Directory::getLastDirectory($this->folderRoot);
 
-        ### Define Filepath
-        $filepath   = Directory::normalize($folderRoot . $this->folderTarget . DIRECTORY_SEPARATOR . $this->fileName);
+		### Define Filepath
+		$filepath   = Directory::normalize($folderRoot . $this->folderTarget . DIRECTORY_SEPARATOR . $this->fileName);
 
-        /** Start Import */
-        if ($fs->exists($filepath)) {
-            ### Read CSV File
-            try {
-                $records = CSV::toArray($filepath);
-            } catch (InvalidArgument|UnavailableStream|Exception $e) {
-                $this->logger->error($e->getMessage());
-            }
+		/** Start Import */
+		if ($fs->exists($filepath)) {
+			### Read CSV File
+			try {
+				$records = CSV::toArray($filepath);
+			} catch (InvalidArgument|UnavailableStream|Exception $e) {
+				$this->logger->error($e->getMessage());
+			}
 
-            ### Progress Bar Start
-            $io->progressStart(count($records));
+			### Handling
+			foreach ($records as $record)
+			{
+				### Create Entity
+				$entity = Time::create($record);
 
-            ### Handling
-            foreach ($records as $record)
-            {
-                ### Create Entity
-                $entity = Time::create($record);
+				### Persist Entity
+				$this->entityManager->persist($entity);
+			}
 
-                ### Persist Entity
-                $this->entityManager->persist($entity);
+			### Transaction
+			$result = $this->transaction($filepath);
+			$io->newLine(2);
+			$io->success("Les données pour les Times sont importées");
+		} else {
+			$io->newLine(2);
+			$io->error('CSV File does not exist');
+			$io->error($filepath);
+			$this->logger->error('CSV File does not exist');
+			$this->logger->error($filepath);
+		}
+		/**   End Import */
 
-                ### Progress Bar +1
-                $io->progressAdvance();
-            }
-
-            ### Progress Bar Stop
-            $io->progressFinish();
-
-            ### Transaction
-            $result = $this->transaction($filepath);
-            $io->newLine(2);
-            $io->success("Les données pour les Times sont importées");
-        } else {
-            $io->newLine(2);
-            $io->error('CSV File does not exist');
-            $io->error($filepath);
-            $this->logger->error('CSV File does not exist');
-            $this->logger->error($filepath);
-        }
-        /**   End Import */
-
-        return ($result) ? Command::SUCCESS : Command::FAILURE;
-    }
+		return ($result) ? Command::SUCCESS : Command::FAILURE;
+	}
 }

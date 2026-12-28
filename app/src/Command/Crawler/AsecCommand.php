@@ -15,6 +15,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\DependencyInjection\ParameterBag\ParameterBagInterface;
 use Symfony\Component\DomCrawler\Crawler;
 use Symfony\Component\Filesystem\Filesystem;
+use Symfony\Component\Uid\Uuid;
 use Symfony\Component\Yaml\Yaml;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 use Throwable;
@@ -119,6 +120,9 @@ class AsecCommand
                 $file = $filePath . DIRECTORY_SEPARATOR . $datas['filename'];
                 $json = $this->filesystem->readFile($file);
                 $data = json_decode($json, true, 512, JSON_THROW_ON_ERROR);
+                ### On ajoute un uuid
+                $uuid = Uuid::v7();
+                $data[0]['uuid'] = $uuid->toString();
                 $yaml = Yaml::dump($data, 4, 2);
 
                 ### On stocke les données dans le dossier

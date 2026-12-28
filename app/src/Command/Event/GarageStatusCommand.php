@@ -20,7 +20,6 @@ use Symfony\Component\EventDispatcher\EventDispatcherInterface;
 #[AsCommand(
     name: 'asphalt:event:status',
     description: 'Mets à jour les Voitures',
-    aliases: ['asphalt-event-status'],
     hidden: false,
 )]
 class GarageStatusCommand extends Command

@@ -151,6 +151,7 @@ class GarageAppRepository extends ServiceEntityRepository
                 'pattern_blueprint.slug AS PatternBlueprintSlug',
                 'pattern_cost.slug AS PatternCostSlug',
                 'pattern_upgrade.slug AS PatternUpgradeSlug',
+                'g.uuid AS UUID',
             ])
             ->join('g.settingBrand', 'b')
             ->join('g.patternBlueprint', 'pattern_blueprint')
@@ -162,21 +163,6 @@ class GarageAppRepository extends ServiceEntityRepository
         ;
 
         return $qb->getQuery()->getArrayResult();
-    }
-
-    /**
-     * @param string $brand
-     * @param string $model
-     * @return GarageApp
-     */
-    public function findOneByBrandAndModel(string $brand, string $model): GarageApp
-    {
-        return $this
-            ->findOneBy([
-                'settingBrand'  => $this->getEntityManager()->getRepository(SettingBrand::class)->findByBrand($brand),
-                'model'         => $model
-            ])
-        ;
     }
     ### ::END::EXPORTS
 

@@ -37,7 +37,7 @@ tasks:
             - Task A9:import-race
             - Task A9:import-app
             - Task A9:import-garage
-            - Task A9:CRON
+#            - Task A9:cron
         ignore_error: true
         platforms: [windows/amd64]
     import-app:

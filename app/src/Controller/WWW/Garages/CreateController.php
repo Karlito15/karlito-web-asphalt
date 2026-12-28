@@ -78,6 +78,7 @@ final class CreateController extends AbstractGarageController
                 $alert = ['type' => 'error', 'message' => $this->translator->trans('notification.error')];
                 throw new RuntimeException($e->getMessage(), $e->getCode(), $e);
             }
+
             ### Flash Message
             $this->addFlash(type: $alert['type'], message: $alert['message']);
 
@@ -113,6 +114,7 @@ final class CreateController extends AbstractGarageController
         $entity->setLevel(0);
         $entity->setEpic(0);
         $entity->setEvo(0);
+        $entity->setUuid();
         $entity->setStatus(new GarageStatus());
         $entity->setAmount(new GarageBalanceAmount());
         $entity->setDue(new GarageBalanceDue());
@@ -125,7 +127,7 @@ final class CreateController extends AbstractGarageController
         $entity->setStatMax(new GarageStatMax());
         $entity->setStatMin(new GarageStatMin());
         $entity->setUpgrade(new GarageUpgrade());
-        $entity->setPatternBlueprint($this->manager->getRepository(PatternBlueprint::class)->findOneBy(['slug' => '000-00-00-00-00-00|000']));
+        $entity->setPatternBlueprint($this->manager->getRepository(PatternBlueprint::class)->findOneBy(['slug' => '00-00-00-00-00-00|000']));
         $entity->setPatternCost($this->manager->getRepository(PatternCost::class)->findOneBy(['slug' => '0-0-0000000']));
         $entity->setPatternUpgrade($this->manager->getRepository(PatternUpgrade::class)->findOneBy(['slug' => '0-0-00000000']));
 

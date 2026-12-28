@@ -16,7 +16,6 @@ class GarageProgressRepository extends ServiceEntityRepository
         parent::__construct($registry, GarageProgress::class);
     }
 
-
     ### BEGIN::UPDATE
     public function getLastStar(int $id): array
     {
