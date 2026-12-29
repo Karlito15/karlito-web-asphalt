@@ -168,7 +168,7 @@ final readonly class Progress
         $pattern    = (int) $event->getUpgradePattern()['level'];
 
         ### Conditions
-        if ($upgrade < $level):
+        if ($upgrade < $level) :
             $progress
                 ->setIsToInstallSpeed(true)
                 ->setIsFullSpeed(false)
@@ -177,13 +177,13 @@ final readonly class Progress
             ;
         endif;
 
-        if ($upgrade === $level && $upgrade < $pattern):
+        if ($upgrade === $level && $upgrade < $pattern) :
             $progress
                 ->setIsToInstallSpeed(false)
                 ->setIsFullSpeed(false)
                 ->setIsFullUpgrade(false)
             ;
-        elseif ($upgrade === $level && $upgrade === $pattern):
+        elseif ($upgrade === $level && $upgrade === $pattern) :
             $progress
                 ->setIsToInstallSpeed(false)
                 ->setIsFullSpeed(true)
@@ -201,7 +201,7 @@ final readonly class Progress
         $pattern    = (int) $event->getUpgradePattern()['level'];
 
         ### Conditions
-        if ($upgrade < $level):
+        if ($upgrade < $level) :
             $progress
                 ->setIsToInstallAcceleration(true)
                 ->setIsFullAcceleration(false)
@@ -210,13 +210,13 @@ final readonly class Progress
             ;
         endif;
 
-        if ($upgrade === $level && $upgrade < $pattern):
+        if ($upgrade === $level && $upgrade < $pattern) :
             $progress
                 ->setIsToInstallAcceleration(false)
                 ->setIsFullAcceleration(false)
                 ->setIsFullUpgrade(false)
             ;
-        elseif ($upgrade === $level && $upgrade === $pattern):
+        elseif ($upgrade === $level && $upgrade === $pattern) :
             $progress
                 ->setIsToInstallAcceleration(false)
                 ->setIsFullAcceleration(true)
@@ -234,7 +234,7 @@ final readonly class Progress
         $pattern    = (int) $event->getUpgradePattern()['level'];
 
         ### Conditions
-        if ($upgrade < $level):
+        if ($upgrade < $level) :
             $progress
                 ->setIsToInstallHandling(true)
                 ->setIsFullHandling(false)
@@ -243,13 +243,13 @@ final readonly class Progress
             ;
         endif;
 
-        if ($upgrade === $level && $upgrade < $pattern):
+        if ($upgrade === $level && $upgrade < $pattern) :
             $progress
                 ->setIsToInstallHandling(false)
                 ->setIsFullHandling(false)
                 ->setIsFullUpgrade(false)
             ;
-        elseif ($upgrade === $level && $upgrade === $pattern):
+        elseif ($upgrade === $level && $upgrade === $pattern) :
             $progress
                 ->setIsToInstallHandling(false)
                 ->setIsFullHandling(true)
@@ -267,7 +267,7 @@ final readonly class Progress
         $pattern    = (int) $event->getUpgradePattern()['level'];
 
         ### Conditions
-        if ($upgrade < $level):
+        if ($upgrade < $level) :
             $progress
                 ->setIsToInstallNitro(true)
                 ->setIsFullNitro(false)
@@ -276,13 +276,13 @@ final readonly class Progress
             ;
         endif;
 
-        if ($upgrade === $level && $upgrade < $pattern):
+        if ($upgrade === $level && $upgrade < $pattern) :
             $progress
                 ->setIsToInstallNitro(false)
                 ->setIsFullNitro(false)
                 ->setIsFullUpgrade(false)
             ;
-        elseif ($upgrade === $level && $upgrade === $pattern):
+        elseif ($upgrade === $level && $upgrade === $pattern) :
             $progress
                 ->setIsToInstallNitro(false)
                 ->setIsFullNitro(true)
@@ -294,14 +294,13 @@ final readonly class Progress
     {
         ### Variables
         $progress = $event->initProgressEntity();
-        if (
-            $progress->isFullSpeed() &&
+        if ($progress->isFullSpeed() &&
             $progress->isFullAcceleration() &&
             $progress->isFullHandling() &&
             $progress->isFullNitro()
-        ):
+        ) :
             $progress->setIsFullUpgrade(true);
-        else:
+        else :
             $progress->setIsFullUpgrade(false);
         endif;
     }
@@ -316,14 +315,14 @@ final readonly class Progress
         $pattern    = ((int) $event->getUpgradePattern()['common']['speed'] * 4);
 
         ### Conditions
-        if ($upgrade < $pattern && $level > 2):
+        if ($upgrade < $pattern && $level > 2) :
             $progress
                 ->setIsToInstallCommon(true)
                 ->setIsFullCommon(false)
                 ->setIsFullImport(false)
             ;
         endif;
-        if ($upgrade === $pattern):
+        if ($upgrade === $pattern) :
             $progress
                 ->setIsToInstallCommon(false)
                 ->setIsFullCommon(true)
@@ -341,14 +340,14 @@ final readonly class Progress
         $pattern    = ((int) $event->getUpgradePattern()['rare']['speed'] * 4);
 
         ### Conditions
-        if ($upgrade < $pattern && $level > 2):
+        if ($upgrade < $pattern && $level > 2) :
             $progress
                 ->setIsToInstallRare(true)
                 ->setIsFullRare(false)
                 ->setIsFullImport(false)
             ;
         endif;
-        if ($upgrade === $pattern):
+        if ($upgrade === $pattern) :
             $progress
                 ->setIsToInstallRare(false)
                 ->setIsFullRare(true)
@@ -367,14 +366,14 @@ final readonly class Progress
         $pattern    = ((int) $event->getUpgradePattern()['epic']['speed'] * 4);
 
         ### Conditions
-        if ($level > 8 && $epic > 0 && $upgrade < $pattern):
+        if ($level > 8 && $epic > 0 && $upgrade < $pattern) :
             $progress
                 ->setIsToInstallEpic(true)
                 ->setIsFullEpic(false)
                 ->setIsFullImport(false)
             ;
         endif;
-        if ($upgrade === $pattern):
+        if ($upgrade === $pattern) :
             $progress
                 ->setIsToInstallEpic(false)
                 ->setIsFullEpic(true)
@@ -386,13 +385,12 @@ final readonly class Progress
     {
         ### Variables
         $progress = $event->initProgressEntity();
-        if (
-            $progress->isFullCommon() &&
+        if ($progress->isFullCommon() &&
             $progress->isFullRare() &&
             $progress->isFullEpic()
-        ):
+        ) :
             $progress->setIsFullImport(true);
-        else:
+        else :
             $progress->setIsFullImport(false);
         endif;
     }

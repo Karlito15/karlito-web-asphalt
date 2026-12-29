@@ -17,6 +17,7 @@ final readonly class Cost
     {
         // dump($event);
     }
+
     public static function updatePaid(GarageAppEvent $event): void
     {
         // dump($event);

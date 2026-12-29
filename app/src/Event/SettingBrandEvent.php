@@ -12,7 +12,8 @@ final readonly class SettingBrandEvent
     public function __construct(
         protected GarageApp $app,
         protected SettingBrand $brand,
-    ) {}
+    ) {
+    }
 
     public function initGarageEntity(): GarageApp
     {

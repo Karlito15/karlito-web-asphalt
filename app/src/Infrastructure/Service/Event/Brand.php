@@ -11,8 +11,7 @@ final readonly class Brand
 {
     public static function byBrand(SettingBrandEvent $event, EntityManagerInterface $manager): void
     {
-        if ($event->initGarageEntity()->getSettingBrand() instanceof SettingBrand)
-        {
+        if ($event->initGarageEntity()->getSettingBrand() instanceof SettingBrand) {
             /** On sélectionne la marque */
             $brand  = $manager->getRepository(SettingBrand::class)->findOneBy(['name' => $event->getBrandName()]);
 

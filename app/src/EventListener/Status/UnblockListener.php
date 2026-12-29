@@ -12,8 +12,8 @@ final class UnblockListener
 {
     public function __construct(
         protected Status $status,
-    )
-    {}
+    ) {
+    }
 
     /**
      * Vérifie si le nombre de cartes pour la première étoile est atteint

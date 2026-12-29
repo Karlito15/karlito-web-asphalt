@@ -43,8 +43,7 @@ final class CreateController extends AbstractGarageController
     public function create(
         EventDispatcherInterface $dispatcher,
         Request $request,
-    ): Response
-    {
+    ): Response {
         ### Variables
         $dashboard  = $this->translator->trans('text.dashboard');
         $garage     = $this->translator->trans('text.garage');

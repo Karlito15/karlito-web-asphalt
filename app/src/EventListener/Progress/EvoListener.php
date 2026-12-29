@@ -12,8 +12,8 @@ final class EvoListener
 {
     public function __construct(
         protected Progress $progress,
-    )
-    {}
+    ) {
+    }
 
     /**
      * Vérifie si la voiture est déclarée Evo & si toutes les évolutions sont récupérées

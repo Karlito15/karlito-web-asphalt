@@ -46,8 +46,7 @@ final readonly class Status
         $progress   = $event->initProgressEntity();
 
         ### Conditions
-        if (
-            $progress->isFullBlueprint() &&
+        if ($progress->isFullBlueprint() &&
             $progress->isFullSpeed() &&
             $progress->isFullAcceleration() &&
             $progress->isFullHandling() &&

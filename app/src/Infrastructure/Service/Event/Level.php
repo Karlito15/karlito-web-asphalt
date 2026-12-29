@@ -18,7 +18,7 @@ final readonly class Level
         $stars      = $garage->getStars();
 
         ### Conditions
-        switch ($stars):
+        switch ($stars) :
             case 3:
                 ### Level 08
                 if (self::star2($progress) && !self::star3($progress) && !self::star4($progress) && !self::star5($progress) && !self::star6($progress)) {

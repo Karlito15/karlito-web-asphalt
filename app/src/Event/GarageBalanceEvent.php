@@ -14,7 +14,6 @@ final readonly class GarageBalanceEvent
     public function __construct(
         protected GarageApp $app,
     ) {
-        dd('GarageBalanceEvent');
     }
 
     public function initGarageEntity(): GarageApp

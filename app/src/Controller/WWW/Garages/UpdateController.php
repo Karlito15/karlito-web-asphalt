@@ -6,6 +6,7 @@ namespace App\Controller\WWW\Garages;
 
 use App\Entity\GarageApp;
 use App\Event\GarageAppEvent;
+use App\Event\GarageBalanceEvent;
 use App\Event\GarageProgressEvent;
 use App\Event\GarageStatusEvent;
 use App\Event\SettingBrandEvent;
@@ -36,8 +37,7 @@ final class UpdateController extends AbstractGarageController
         GarageApp $entity,
         Request $request,
         GarageProgressRepository $repository,
-    ): Response
-    {
+    ): Response {
         ### Variables
         $dashboard  = $this->translator->trans('text.dashboard');
         $garage     = $this->translator->trans('text.garage');
@@ -75,8 +75,6 @@ final class UpdateController extends AbstractGarageController
 
                 ### Flash Message
                 $alert = ['type' => 'success', 'message' => sprintf($this->translator->trans('notification.updated'), $title)];
-
-                ### Flash Message
                 $this->addFlash(type: $alert['type'], message: $alert['message']);
 
                 ### Redirection

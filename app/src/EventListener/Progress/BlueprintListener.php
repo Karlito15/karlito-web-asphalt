@@ -12,8 +12,8 @@ final class BlueprintListener
 {
     public function __construct(
         protected Progress $progress,
-    )
-    {}
+    ) {
+    }
 
     /**
      * Vérifie pour chaque étoile si le nombre de cartes nécessaires est atteint

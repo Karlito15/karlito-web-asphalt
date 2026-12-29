@@ -14,7 +14,7 @@ use Doctrine\Persistence\ManagerRegistry;
  */
 class GarageAppRepository extends ServiceEntityRepository
 {
-    private CONST array SELECT_FIELDS = [
+    private const array SELECT_FIELDS = [
         'g.id',
         'g.stars',
         'g.gameUpdate',

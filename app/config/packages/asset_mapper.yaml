@@ -8,9 +8,12 @@ framework:
 #            - '**/assets/scss/_*.scss'
 #            - '**/assets/**/_*.scss'
 
-#        precompress:
-#            # the extensions considered safe (css, js, json, svg, xml, ttf, otf, wasm, etc.)
-#            extensions: ['css', 'js', 'json', 'svg', 'xml']
+        precompress:
+            # possible values: 'brotli', 'zstandard', 'gzip'
+            format: 'gzip'
+
+            # the extensions considered safe (css, js, json, svg, xml, ttf, otf, wasm, etc.)
+            extensions: ['css', 'js'] #, 'json', 'svg', 'xml'
 
 when@prod:
     framework:

@@ -9,13 +9,13 @@ use App\Infrastructure\Service\Event\Brand;
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\EventDispatcher\Attribute\AsEventListener;
 
-class BrandListener
+final class BrandListener
 {
     public function __construct(
         protected Brand $brand,
         protected EntityManagerInterface $entityManager,
-    )
-    {}
+    ) {
+    }
 
     /**
      * Compte le nombre de voitures par Brand

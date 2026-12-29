@@ -5,7 +5,8 @@ declare(strict_types=1);
 namespace App\Twig\Components\Notification;
 
 use Symfony\Component\OptionsResolver\OptionsResolver;
-use Symfony\UX\TwigComponent\Attribute\{AsTwigComponent, PreMount};
+use Symfony\UX\TwigComponent\Attribute\AsTwigComponent;
+use Symfony\UX\TwigComponent\Attribute\PreMount;
 
 #[AsTwigComponent(
     name: 'NotificationBootstrap',

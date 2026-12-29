@@ -14,8 +14,8 @@ final class GoldListener
     public function __construct(
         protected Status $status,
         protected RequestStack $requestStack,
-    )
-    {}
+    ) {
+    }
 
     /**
      * Vérifie si toutes les pièces sont installées

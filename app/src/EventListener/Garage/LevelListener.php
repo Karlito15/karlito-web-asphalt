@@ -12,8 +12,8 @@ final class LevelListener
 {
     public function __construct(
         protected Level $level,
-    )
-    {}
+    ) {
+    }
 
     /**
      * Met à jour automatiquement le Level de la voiture

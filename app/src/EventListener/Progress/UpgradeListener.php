@@ -12,8 +12,8 @@ final class UpgradeListener
 {
     public function __construct(
         protected Progress $progress,
-    )
-    {}
+    ) {
+    }
 
     /**
      * Vérifie si chacune des upgrades sont installées

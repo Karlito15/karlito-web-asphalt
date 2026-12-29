@@ -5,7 +5,6 @@ import './stimulus_bootstrap.js';
  * This file will be included onto the page via the importmap() Twig function,
  * which should already be in your base.html.twig.
  */
-
 /* **********
  * JS Import
  ********* */
@@ -13,13 +12,12 @@ import './stimulus_bootstrap.js';
 import '../themes/kw/js/sidebar.js';
 import '../themes/kw/js/garage/blueprint.js';
 // import './slider.js'; // Garage Update
-
 /* **********
  * CSS Import
  ********* */
 // import '../styles/app.css';
 import '../themes/kw/css/fonts.css';
-import '../themes/kw/css/bootstrap-5.3.9.css';
+import '../themes/kw/css/bootstrap-5.3.9.min.css';
 import '../themes/kw/css/variables.css';
 import '../themes/kw/css/app.css';
 import '../themes/kw/css/background.css';

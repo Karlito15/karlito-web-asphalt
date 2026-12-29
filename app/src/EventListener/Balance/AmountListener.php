@@ -8,12 +8,12 @@ use App\Event\GarageAppEvent;
 use App\Infrastructure\Service\Event\BalanceAmount;
 use Symfony\Component\EventDispatcher\Attribute\AsEventListener;
 
-class AmountListener
+final class AmountListener
 {
     public function __construct(
         protected BalanceAmount $amount,
-    )
-    {}
+    ) {
+    }
 
     /**
      * @param GarageAppEvent $event

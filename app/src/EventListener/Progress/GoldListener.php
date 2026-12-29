@@ -12,8 +12,8 @@ final class GoldListener
 {
     public function __construct(
         protected Progress $progress,
-    )
-    {}
+    ) {
+    }
 
     /**
      * Vérifie si toutes les pièces de la voiture sont récupérées et prêtes à être installées

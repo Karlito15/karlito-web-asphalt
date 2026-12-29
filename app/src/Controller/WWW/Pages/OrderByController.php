@@ -30,8 +30,8 @@ final class OrderByController extends AbstractBaseController
 
     public function __construct(
         readonly TranslatorInterface $translator,
-    )
-    {}
+    ) {
+    }
 
     #[Route(path: '/class/class-{letter}.html', name: 'class', requirements: ['letter' => Requirement::ASCII_SLUG])]
     public function class(Request $request, GarageAppRepository $repository): Response
