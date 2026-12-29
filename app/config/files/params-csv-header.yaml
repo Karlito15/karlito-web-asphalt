@@ -29,4 +29,4 @@ parameters:
     csv.header.setting.commons:     ['Name', 'Slug']
 
     ### Order
-    csv.header.order.class:         ['Brand', 'Model', 'Order']
+    csv.header.order.class:         ['Order', 'Brand', 'Model', 'UUID']

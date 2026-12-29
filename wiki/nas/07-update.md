@@ -32,17 +32,8 @@ git pull origin main --no-rebase
 
 #### XXX
 ``` shell
-git add -A
-```
-
-#### XXX
-``` shell
-git commit -m "Merge Commit"
-```
-
-#### XXX
-``` shell
-cd app/
+git fetch origin
+git reset --hard origin/main
 ```
 
 ## Composer
@@ -79,19 +70,24 @@ php84 -d memory_limit=2048M /volume3/web/Symfony/Karlito-Web/Asphalt/app/bin/con
 ```
 
 ## A9 :: Commands
-#### XXX
-``` shell
-php84 -d memory_limit=2048M /volume3/web/Symfony/Karlito-Web/Asphalt/app/bin/console asphalt:cron:garage
-```
-#### XXX
-``` shell
-php84 -d memory_limit=2048M /volume3/web/Symfony/Karlito-Web/Asphalt/app/bin/console asphalt:cron:setting
-```
-#### XXX
-``` shell
-php84 -d memory_limit=2048M /volume3/web/Symfony/Karlito-Web/Asphalt/app/bin/console asphalt:cron:statistical
-```
 #### Export CSV
 ``` shell
-php84 -d memory_limit=2048M /volume3/web/Symfony/Karlito-Web/Asphalt/app/bin/console asphalt:csv:migration export
+```
+
+#### XXX
+``` shell
+```
+
+#### XXX
+``` shell
+```
+
+#### XXX
+``` shell
+```
+#### XXX
+``` shell
+```
+#### XXX
+``` shell
 ```

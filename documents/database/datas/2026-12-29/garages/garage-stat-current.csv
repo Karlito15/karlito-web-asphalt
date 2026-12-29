@@ -144,7 +144,7 @@ McLaren;Elva;01a2bcdd-d565-787f-8015-a9c10d82cdfa;0;0;0;0;0
 Drako;GTE;01a2bcdd-d567-77ea-8b0a-0e93404e401b;0;0;0;0;0
 "LEGO Technic";"McLaren Senna GTR";01a2bcdd-d569-73eb-80bf-11507dea9e4d;0;0;0;0;0
 Pagani;"Zonda HP Barchetta";01a2bcdd-d56a-7f97-aa29-72a2cae682f3;0;0;0;0;0
-RAESR;"Tachyon Speed";01a2bcdd-d56c-7a6d-9598-607ee774e58f;0;0;0;0;0
+Raesr;"Tachyon Speed";01a2bcdd-d56c-7a6d-9598-607ee774e58f;0;0;0;0;0
 Renault;TreZor;01a2bcdd-d56e-7878-8b37-e114dbe1452c;0;0;0;0;0
 Rimac;Concept_One;01a2bcdd-d570-73ef-9cb2-c47916f48d4e;357;78;63;37;133.75
 Toroidion;1MW;01a2bcdd-d572-7112-b3f5-4b2631e8c4a2;0;0;0;0;0
@@ -272,7 +272,7 @@ Jaguar;"XKR S GT";01a2bcdd-d656-71c5-917a-d7dd6ee9e54d;0;0;0;0;0
 McLaren;Sabre;01a2bcdd-d658-704d-81c1-4e2e3b58de6f;0;0;0;0;0
 Pininfarina;Teorema;01a2bcdd-d659-7e94-83cb-a4b0d508566c;0;0;0;0;0
 Porsche;"911 Turbo 50 Years";01a2bcdd-d65c-72e3-ae27-f87073374f53;0;0;0;0;0
-RAESR;Tartarus;01a2bcdd-d65e-73d9-bf73-94c8c7a7daad;0;0;0;0;0
+Raesr;Tartarus;01a2bcdd-d65e-73d9-bf73-94c8c7a7daad;0;0;0;0;0
 "FV Frangivento";GT65;01a2bcdd-d660-74a9-b53b-bae4945f6a17;0;0;0;0;0
 HTT;"Locus Plethore LC750";01a2bcdd-d662-71ba-a2fc-f99006d53bb5;0;0;0;0;0
 Kimera;EVO37;01a2bcdd-d663-7d6f-9319-a10a5afd7d55;291;78;73;49;122.75
@@ -306,7 +306,7 @@ BMW;"M Hybrid V8";01a2bcdd-d696-7f42-b588-07918fc61de0;342;77;52;54;131.25
 Ford;"Mustang RTR Spec 5-FD";01a2bcdd-d698-7dd8-8b4c-956e87d79b01;0;0;0;0;0
 Koenigsegg;One:1;01a2bcdd-d69a-7c83-b916-d1f96df160f0;440;77;50;23;147.5
 Lotus;Emeya;01a2bcdd-d69c-7990-a173-c1df98a70b89;0;0;0;0;0
-RAESR;Aglaia;01a2bcdd-d69e-75af-8d83-e8e1c6fca432;0;0;0;0;0
+Raesr;Aglaia;01a2bcdd-d69e-75af-8d83-e8e1c6fca432;0;0;0;0;0
 Dodge;"Charger SRT Hellcat Redeye Widebody";01a2bcdd-d6a0-70bc-bb92-de53129248b8;0;0;0;0;0
 Koenigsegg;Chimera;01a2bcdd-d6a1-7cb6-bc65-41f3feb2101a;0;0;0;0;0
 "LEGO Technic";"Bugatti Chiron Pur Sport";01a2bcdd-d6a3-7c97-95b4-cacf30725a4e;0;0;0;0;0
@@ -336,7 +336,7 @@ Bentley;"Speed 8";01a2bcdd-d6d1-7175-826a-800410a074c2;355;79;47;40;130.25
 "Chevrolet Corvette";"Grand Sport 4th of July Ed.";01a2bcdd-d6d2-7f79-a39f-0a889514415a;360;73;57;26;129
 Ginetta;Akula;01a2bcdd-d6d4-7df6-9be9-4558153da1ae;350;73;49;36;127
 TVR;"Cerbera Speed 12";01a2bcdd-d6d6-7c5f-96df-0243483cbe93;393;77;66;72;152
-"Art Machines by Jannarelly";AElla-60;01a2bcdd-d6d8-795e-a4cb-33c18492521f;310;69;41;42;115.5
+"Art Machines";AElla-60;01a2bcdd-d6d8-795e-a4cb-33c18492521f;310;69;41;42;115.5
 "Aston Martin";"Valkyrie AMR Pro";01a2bcdd-d6da-75be-8c36-e356b7746d39;403;79;40;35;139.25
 Hennessey;"Venom GT";01a2bcdd-d6dc-7c0a-9642-71c175a1322a;435;75;42;23;143.75
 Lucid;"Air Sapphire";01a2bcdd-d6de-7cd4-8420-f7d0b20154bd;330;82;32;21;116.25

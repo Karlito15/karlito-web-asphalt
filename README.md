@@ -2,6 +2,16 @@
 
 ## Symfony App for Asphalt Garage Database
  
+#### Version : 9.0.3
+Commande ReOrderGarage
+``` shell
+php bin/console asphalt:launcher:order:class S
+php bin/console asphalt:launcher:order:class A
+php bin/console asphalt:launcher:order:class B
+php bin/console asphalt:launcher:order:class C
+php bin/console asphalt:launcher:order:class D
+```
+ 
 #### Version : 9.0.2
 Active des Events pour le Garage
 Pages Order
