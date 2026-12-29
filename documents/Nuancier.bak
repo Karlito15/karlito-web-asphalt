@@ -1,0 +1,48 @@
+Style:
+--color-style-01: #71B9B9;
+--color-style-02: #A5D7D7;
+--color-style-03: #00ECFD;
+
+Status-Gold:
+--color-gold-01: #E78B21;
+--color-gold-02: #E3771C;
+--color-gold-03: #EF780D;
+--color-gold-04: #FFC408;
+--color-gold-05: #1E1810;
+--color-gold-06: #3D2B00;
+--color-gold-07: #765106;
+--color-gold-08: #F3C244;
+
+Rouge:
+--color-red-01: #E42A2A;
+--color-red-02: #EB161C;
+--color-red-03: #FF2323;
+--color-red-04: #FF667A;
+
+Gris:
+--color-grey-01: #161616;
+--color-grey-02: #737373;
+
+Bleu:
+--color-blue-01: #1D3989;
+--color-blue-02: #2B2D42;
+--color-blue-03: #2D64B8;
+--color-blue-04: #232537;
+--color-blue-05: #2552A8;
+
+Violet:
+--color-purple-01: #351563;
+--color-purple-02: #581F9E;
+--color-purple-03: #7124C1;
+--color-purple-04: #AB76E5;
+--color-purple-05: #B17AFF;
+
+Vert:
+--color-green-01: #017F4F;
+--color-green-02: #20D6B0;
+--color-green-03: #42D6A0;
+
+Orange:
+--color-orange-01: #E3771C;
+--color-orange-02: #FF9B42;
+--color-orange-03: #FF9D48;

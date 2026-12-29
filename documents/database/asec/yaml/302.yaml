@@ -1,0 +1,116 @@
+-
+  brand: Koenigsegg
+  model: CC850
+  car_class: S
+  max_stars: 6
+  stock:
+    rank: 3919
+    stats:
+      - 465
+      - 77.5
+      - 40.99
+      - 24.33
+  no_eip:
+    rank: 4929
+    stats:
+      - 475.9
+      - 81.49
+      - 52.03
+      - 37.69
+  stars:
+    star_1:
+      rank: 4082
+      stats: [466.8, 78.14, 42.74, 26.44]
+    star_2:
+      rank: 4271
+      stats: [468.8, 78.89, 44.8, 28.92]
+    star_3:
+      rank: 4472
+      stats: [470.9, 79.69, 46.99, 31.57]
+    star_4:
+      rank: 4680
+      stats: [473.1, 80.53, 49.34, 34.24]
+    star_5:
+      rank: 4924
+      stats: [475.5, 81.57, 52.21, 37.19]
+    star_6:
+      rank: 5145
+      stats: [478.3, 82.37, 54.39, 40.57]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: 595
+    nitro:
+      - 503
+      - 503
+      - 503
+      - 503
+  evo: false
+  bp_patterns:
+    star2: 40
+    star3: 45
+    star4: 60
+    star5: 70
+    star6: 85
+    unlock: 0
+    exp_star2: 30900
+    exp_star3: 34762
+    exp_star4: 46350
+    exp_star5: 54075
+    exp_star6: 65662
+    exp_unlock: 45000
+  upg_patterns:
+    stars:
+      star_1: [3, 3, 3, 0, 0, 0, 0]
+      star_2: [6, 4, 4, 1, 1, 0, 0]
+      star_3: [8, 6, 6, 2, 2, 0, 0]
+      star_4: [10, 7, 6, 2, 3, 1, 1]
+      star_5: [12, 7, 6, 3, 5, 2, 2]
+      star_6: [13, 7, 7, 5, 5, 4, 4]
+  upg_cost:
+    lvl_cost:
+      - 23000
+      - 37500
+      - 60000
+      - 90000
+      - 130000
+      - 182000
+      - 255000
+      - 356500
+      - 499500
+      - 699000
+      - 979000
+      - 1370000
+      - 2250000
+    parts_cost:
+      - 90000
+      - 180000
+      - 540000
+  upg_exp:
+    lvl_exp:
+      - 230
+      - 375
+      - 600
+      - 900
+      - 1300
+      - 1820
+      - 2550
+      - 3565
+      - 4995
+      - 6990
+      - 9790
+      - 13700
+      - 22500
+    parts_exp:
+      - 1647
+      - 6918
+      - 11531
+  uuid: 01a2ba51-4be4-7aef-a25a-f20ba1b1faec

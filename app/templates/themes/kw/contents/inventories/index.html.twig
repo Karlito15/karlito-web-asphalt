@@ -1,0 +1,41 @@
+{% extends '@App/themes/kw/contents/pages/back-office-index.html.twig' %}
+
+{% block table %}
+<thead>
+    <tr>
+        <th class="text-center" style="width: 3vw">Id</th>
+        <th style="width: auto">Category</th>
+        <th style="width: auto">Label</th>
+        <th style="width: auto">Filter</th>
+        <th class="text-center" style="width: auto">Position</th>
+        <th class="text-end" style="width: auto">Value</th>
+        <th class="text-center" style="width: 3vw">Active</th>
+        <th style="width: auto">Slug</th>
+        <th class="text-center" style="width: 7vw">Actions</th>
+    </tr>
+</thead>
+<tbody>
+{% for item in entities %}
+    <tr class="align-middle">
+        <td class="text-center">{{ item.id }}</td>
+        <td>{{ item.category }}</td>
+        <td>{{ item.label }}</td>
+        <td>{{ item.filter }}</td>
+        <td class="text-center">{{ item.position }}</td>
+        <td class="text-end">{{ item.value }}</td>
+        <td class="text-center">{{ item.active ? 'Yes' : 'No' }}</td>
+        <td>{{ item.slug }}</td>
+        <td class="d-flex justify-content-between">
+            <a href="{{ path('app.inventories.read', {'id': item.id}) }}" class="btn btn-warning">
+                {{ 'btn.read'|trans }}
+            </a>
+            <a href="{{ path('app.inventories.update', {'id': item.id}) }}" class="btn btn-primary">
+                {{ 'btn.edit'|trans }}
+            </a>
+        </td>
+    </tr>
+{% else %}
+    <twig:TableNoData value="{{ 9 }}" />
+{% endfor %}
+</tbody>
+{% endblock %}

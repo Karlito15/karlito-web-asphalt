@@ -1,0 +1,116 @@
+-
+  brand: 'Formula E'
+  model: GEN4
+  car_class: A
+  max_stars: 5
+  stock:
+    rank: 2814
+    stats:
+      - 335
+      - 83.8
+      - 40.22
+      - 49.11
+  no_eip:
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  stars:
+    star_1:
+      rank: 2958
+      stats: ['-', '-', '-', '-']
+    star_2:
+      rank: '-'
+      stats: ['-', '-', '-', '-']
+    star_3:
+      rank: '-'
+      stats: ['-', '-', '-', '-']
+    star_4:
+      rank: '-'
+      stats: ['-', '-', '-', '-']
+    star_5:
+      rank: 4063
+      stats: [344.8, 90.23, 61.37, 71.81]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: '-'
+    nitro:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  evo: false
+  bp_patterns:
+    star2: 35
+    star3: 40
+    star4: 45
+    star5: 55
+    star6: null
+    unlock: 30
+    exp_star2: 30345
+    exp_star3: 34680
+    exp_star4: 39015
+    exp_star5: 47685
+    exp_star6: null
+    exp_unlock: 26010
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 1, 0, 0, 0, 0]
+      star_2: [6, 4, 2, 0, 0, 0, 0]
+      star_3: [8, 4, 5, 1, 2, 0, 0]
+      star_4: [10, 5, 5, 5, 4, 0, 1]
+      star_5: [12, 6, 6, 5, 5, 3, 3]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 9550
+      - 15600
+      - 24900
+      - 37400
+      - 54000
+      - 75500
+      - 105500
+      - 148000
+      - 207500
+      - 290000
+      - 406000
+      - 569000
+      - null
+    parts_cost:
+      - 60000
+      - 120000
+      - 360000
+  upg_exp:
+    lvl_exp:
+      - 214
+      - 351
+      - 560
+      - 841
+      - 1215
+      - 1698
+      - 2373
+      - 3330
+      - 4668
+      - 6525
+      - 9135
+      - 12802
+      - null
+    parts_exp:
+      - 871
+      - 3528
+      - 6534
+  uuid: 01a2ba51-4cb3-7eba-9fea-fb90b1b43ff8

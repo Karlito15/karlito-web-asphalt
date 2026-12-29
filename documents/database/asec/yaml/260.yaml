@@ -1,0 +1,116 @@
+-
+  brand: 'Automobili Pininfarina'
+  model: Battista
+  car_class: S
+  max_stars: 6
+  stock:
+    rank: 3122
+    stats:
+      - 350
+      - 82
+      - 56.8
+      - 54.76
+  no_eip:
+    rank: 4298
+    stats:
+      - 365.3
+      - 87.33
+      - 76.25
+      - 74.1
+  stars:
+    star_1:
+      rank: 3308
+      stats: [352.5, 82.84, 59.89, 57.86]
+    star_2:
+      rank: 3527
+      stats: [355.4, 83.83, 63.51, 61.45]
+    star_3:
+      rank: 3761
+      stats: [358.4, 84.88, 67.36, 65.28]
+    star_4:
+      rank: 4002
+      stats: [361.4, 86.03, 71.51, 69.13]
+    star_5:
+      rank: 4280
+      stats: [364.7, 87.43, 76.58, 73.37]
+    star_6:
+      rank: 4550
+      stats: [368.5, 88.49, 80.45, 78.26]
+  oc:
+    cost:
+      - 20
+      - 105
+    rank: 156
+    stats:
+      - 2
+      - 0.71
+      - 2.59
+      - 2.57
+  speed:
+    air: 509
+    nitro:
+      - 383
+      - 383
+      - 383
+      - 383
+  evo: false
+  bp_patterns:
+    star2: 25
+    star3: 35
+    star4: 46
+    star5: 58
+    star6: 76
+    unlock: 60
+    exp_star2: 23062
+    exp_star3: 32287
+    exp_star4: 42435
+    exp_star5: 53505
+    exp_star6: 70110
+    exp_unlock: 55350
+  upg_patterns:
+    stars:
+      star_1: [3, 3, 3, 0, 0, 0, 0]
+      star_2: [6, 4, 4, 1, 1, 0, 0]
+      star_3: [8, 6, 6, 2, 2, 0, 0]
+      star_4: [10, 7, 6, 2, 3, 1, 1]
+      star_5: [12, 7, 6, 3, 5, 2, 2]
+      star_6: [13, 7, 7, 5, 5, 4, 4]
+  upg_cost:
+    lvl_cost:
+      - 23000
+      - 37500
+      - 60000
+      - 90000
+      - 130000
+      - 182000
+      - 255000
+      - 356500
+      - 499500
+      - 699000
+      - 979000
+      - 1370000
+      - 2250000
+    parts_cost:
+      - 90000
+      - 180000
+      - 540000
+  upg_exp:
+    lvl_exp:
+      - 230
+      - 375
+      - 600
+      - 900
+      - 1300
+      - 1820
+      - 2550
+      - 3565
+      - 4995
+      - 6990
+      - 9790
+      - 13700
+      - 22500
+    parts_exp:
+      - 1647
+      - 6918
+      - 11531
+  uuid: 01a2ba51-4b39-77ad-975c-29ecf5e7de68

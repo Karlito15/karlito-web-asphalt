@@ -1,0 +1,60 @@
+
+{# Modal CRUD (Création / Édition) #}
+<div class="modal fade" id="currentModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xxl modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="black-ops-one-regular">{{ 'text.stat'|trans }} {{ 'text.stat.current'|trans }}</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <section class="{{ BackgroundColor }} p-3">
+                    <div class="row row-cols-lg-2 row-cols-sm-1 row-gap-3">
+                        <twig:GarageUpdateStat
+                            icon="{{ icons.speed }}"
+                            title="{{ 'text.speed'|trans }}"
+                            desc="Vitesse de pointe"
+                            border="box--saphir"
+                            entity="{{ entity.statCurrent }}"
+                            form="{{ form.statCurrent.speed }}"
+                        />
+                        <twig:GarageUpdateStat
+                            icon="{{ icons.acceleration }}"
+                            title="{{ 'text.acceleration'|trans }}"
+                            desc="Réactivité au démarrage"
+                            border="box--saphir"
+                            entity="{{ entity.statCurrent }}"
+                            form="{{ form.statCurrent.acceleration }}"
+                        />
+                        <twig:GarageUpdateStat
+                            icon="{{ icons.handling }}"
+                            title="{{ 'text.handling'|trans }}"
+                            desc="Tenue de route"
+                            border="box--saphir"
+                            entity="{{ entity.statCurrent }}"
+                            form="{{ form.statCurrent.handling }}"
+                        />
+                        <twig:GarageUpdateStat
+                            icon="{{ icons.nitro }}"
+                            title="{{ 'text.nitro'|trans }}"
+                            desc="Accélération temporaire"
+                            border="box--saphir"
+                            entity="{{ entity.statCurrent }}"
+                            form="{{ form.statCurrent.nitro }}"
+                        />
+                    </div>
+                </section>
+            </div>
+            <div class="modal-footer">
+                {#<button type="submit" class="btn btn-outline-success text-uppercase fw-bolder">{{ 'btn.update'|trans }}</button>#}
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{ 'text.close'|trans }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('click', async (event) => {
+    const trigger = event.target.closest('[data-current-modal-open]');
+});
+</script>

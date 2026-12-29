@@ -1,0 +1,26 @@
+{% extends '@App/themes/kw/bases/full.html.twig' %}
+
+{% block content %}
+<div class="card bg-transparent my-2">
+    <div class="card-header">
+        <div class="d-flex justify-content-between align-items-center">
+            <h1 class="h3 fw-bolder mb-0">{{ controller_name }}</h1>
+            <div class="text-end">
+                <a class="btn btn-outline-light" href="{{ path(create) }}">
+                    {{ 'btn.create'|trans }}
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-fixed table-bordered table-striped text-light font-monospace">
+                {% block table %}{% endblock %}
+            </table>
+        </div>
+    </div>
+    <div class="card-footer">
+        <p>&nbsp;</p>
+    </div>
+</div>
+{% endblock %}

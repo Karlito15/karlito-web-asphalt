@@ -1,0 +1,116 @@
+-
+  brand: Volkswagen
+  model: 'W12 Coupe'
+  car_class: B
+  max_stars: 6
+  stock:
+    rank: 2337
+    stats:
+      - 357
+      - 68.5
+      - 57.23
+      - 30.21
+  no_eip:
+    rank: 4081
+    stats:
+      - 368.7
+      - 77.67
+      - 80.84
+      - 51.4
+  stars:
+    star_1:
+      rank: 2576
+      stats: [358.8, 69.66, 60.24, 33.46]
+    star_2:
+      rank: 2853
+      stats: [360.8, 70.97, 63.63, 37.31]
+    star_3:
+      rank: 3145
+      stats: [362.8, 72.49, 67.56, 40.85]
+    star_4:
+      rank: 3532
+      stats: [365.6, 74.39, 72.44, 46.04]
+    star_5:
+      rank: 4005
+      stats: [368.5, 77.06, 79.3, 51.11]
+    star_6:
+      rank: 4348
+      stats: [370.5, 79.08, 84.44, 54.64]
+  oc:
+    cost:
+      - 12
+      - 64
+    rank: 214
+    stats:
+      - 1.4
+      - 1.12
+      - 2.9
+      - 2.6
+  speed:
+    air: 513
+    nitro:
+      - 385
+      - 385
+      - 385
+      - 385
+  evo: false
+  bp_patterns:
+    star2: 26
+    star3: 34
+    star4: 46
+    star5: 61
+    star6: 78
+    unlock: 0
+    exp_star2: 18778
+    exp_star3: 24556
+    exp_star4: 33223
+    exp_star5: 44056
+    exp_star6: 56335
+    exp_unlock: 26000
+  upg_patterns:
+    stars:
+      star_1: [3, 3, 2, 0, 0, 0, 0]
+      star_2: [6, 4, 3, 1, 0, 0, 0]
+      star_3: [8, 5, 4, 2, 1, 0, 0]
+      star_4: [10, 7, 6, 4, 2, 0, 0]
+      star_5: [12, 8, 7, 5, 3, 1, 2]
+      star_6: [13, 8, 8, 5, 5, 3, 3]
+  upg_cost:
+    lvl_cost:
+      - 9890
+      - 16100
+      - 25800
+      - 38700
+      - 55900
+      - 78500
+      - 109500
+      - 153500
+      - 214500
+      - 300500
+      - 421000
+      - 589000
+      - 968000
+    parts_cost:
+      - 70000
+      - 140000
+      - 420000
+  upg_exp:
+    lvl_exp:
+      - 168
+      - 273
+      - 438
+      - 657
+      - 950
+      - 1334
+      - 1861
+      - 2609
+      - 3646
+      - 5108
+      - 7157
+      - 10013
+      - 16456
+    parts_exp:
+      - 1057
+      - 5073
+      - 11275
+  uuid: 01a2ba51-49b6-7a97-94b2-21af7ebd2a8a

@@ -1,0 +1,51 @@
+
+<h3 class="display-6 poppins-bold text-custom-gray">{{ 'text.status'|trans|plural }}</h3>
+<div class="row row-cols-md-3 row-cols-sm-1">
+    <twig:GarageUpdateStatus entity="{{ entity.status }}" formulaire="{{ form.status.isToUpgrade}}" />
+    <twig:GarageUpdateStatus entity="{{ entity.status }}" formulaire="{{ form.status.isEventClass }}" />
+    <twig:GarageUpdateStatus entity="{{ entity.status }}" formulaire="{{ form.status.isEvo }}" />
+</div>
+<h3 class="display-6 poppins-bold text-custom-gray mt-5">{{ 'text.progress'|trans }}</h3>
+<div class="row row-cols-md-3 row-cols-sm-1 mt-3">
+    <twig:GarageUpdateProgress value="{{ entity.status.unblock }}" label="{{ 'text.unblock'|trans }}" />
+    {% if entity.status.gold is defined and entity.status.gold is true %}
+    <twig:GarageUpdateProgress value="{{ entity.status.gold }}" label="{{ 'text.gold'|trans }}" />
+    {% endif %}
+    {% if entity.status.gold is defined and entity.status.gold is null %}
+    <twig:GarageUpdateProgress value="{{ entity.progress.toGold }}" label="{{ 'text.to.gold'|trans }}" />
+    {% endif %}
+</div>
+<div class="row row-cols-md-6 row-cols-sm-3 mt-3">
+    <twig:GarageUpdateProgress value="{{ entity.progress.fullStar1 }}" label="{{ 'text.star1'|trans }}" />
+    <twig:GarageUpdateProgress value="{{ entity.progress.fullStar2 }}" label="{{ 'text.star2'|trans }}" />
+    <twig:GarageUpdateProgress value="{{ entity.progress.fullStar3 }}" label="{{ 'text.star3'|trans }}" />
+    <twig:GarageUpdateProgress value="{{ entity.progress.fullStar4 }}" label="{{ 'text.star4'|trans }}" />
+    <twig:GarageUpdateProgress value="{{ entity.progress.fullStar5 }}" label="{{ 'text.star5'|trans }}" />
+    <twig:GarageUpdateProgress value="{{ entity.progress.fullStar6 }}" label="{{ 'text.star6'|trans }}" />
+</div>
+<div class="row row-cols-md-6 row-cols-sm-3 mt-3">
+    <twig:GarageUpdateProgress value="{{ entity.progress.fullUpgrade }}" label="{{ 'text.upgrade'|trans }}" />
+    <twig:GarageUpdateProgress value="{{ entity.progress.fullImport }}" label="{{ 'text.import'|trans }}" />
+</div>
+{#<div class="row row-cols-md-6 row-cols-sm-3 mt-3">#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.fullSpeed }}" label="{{ 'text.speed'|trans }}" />#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.fullAcceleration }}" label="{{ 'text.acceleration'|trans }}" />#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.fullHandling }}" label="{{ 'text.handling'|trans }}" />#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.fullNitro }}" label="{{ 'text.nitro'|trans }}" />#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.fullCommon }}" label="{{ 'text.common'|trans }}" />#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.fullRare }}" label="{{ 'text.rare'|trans }}" />#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.fullEpic }}" label="{{ 'text.epic'|trans }}" />#}
+{#</div>#}
+{#<div class="row row-cols-md-7 row-cols-sm-3 mt-3">#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.toInstallSpeed }}" label="{{ 'text.speed'|trans }}" />#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.toInstallAcceleration }}" label="{{ 'text.acceleration'|trans }}" />#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.toInstallHandling }}" label="{{ 'text.handling'|trans }}" />#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.toInstallNitro }}" label="{{ 'text.nitro'|trans }}" />#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.toInstallCommon }}" label="{{ 'text.common'|trans }}" />#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.toInstallRare }}" label="{{ 'text.rare'|trans }}" />#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.toInstallEpic }}" label="{{ 'text.epic'|trans }}" />#}
+{#</div>#}
+{#<div class="row row-cols-md-6 row-cols-sm-3 mt-3">#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.toInstallUpgrade }}" label="{{ 'text.upgrade'|trans }}" />#}
+{#    <twig:GarageUpdateProgress value="{{ entity.progress.toInstallImport }}" label="{{ 'text.import'|trans }}" />#}
+{#</div>#}

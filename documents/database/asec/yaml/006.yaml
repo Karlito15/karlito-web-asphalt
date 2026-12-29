@@ -1,0 +1,116 @@
+-
+  brand: KTM
+  model: 'X-Bow GTX'
+  car_class: D
+  max_stars: 3
+  stock:
+    rank: 662
+    stats:
+      - 231
+      - 64.9
+      - 42.69
+      - 50.35
+  no_eip:
+    rank: 1738
+    stats:
+      - 247.5
+      - 83.84
+      - 64.99
+      - 66.99
+  stars:
+    star_1:
+      rank: 1042
+      stats: [236.9, 71.63, 50.62, 56.27]
+    star_2:
+      rank: 1398
+      stats: [242.4, 77.91, 58.01, 61.78]
+    star_3:
+      rank: 1738
+      stats: [247.5, 83.84, 64.99, 66.99]
+    star_4:
+      rank: null
+      stats: [null, null, null, null]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 4
+      - 21
+    rank: 151
+    stats:
+      - 2.3
+      - 2.66
+      - 3.13
+      - 2.34
+  speed:
+    air: 350
+    nitro:
+      - 258
+      - 258
+      - 274
+      - 258
+  evo: false
+  bp_patterns:
+    star2: 23
+    star3: 54
+    star4: null
+    star5: null
+    star6: null
+    unlock: 30
+    exp_star2: 5287
+    exp_star3: 12414
+    exp_star4: null
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 6897
+  upg_patterns:
+    stars:
+      star_1: [5, 3, 3, 0, 0, null, null]
+      star_2: [8, 4, 4, 0, 0, null, null]
+      star_3: [10, 5, 5, 1, 1, null, null]
+      star_4: [null, null, null, null, null, null, null]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 1150
+      - 1900
+      - 3000
+      - 4500
+      - 6500
+      - 9000
+      - 12500
+      - 18000
+      - 25000
+      - 35000
+      - null
+      - null
+      - null
+    parts_cost:
+      - 10000
+      - 20000
+      - null
+  upg_exp:
+    lvl_exp:
+      - 60
+      - 100
+      - 158
+      - 237
+      - 343
+      - 475
+      - 660
+      - 950
+      - 1320
+      - 1848
+      - null
+      - null
+      - null
+    parts_exp:
+      - 307
+      - 1537
+      - null
+  uuid: 01a2ba51-472b-7822-b21b-c89d3aeff8bb

@@ -1,0 +1,38 @@
+{% macro toggle(value) %}
+    {% if value is defined and value is true %} checked="checked"{% endif %}
+{% endmacro %}
+<section class="{{ BackgroundColor }} mt-3">
+    <header class="text-end pt-3 px-3">
+        <h3 class="titillium-web-black">
+            {{ 'text.status'|trans|plural|upper }}&nbsp;<i class="fa-solid fa-chart-line"></i>
+        </h3>
+    </header>
+    <main class="container-fluid">
+        <div class="row row-cols-lg-6 row-gap-3">
+            <div>
+                <input type="checkbox" id="status_need_key" name="status[need_key]" class="btn-check" value="{{ entity.status.isNeedKey }}"{{ _self.toggle(entity.status.isNeedKey) }}>
+                <label class="btn btn-outline-success w-100" for="status_need_key">NeedKey</label>
+            </div>
+            <div>
+                <input type="checkbox" id="status_unblock" name="status[unblock]" class="btn-check" value="{{ entity.status.isUnblock }}"{{ _self.toggle(entity.status.isUnblock) }}>
+                <label class="btn btn-outline-success w-100" for="status_unblock">UnBlock</label>
+            </div>
+            <div>
+                <input type="checkbox" id="status_gold" name="status[gold]" class="btn-check" value="{{ entity.status.isGold }}"{{ _self.toggle(entity.status.isGold) }}>
+                <label class="btn btn-outline-success w-100" for="status_gold">Gold</label>
+            </div>
+            <div>
+                <input type="checkbox" id="status_evo" name="status[evo]" class="btn-check" value="{{ entity.status.isEvo }}"{{ _self.toggle(entity.status.isEvo) }}>
+                <label class="btn btn-outline-success w-100" for="status_evo">Evo</label>
+            </div>
+            <div>
+                <input type="checkbox" id="status_event_class" name="status[event_class]" class="btn-check" value="{{ entity.status.isEventClass }}"{{ _self.toggle(entity.status.isEventClass) }}>
+                <label class="btn btn-outline-success w-100" for="status_event_class">Event Class</label>
+            </div>
+            <div>
+                <input type="checkbox" id="status_to_upgrade" name="status[to_upgrade]" class="btn-check" value="{{ entity.status.isToUpgrade }}"{{ _self.toggle(entity.status.isToUpgrade) }}>
+                <label class="btn btn-outline-success w-100" for="status_to_upgrade">To Upgrade</label>
+            </div>
+        </div>
+    </main>
+</section>

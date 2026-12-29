@@ -1,6 +1,5 @@
 
 ###> symfony/framework-bundle ###
-/.env.dev
 /.env.local
 /.env.local.php
 /.env.*.local
@@ -9,6 +8,15 @@
 /var/
 /vendor/
 ###< symfony/framework-bundle ###
+
+###> friendsofphp/php-cs-fixer ###
+/.php-cs-fixer.php
+/.php-cs-fixer.cache
+###< friendsofphp/php-cs-fixer ###
+
+###> phpstan/phpstan ###
+phpstan.neon
+###< phpstan/phpstan ###
 
 ###> phpunit/phpunit ###
 /phpunit.xml
@@ -20,25 +28,6 @@
 /assets/vendor/
 ###< symfony/asset-mapper ###
 
-###> phpstan/phpstan ###
-phpstan.neon
-###< phpstan/phpstan ###
-
-###> friendsofphp/php-cs-fixer ###
-/.php-cs-fixer.php
-/.php-cs-fixer.cache
-###< friendsofphp/php-cs-fixer ###
-
-###> symfony/webpack-encore-bundle ###
-/.yarn/
-/.yarnrc
-/node_modules/
-/public/build/
-/public/cache/*
-npm-debug.log
-yarn-error.log
-###< symfony/webpack-encore-bundle ###
-
-###> ide ###
-ide-twig.json
-###< ide ###
+###> liip/imagine-bundle ###
+/public/media/cache/
+###< liip/imagine-bundle ###

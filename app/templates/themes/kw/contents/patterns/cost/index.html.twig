@@ -1,0 +1,61 @@
+{% extends '@App/themes/kw/contents/pages/back-office-index.html.twig' %}
+
+{% block table %}
+<thead>
+    <tr class="align-middle text-end">
+        <th style="width: 3vw">Id</th>
+        <th style="width: auto">{{ 'text.name'|trans }}</th>
+        <th style="width: auto">{{ 'text.level01'|trans }}</th>
+        <th style="width: auto">{{ 'text.level02'|trans }}</th>
+        <th style="width: auto">{{ 'text.level03'|trans }}</th>
+{#        <th style="width: auto">{{ 'text.level04'|trans }}</th>#}
+{#        <th style="width: auto">{{ 'text.level05'|trans }}</th>#}
+{#        <th style="width: auto">{{ 'text.level06'|trans }}</th>#}
+{#        <th style="width: auto">{{ 'text.level07'|trans }}</th>#}
+{#        <th style="width: auto">{{ 'text.level08'|trans }}</th>#}
+{#        <th style="width: auto">{{ 'text.level09'|trans }}</th>#}
+{#        <th style="width: auto">{{ 'text.level10'|trans }}</th>#}
+{#        <th style="width: auto">{{ 'text.level11'|trans }}</th>#}
+        <th style="width: auto">{{ 'text.level12'|trans }}</th>
+        <th style="width: auto">{{ 'text.level13'|trans }}</th>
+        <th style="width: auto">{{ 'text.common'|trans }}</th>
+        <th style="width: auto">{{ 'text.rare'|trans }}</th>
+        <th style="width: auto">{{ 'text.epic'|trans }}</th>
+        <th class="text-center" style="width: 7vw">Actions</th>
+    </tr>
+</thead>
+<tbody>
+{% for item in entities %}
+    <tr class="align-middle text-end">
+        <td>{{ item.id }}</td>
+        <td>{{ item.name }}</td>
+        <td>{{ item.level01|number_format }}</td>
+        <td>{{ item.level02|number_format }}</td>
+        <td>{{ item.level03|number_format }}</td>
+{#        <td>{{ item.level04|number_format }}</td>#}
+{#        <td>{{ item.level05|number_format }}</td>#}
+{#        <td>{{ item.level06|number_format }}</td>#}
+{#        <td>{{ item.level07|number_format }}</td>#}
+{#        <td>{{ item.level08|number_format }}</td>#}
+{#        <td>{{ item.level09|number_format }}</td>#}
+{#        <td>{{ item.level10|number_format }}</td>#}
+{#        <td>{{ item.level11|number_format }}</td>#}
+        <td>{{ item.level12|number_format }}</td>
+        <td>{{ item.level13|number_format }}</td>
+        <td>{{ item.common|number_format }}</td>
+        <td>{{ item.rare|number_format }}</td>
+        <td>{{ item.epic|number_format }}</td>
+        <td class="d-flex justify-content-between">
+            <a href="{{ path('back.patterns.cost.read', {'id': item.id}) }}" class="btn btn-warning">
+                {{ 'btn.read'|trans }}
+            </a>
+            <a href="{{ path('back.patterns.cost.update', {'id': item.id}) }}" class="btn btn-primary">
+                {{ 'btn.edit'|trans }}
+            </a>
+        </td>
+    </tr>
+{% else %}
+    <twig:TableNoData value="{{ 3 }}" />
+{% endfor %}
+</tbody>
+{% endblock %}

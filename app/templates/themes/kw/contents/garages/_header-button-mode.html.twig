@@ -1,0 +1,17 @@
+
+            <div role="button" aria-label="Edition Mode">
+                 <div class="input-group">
+                     <a
+                         href="{{ path('app.garage.read', {'id': app.request.attributes.get('id'), 'slug': app.request.attributes.get('slug')}) }}"
+                         class="btn btn-outline-info d-none d-md-block"
+                     >
+                         &nbsp;{{ 'text.read'|trans }}&nbsp;
+                     </a>
+                     <a
+                         href="{{ path('app.garage.update', {'id': app.request.attributes.get('id'), 'slug': app.request.attributes.get('slug')}) }}"
+                         class="btn btn-outline-primary d-none d-md-block"
+                     >
+                         {{ 'text.update'|trans }}
+                     </a>
+                 </div>
+            </div>

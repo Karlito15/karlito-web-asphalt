@@ -1,0 +1,65 @@
+{% extends '@App/themes/kw/bases/full.html.twig' %}
+
+{% from "@App/themes/kw/contents/garages/_macros.html.twig" import BackgroundColor, TextColor %}
+{% set BackgroundColor, TextColor = BackgroundColor(entity.status)|u.toString|trim, TextColor(entity.status)|u.toString|trim %}
+
+{% block content %}
+
+{{ form_start(form) }}
+    {# Information #}
+    {% include('@App/themes/kw/contents/garages/update/information.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}
+    {# Blueprint #}
+    {% include('@App/themes/kw/contents/garages/update/blueprint.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}
+    {# Upgrade & Status #}
+    {% include('@App/themes/kw/contents/garages/update/upgrade.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}
+    {# Modal #}
+    {% include('@App/themes/kw/contents/garages/update/modal.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}
+    {# Modal Garage #}
+    {% include('@App/themes/kw/contents/garages/update/garage.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}
+    {# Modal Stat Current #}
+    {% include('@App/themes/kw/contents/garages/update/stat-current.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}
+    {# Modal Stats #}
+    {% include('@App/themes/kw/contents/garages/update/stats.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}
+    {# Modal Rank #}
+    {% include('@App/themes/kw/contents/garages/update/rank.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}
+    {# Modal Pattern #}
+    {% include('@App/themes/kw/contents/garages/update/pattern.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}
+    {# Modal Balance #}
+    {% include('@App/themes/kw/contents/garages/update/balance.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}
+    {# BUTTONS #}
+{{ form_rest(form) }}
+    {% include('@App/themes/kw/contents/garages/_button.html.twig') %}
+{{ form_end(form) }}
+{% endblock %}
+
+{% block body %} class="layout-fixed collapsed min-vh-100"{% endblock %}
+
+{% block stylesheets %}
+    {{ parent() }}
+
+    {#Begin::Template by Claude#}
+    <link rel="stylesheet" type="text/css" href="{{ asset('themes/kw/css/garage/update.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ asset('themes/kw/css/garage/box.css') }}">
+{#    <link rel="stylesheet" type="text/css" href="{{ asset('themes/kw/css/garage/form.css') }}">#}
+    {#::End::Template by Claude#}
+{% endblock %}
+
+{% block javascripts %}
+    {{ parent() }}
+    <script src="{{ asset('libraries/clipboard.js/2.0.11/clipboard.min.js') }}"></script>
+    <script async defer>
+    document.addEventListener('DOMContentLoaded', function() {
+        const clipboard = new ClipboardJS('.class-box-content');
+
+        clipboard.on('success', (e) => {
+            console.info('Action:', e.action);
+            console.info('', e.text);
+            e.clearSelection();
+        });
+
+        clipboard.on('error', (e) => {
+            console.error('Échec de la copie');
+        });
+    });
+    </script>
+{% endblock %}

@@ -1,0 +1,43 @@
+parameters:
+    ### APPS
+    csv.file.app.event:                     'event.csv'
+    csv.file.app.garage:                    'garage.csv'
+    csv.file.app.inventory:                 'inventory.csv'
+    csv.file.app.mission:                   'mission.csv'
+    csv.file.app.race:                      'race.csv'
+    ### RACES
+    csv.file.race.mode:                     'mode.csv'
+    csv.file.race.region:                   'region.csv'
+    csv.file.race.season:                   'season.csv'
+    csv.file.race.time:                     'time.csv'
+    csv.file.race.track:                    'track.csv'
+    ### SETTINGS
+    csv.file.setting.brand:                 'brand.csv'
+    csv.file.setting.task:                  'task.csv'
+    csv.file.setting.type:                  'type.csv'
+    ### GARAGES
+    csv.file.garage.blueprint:              'garage-blueprint.csv'
+    csv.file.garage.rank:                   'garage-rank.csv'
+    csv.file.garage.stat-current:           'garage-stat-current.csv'
+    csv.file.garage.stat-max:               'garage-stat-max.csv'
+    csv.file.garage.stat-min:               'garage-stat-min.csv'
+    csv.file.garage.status:                 'garage-status.csv'
+    csv.file.garage.upgrade:                'garage-upgrade.csv'
+#    csv.file.garage.status-control:         'garage-status-control.csv'
+#    csv.file.garage.gauntlet:               'garage-gauntlet.csv'
+
+    ### PATTERNS
+    csv.file.pattern.blueprint:             'blueprint.csv'
+    csv.file.pattern.cost:                  'cost.csv'
+    csv.file.pattern.upgrade:               'upgrade.csv'
+
+    csv.file.order.class:                   'class-%s.csv'
+
+#    csv.file.garage.setting.blueprint:      'setting-blueprint.csv'
+#    csv.file.garage.setting.class:          'setting-class.csv'
+#    csv.file.garage.setting.level:          'setting-level.csv'
+#    csv.file.garage.setting.unit-price:     'setting-price.csv'
+#    csv.file.setting.blueprint:             'blueprint.csv'
+#    csv.file.setting.class:                 'class.csv'
+#    csv.file.setting.level:                 'level.csv'
+#    csv.file.setting.unit-price:            'unit-price.csv'

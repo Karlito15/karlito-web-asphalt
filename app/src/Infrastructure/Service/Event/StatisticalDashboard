@@ -1,0 +1,44 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Infrastructure\Service\Event;
+
+use App\Entity\GarageApp;
+use App\Entity\SettingBrand;
+use App\Event\StatisticalDashboardEvent;
+use Doctrine\ORM\EntityManagerInterface;
+
+final readonly class StatisticalDashboard
+{
+    /**
+     * Compte le nombre de voitures par Marque
+     *
+     * @param StatisticalDashboardEvent $event
+     * @param EntityManagerInterface $manager
+     * @return void
+     */
+    public static function byBrand(StatisticalDashboardEvent $event, EntityManagerInterface $manager): void
+    {
+//        if ($event->getGarage()->getSettingBrand() instanceof SettingBrand)
+//        {
+//            $brand  = $manager->getRepository(SettingBrand::class)->findOneBy(['name' => $event->getName()]);
+//            $garage = $manager->getRepository(GarageApp::class)->findBy(['settingBrand' => $brand]);
+//            $result = (count($garage));
+//            $brand->setNumber($result);
+//        }
+    }
+
+    /**
+     * Compte le nombre de voitures par Class
+     *
+     * @param StatisticalDashboardEvent $event
+     * @param EntityManagerInterface $manager
+     * @return void
+     */
+    public static function byClass(StatisticalDashboardEvent $event, EntityManagerInterface $manager): void
+    {
+//        $garage = $manager->getRepository(GarageApp::class)->findBy(['settingClass' => $class]);
+//        $result = (count($garage));
+    }
+}

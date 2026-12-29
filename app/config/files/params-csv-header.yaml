@@ -1,0 +1,32 @@
+parameters:
+    ### App
+    csv.header.app.event:           ['StartedAt', 'EndedAt', 'Name', 'StepNumber', 'Configuration']
+    csv.header.app.garage:          ['Brand', 'Model', 'Stars', 'GameUpdate', 'OrderCar', 'OrderStat', 'Level', 'Epic', 'Evo', 'Class', 'PatternBlueprintSlug', 'PatternCostSlug', 'PatternUpgradeSlug', 'UUID']
+    csv.header.app.inventory:       ['Category', 'Label', 'Filter', 'Position', 'Value', 'Active']
+    csv.header.app.mission:         ['Week', 'Class', 'Region', 'Track', 'Brand', 'Description', 'Success', 'Target', 'Points', 'Finished', 'Task', 'Type']
+    csv.header.app.race:            ['Season', 'OrderRace', 'Mode', 'Time', 'Track']
+    ### Garage
+    csv.header.garage.blueprint:    ['Brand', 'Model', 'UUID', 'Star1', 'Star2', 'Star3', 'Star4', 'Star5', 'Star6']
+    csv.header.garage.rank:         ['Brand', 'Model', 'UUID', 'Rank0', 'Rank1', 'Rank2', 'Rank3', 'Rank4', 'Rank5', 'Rank6']
+    csv.header.garage.stats:        ['Brand', 'Model', 'UUID', 'Speed', 'Acceleration', 'Handling', 'Nitro', 'Average']
+    csv.header.garage.status:       ['Brand', 'Model', 'UUID', 'isNeedKey', 'isUnblock', 'isGold', 'isToUpgrade', 'isEvo', 'isEventClass', 'isArchived']
+    csv.header.garage.upgrade:      ['Brand', 'Model', 'UUID', 'UpgSpeed', 'UpgAcceleration', 'UpgHandling', 'UpgNitro', 'UpgCommon', 'UpgRare', 'UpgEpic']
+    ### Pattern
+    csv.header.pattern.blueprint:   ['SlugBpt', 'BptStar1', 'BptStar2', 'BptStar3', 'BptStar4', 'BptStar5', 'BptStar6', 'BptTotal']
+    csv.header.pattern.cost:        [
+        'SlugCost', 'Level01', 'Level02', 'Level03', 'Level04', 'Level05', 'Level06', 'Level07', 'Level08',
+        'Level09', 'Level10', 'Level11', 'Level12', 'Level13', 'CostCommon', 'CostRare', 'CostEpic'
+    ]
+    csv.header.pattern.upgrade:     ['SlugUpg','UpgStar1','UpgStar2','UpgStar3','UpgStar4','UpgStar5','UpgStar6']
+    ### Race
+    csv.header.race.mode:           ['Name', 'Slug']
+    csv.header.race.region:         ['Name', 'Slug']
+    csv.header.race.season:         ['Chapter', 'Name', 'Slug']
+    csv.header.race.time:           ['Value']
+    csv.header.race.track:          ['English', 'French', 'Slug', 'Region']
+    ### Setting
+    csv.header.setting.brand:       ['Name', 'Number', 'SettingBrandSlug']
+    csv.header.setting.commons:     ['Name', 'Slug']
+
+    ### Order
+    csv.header.order.class:         ['Brand', 'Model', 'Order']

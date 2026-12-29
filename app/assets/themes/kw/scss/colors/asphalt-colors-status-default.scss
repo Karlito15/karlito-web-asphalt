@@ -1,0 +1,24 @@
+// Color system
+
+// fusv-disable
+$status-default-100: tint-color($status-default, 80%) !default;
+$status-default-200: tint-color($status-default, 60%) !default;
+$status-default-300: tint-color($status-default, 40%) !default;
+$status-default-400: tint-color($status-default, 20%) !default;
+$status-default-500: $status-default !default;
+$status-default-600: shade-color($status-default, 20%) !default;
+$status-default-700: shade-color($status-default, 40%) !default;
+$status-default-800: shade-color($status-default, 60%) !default;
+$status-default-900: shade-color($status-default, 80%) !default;
+
+$status-defaults: (
+  "status-default-100": $status-default-100,
+  "status-default-200": $status-default-200,
+  "status-default-300": $status-default-300,
+  "status-default-400": $status-default-400,
+  "status-default-500": $status-default-500,
+  "status-default-600": $status-default-600,
+  "status-default-700": $status-default-700,
+  "status-default-800": $status-default-800,
+  "status-default-900": $status-default-900
+) !default;

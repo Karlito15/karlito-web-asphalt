@@ -1,0 +1,30 @@
+{% extends '@App/themes/kw/bases/full.html.twig' %}
+
+{% block title %}RaceApp{% endblock %}
+
+{% block body %}
+    <h1>RaceApp</h1>
+
+     <table class="table table-bordered table-striped text-light">
+        <tbody>
+            <tr>
+                <th class="text-center" style="width: 3vw">Id</th>
+                <td>{{ race_app.id }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">OrderRace</th>
+                <td>{{ race_app.orderRace }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">IsFinished</th>
+                <td>{{ race_app.isFinished ? 'Yes' : 'No' }}</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <a href="{{ path('app_race_app_index') }}">{{ 'btn.back'|trans }}</a>
+
+    <a href="{{ path('app_race_app_edit', {'id': race_app.id}) }}" class="btn btn-primary">{{ 'btn.edit'|trans }}</a>
+
+    {{ include('race_app/_delete_form.html.twig') }}
+{% endblock %}

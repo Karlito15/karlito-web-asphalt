@@ -1,0 +1,116 @@
+-
+  brand: Porsche
+  model: 'Taycan Turbo S'
+  car_class: D
+  max_stars: 4
+  stock:
+    rank: 1274
+    stats:
+      - 260
+      - 74.8
+      - 52.49
+      - 37.96
+  no_eip:
+    rank: 2660
+    stats:
+      - 278.3
+      - 83.34
+      - 74.74
+      - 56.33
+  stars:
+    star_1:
+      rank: 1616
+      stats: [264.8, 76.62, 57.24, 42.76]
+    star_2:
+      rank: 1988
+      stats: [269.7, 78.92, 63.23, 47.7]
+    star_3:
+      rank: 2369
+      stats: [274.7, 81.28, 69.35, 52.76]
+    star_4:
+      rank: 2724
+      stats: [279.2, 83.74, 75.77, 57.18]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 4
+      - 21
+    rank: 156
+    stats:
+      - 2
+      - 0.96
+      - 2.51
+      - 2.07
+  speed:
+    air: 386
+    nitro:
+      - 291
+      - 291
+      - 304
+      - 291
+  evo: false
+  bp_patterns:
+    star2: 23
+    star3: 33
+    star4: 42
+    star5: null
+    star6: null
+    unlock: 30
+    exp_star2: 7956
+    exp_star3: 11415
+    exp_star4: 14529
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 10378
+  upg_patterns:
+    stars:
+      star_1: [4, 4, 2, 0, 0, 0, 0]
+      star_2: [7, 6, 4, 0, 0, 0, 0]
+      star_3: [9, 7, 5, 2, 2, 0, 0]
+      star_4: [11, 7, 7, 2, 2, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 4370
+      - 7100
+      - 11400
+      - 17100
+      - 24700
+      - 34500
+      - 48500
+      - 68000
+      - 95000
+      - 133000
+      - 186000
+      - null
+      - null
+    parts_cost:
+      - 20000
+      - 40000
+      - 120000
+  upg_exp:
+    lvl_exp:
+      - 73
+      - 119
+      - 191
+      - 287
+      - 414
+      - 579
+      - 814
+      - 1142
+      - 1596
+      - 2234
+      - 3124
+      - null
+      - null
+    parts_exp:
+      - 263
+      - 1768
+      - 3690
+  uuid: 01a2ba51-478e-7a89-aef9-1b4ed334741b

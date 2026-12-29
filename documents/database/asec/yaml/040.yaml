@@ -1,0 +1,116 @@
+-
+  brand: Glickenhaus
+  model: 004C
+  car_class: D
+  max_stars: 5
+  stock:
+    rank: 1524
+    stats:
+      - 298
+      - 70.3
+      - 40.47
+      - 36.15
+  no_eip:
+    rank: 2937
+    stats:
+      - 310
+      - 76.17
+      - 55.43
+      - 58.67
+  stars:
+    star_1:
+      rank: 1726
+      stats: [299.8, 71.13, 42.61, 39.35]
+    star_2:
+      rank: 1964
+      stats: [301.9, 72.11, 45.1, 43.13]
+    star_3:
+      rank: 2217
+      stats: [304.4, 72.99, 47.35, 47.89]
+    star_4:
+      rank: 2550
+      stats: [306.5, 74.69, 51.7, 51.95]
+    star_5:
+      rank: 3075
+      stats: [311.2, 76.75, 56.89, 60.87]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 4
+      - 21
+    rank: 179
+    stats:
+      - 1.5
+      - 0.75
+      - 1.9
+      - 2.86
+  speed:
+    air: 413
+    nitro:
+      - 324
+      - 324
+      - 324
+      - 324
+  evo: false
+  bp_patterns:
+    star2: 22
+    star3: 30
+    star4: 35
+    star5: 38
+    star6: null
+    unlock: 0
+    exp_star2: 13559
+    exp_star3: 18489
+    exp_star4: 21571
+    exp_star5: 23420
+    exp_star6: null
+    exp_unlock: 6600
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 3, 3, 0, 0, 0, 0]
+      star_3: [8, 5, 4, 1, 0, 0, 0]
+      star_4: [10, 5, 7, 2, 2, 0, 0]
+      star_5: [12, 8, 8, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 6440
+      - 10500
+      - 16800
+      - 25200
+      - 36400
+      - 51000
+      - 71500
+      - 100000
+      - 140000
+      - 196000
+      - 274000
+      - 384000
+      - null
+    parts_cost:
+      - 30000
+      - 60000
+      - 180000
+  upg_exp:
+    lvl_exp:
+      - 101
+      - 164
+      - 263
+      - 395
+      - 571
+      - 800
+      - 1122
+      - 1570
+      - 2198
+      - 3077
+      - 4301
+      - 6028
+      - null
+    parts_exp:
+      - 307
+      - 2075
+      - 4612
+  uuid: 01a2ba51-47b6-76c5-a43c-f86d410995f6

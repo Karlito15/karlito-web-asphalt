@@ -1,0 +1,116 @@
+-
+  brand: 'Chevrolet Corvette'
+  model: C7.R
+  car_class: D
+  max_stars: 5
+  stock:
+    rank: 1440
+    stats:
+      - 295
+      - 71.2
+      - 34.77
+      - 35.9
+  no_eip:
+    rank: 2814
+    stats:
+      - 306.4
+      - 79.66
+      - 45.98
+      - 55.15
+  stars:
+    star_1:
+      rank: 1637
+      stats: [296.7, 72.41, 36.39, 38.65]
+    star_2:
+      rank: 1868
+      stats: [298.6, 73.83, 38.27, 41.89]
+    star_3:
+      rank: 2122
+      stats: [301, 75.1, 39.95, 45.94]
+    star_4:
+      rank: 2433
+      stats: [303, 77.56, 43.19, 49.41]
+    star_5:
+      rank: 2948
+      stats: [307.6, 80.48, 47.08, 57.03]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 4
+      - 21
+    rank: 174
+    stats:
+      - 1.4
+      - 1.07
+      - 1.29
+      - 2.16
+  speed:
+    air: 409
+    nitro:
+      - 320
+      - 320
+      - 320
+      - 320
+  evo: false
+  bp_patterns:
+    star2: 22
+    star3: 30
+    star4: 35
+    star5: 38
+    star6: null
+    unlock: 0
+    exp_star2: 13559
+    exp_star3: 18489
+    exp_star4: 21571
+    exp_star5: 23420
+    exp_star6: null
+    exp_unlock: 6600
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 3, 3, 0, 0, 0, 0]
+      star_3: [8, 5, 4, 1, 0, 0, 0]
+      star_4: [10, 5, 7, 2, 2, 0, 0]
+      star_5: [12, 8, 8, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 6440
+      - 10500
+      - 16800
+      - 25200
+      - 36400
+      - 51000
+      - 71500
+      - 100000
+      - 140000
+      - 196000
+      - 274000
+      - 384000
+      - null
+    parts_cost:
+      - 30000
+      - 60000
+      - 180000
+  upg_exp:
+    lvl_exp:
+      - 101
+      - 164
+      - 263
+      - 395
+      - 571
+      - 800
+      - 1122
+      - 1570
+      - 2198
+      - 3077
+      - 4301
+      - 6028
+      - null
+    parts_exp:
+      - 307
+      - 2075
+      - 4612
+  uuid: 01a2ba51-47a6-71b4-ae25-41de168ee072

@@ -1,0 +1,116 @@
+-
+  brand: Peugeot
+  model: SR1
+  car_class: D
+  max_stars: 4
+  stock:
+    rank: 721
+    stats:
+      - 290
+      - 57.7
+      - 32.35
+      - 8.68
+  no_eip:
+    rank: 2236
+    stats:
+      - 309.6
+      - 70.9
+      - 51.5
+      - 30.19
+  stars:
+    star_1:
+      rank: 1076
+      stats: [295.2, 60.51, 36.45, 14.27]
+    star_2:
+      rank: 1483
+      stats: [300.3, 64.06, 41.58, 20.03]
+    star_3:
+      rank: 1900
+      stats: [305.8, 67.7, 46.85, 25.95]
+    star_4:
+      rank: 2307
+      stats: [310.5, 71.51, 52.39, 31.19]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: 412
+    nitro:
+      - 323
+      - 323
+      - 323
+      - 323
+  evo: false
+  bp_patterns:
+    star2: 23
+    star3: 33
+    star4: 42
+    star5: null
+    star6: null
+    unlock: 30
+    exp_star2: 7956
+    exp_star3: 11415
+    exp_star4: 14529
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 10378
+  upg_patterns:
+    stars:
+      star_1: [4, 4, 2, 0, 0, 0, 0]
+      star_2: [7, 6, 4, 0, 0, 0, 0]
+      star_3: [9, 7, 5, 2, 2, 0, 0]
+      star_4: [11, 7, 7, 2, 2, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 4370
+      - 7100
+      - 11400
+      - 17100
+      - 24700
+      - 34500
+      - 48500
+      - 68000
+      - 95000
+      - 133000
+      - 186000
+      - null
+      - null
+    parts_cost:
+      - 20000
+      - 40000
+      - 120000
+  upg_exp:
+    lvl_exp:
+      - 73
+      - 119
+      - 191
+      - 287
+      - 414
+      - 579
+      - 814
+      - 1142
+      - 1596
+      - 2234
+      - 3124
+      - null
+      - null
+    parts_exp:
+      - 263
+      - 1768
+      - 3690
+  uuid: 01a2ba51-4749-70d8-9ece-6dd8e9a5498c

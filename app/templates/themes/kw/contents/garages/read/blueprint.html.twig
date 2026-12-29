@@ -1,0 +1,31 @@
+
+<section class="{{ BackgroundColor }} mt-3">
+    <header class="text-end pt-3 px-3">
+        <h3>
+            {{ 'text.blueprint'|trans|plural|upper }}&nbsp;<i class="fa-solid fa-gear"></i>
+        </h3>
+    </header>
+
+    <main class="container-fluid">
+        <table class="table table-bordered">
+            <tr class="text-center">
+                <td><i class="{{ icons.star.full }}"></i></td>
+                <td>{% for i in 1..2 %}<i class="{{ icons.star.full }}"></i>{% endfor  %}</td>
+                <td>{% for i in 1..3 %}<i class="{{ icons.star.full }}"></i>{% endfor  %}</td>
+                <td>{% for i in 1..4 %}<i class="{{ icons.star.full }}"></i>{% endfor  %}</td>
+                <td>{% for i in 1..5 %}<i class="{{ icons.star.full }}"></i>{% endfor  %}</td>
+                <td>{% for i in 1..6 %}<i class="{{ icons.star.full }}"></i>{% endfor  %}</td>
+                <td>Total</td>
+            </tr>
+            <tr class="text-center fw-bolder fs-3">
+                <td>{{ entity.blueprint.star1 }}</td>
+                <td>{{ entity.blueprint.star2 }}</td>
+                <td>{{ entity.blueprint.star3 }}</td>
+                <td>{{ entity.blueprint.star4 }}</td>
+                <td>{{ entity.blueprint.star5 }}</td>
+                <td>{{ entity.blueprint.star6 }}</td>
+                <td>{{ entity.blueprint.total }}</td>
+            </tr>
+        </table>
+    </main>
+</section>

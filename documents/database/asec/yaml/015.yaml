@@ -1,0 +1,116 @@
+-
+  brand: Porsche
+  model: '718 Cayman'
+  car_class: D
+  max_stars: 4
+  stock:
+    rank: 1006
+    stats:
+      - 275
+      - 55.9
+      - 51.9
+      - 39.4
+  no_eip:
+    rank: 2300
+    stats:
+      - 294.8
+      - 69.87
+      - 61.48
+      - 59.35
+  stars:
+    star_1:
+      rank: 1310
+      stats: [280.3, 58.89, 53.93, 44.56]
+    star_2:
+      rank: 1658
+      stats: [285.5, 62.63, 56.5, 49.91]
+    star_3:
+      rank: 2016
+      stats: [290.9, 66.48, 59.12, 55.39]
+    star_4:
+      rank: 2360
+      stats: [295.7, 70.52, 61.92, 60.28]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 4
+      - 21
+    rank: 146
+    stats:
+      - 2.2
+      - 1.58
+      - 1.07
+      - 2.25
+  speed:
+    air: 394
+    nitro:
+      - 308
+      - 308
+      - 308
+      - 308
+  evo: false
+  bp_patterns:
+    star2: 8
+    star3: 14
+    star4: 28
+    star5: null
+    star6: null
+    unlock: 25
+    exp_star2: 4723
+    exp_star3: 8265
+    exp_star4: 16531
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 14760
+  upg_patterns:
+    stars:
+      star_1: [4, 4, 2, 0, 0, 0, 0]
+      star_2: [7, 6, 4, 0, 0, 0, 0]
+      star_3: [9, 7, 5, 2, 2, 0, 0]
+      star_4: [11, 7, 7, 2, 2, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 2190
+      - 3600
+      - 5700
+      - 8600
+      - 12400
+      - 17500
+      - 24000
+      - 34000
+      - 47500
+      - 66500
+      - 93000
+      - null
+      - null
+    parts_cost:
+      - 10000
+      - 20000
+      - 60000
+  upg_exp:
+    lvl_exp:
+      - 73
+      - 121
+      - 192
+      - 289
+      - 417
+      - 589
+      - 808
+      - 1145
+      - 1600
+      - 2241
+      - 3134
+      - null
+      - null
+    parts_exp:
+      - 263
+      - 1768
+      - 3690
+  uuid: 01a2ba51-4751-701e-befd-9abdb211a4ec

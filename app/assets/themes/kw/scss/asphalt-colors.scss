@@ -1,0 +1,74 @@
+// Color system
+
+// scss-docs-start color-variables
+$status-default:            #C94B50 !default;
+$status-gold:               #C6A15B !default;
+$status-to-upgrade:         #3978B9 !default;
+$status-unblock:            #328568 !default;
+
+$money-credit:              #FEC500 !default;
+$money-epic:                #B1003A !default;
+$money-gauntlet:            #30EDFB !default; // #19D5E8 #35D7F5 #43D8F5
+$money-overlock:            #E05000 !default;
+$money-token:               #0090FF !default;
+
+$custom-silver:             #C0C0C0 !default;
+$custom-gray:               #808080 !default;
+$custom-slategray:          #708090 !default;
+//$custom-royalblue:          #4169E1 !default;
+//$custom-dodgerblue:         #1E90FF !default;
+//$custom-darkgreen:          #006400 !default;
+//$custom-green:              #008000 !default;
+//$custom-seagreen:           #2E8B57 !default;
+//$custom-olive:              #808000 !default;
+//$custom-maroon:             #800000 !default;
+//$custom-crimson:            #DC143C !default;
+//$custom-red:                #FF0000 !default;
+//$custom-coral:              #FF7F50 !default;
+//$custom-orange:             #FFA500 !default;
+//$custom-gold:               #FFD700 !default;
+//$custom-yellow:             #FFFF00 !default;
+//$custom-purple:             #800080 !default;
+//$custom-fuchsia:            #FF00FF !default;
+//$custom-XXXXXX:             #000000 !default;
+//$custom-XXXXXX:             #000000 !default;
+//$custom-XXXXXX:             #000000 !default;
+//$custom-XXXXXX:             #000000 !default;
+//$custom-XXXXXX:             #000000 !default;
+// scss-docs-end color-variables
+
+// scss-docs-start colors-map
+$asphalt-colors: (
+  "status-default":         $status-default,
+  "status-gold":            $status-gold,
+  "status-to-upgrade":      $status-to-upgrade,
+  "status-unblock":         $status-unblock,
+  "money-credit":           $money-credit,
+  "money-epic":             $money-epic,
+  "money-gauntlet":         $money-gauntlet,
+  "money-overlock":         $money-overlock,
+  "money-token":            $money-token,
+  "custom-silver":          $custom-silver,
+  "custom-gray":            $custom-gray,
+  "custom-slategray":       $custom-slategray,
+) !default;
+// scss-docs-end colors-map
+
+@import "colors/asphalt-colors-status-default";
+@import "colors/asphalt-colors-status-unblock";
+@import "colors/asphalt-colors-status-gold";
+@import "colors/asphalt-colors-status-to-upgrade";
+
+@import "colors/asphalt-colors-money-credit";
+@import "colors/asphalt-colors-money-token";
+@import "colors/asphalt-colors-money-epic";
+@import "colors/asphalt-colors-money-overlock";
+@import "colors/asphalt-colors-money-gauntlet";
+
+@import "colors/asphalt-colors-custom-silver";
+@import "colors/asphalt-colors-custom-gray";
+@import "colors/asphalt-colors-custom-slategray";
+
+// Color system
+$theme-colors: map-merge($theme-colors, $asphalt-colors);
+$table-variants: map-merge($table-variants, $asphalt-colors);

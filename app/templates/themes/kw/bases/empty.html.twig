@@ -1,0 +1,15 @@
+{% extends '@App/base.html.twig' %}
+
+{% block header %}
+    {% include '@App/themes/kw/partials/header.html.twig' %}
+{% endblock %}
+
+{% block container %}
+    {#begin::content#}
+    {% block content %}{% endblock %}
+    {#::end::content#}
+{% endblock %}
+
+{% block footer %}
+    {% include '@App/themes/kw/partials/footer.html.twig' %}
+{% endblock %}

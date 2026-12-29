@@ -1,0 +1,116 @@
+-
+  brand: Bugatti
+  model: Centodieci
+  car_class: S
+  max_stars: 6
+  stock:
+    rank: 3651
+    stats:
+      - 380
+      - 78.4
+      - 56.26
+      - 58.15
+  no_eip:
+    rank: 4635
+    stats:
+      - 398.7
+      - 85.07
+      - 61.46
+      - 73.73
+  stars:
+    star_1:
+      rank: 3808
+      stats: [383, 79.46, 57.08, 60.61]
+    star_2:
+      rank: 3992
+      stats: [386.5, 80.7, 58.05, 63.5]
+    star_3:
+      rank: 4189
+      stats: [390.2, 82.03, 59.08, 66.59]
+    star_4:
+      rank: 4389
+      stats: [393.7, 83.45, 60.19, 69.71]
+    star_5:
+      rank: 4621
+      stats: [397.9, 85.18, 61.54, 73.15]
+    star_6:
+      rank: 4843
+      stats: [402.7, 86.51, 62.58, 77.09]
+  oc:
+    cost:
+      - 20
+      - 105
+    rank: 130
+    stats:
+      - 2.5
+      - 0.89
+      - 0.69
+      - 2.07
+  speed:
+    air: 557
+    nitro:
+      - 418
+      - 418
+      - 418
+      - 418
+  evo: false
+  bp_patterns:
+    star2: 40
+    star3: 45
+    star4: 60
+    star5: 70
+    star6: 85
+    unlock: 0
+    exp_star2: 30900
+    exp_star3: 34762
+    exp_star4: 46350
+    exp_star5: 54075
+    exp_star6: 65662
+    exp_unlock: 45000
+  upg_patterns:
+    stars:
+      star_1: [3, 3, 3, 0, 0, 0, 0]
+      star_2: [6, 4, 4, 1, 1, 0, 0]
+      star_3: [8, 6, 6, 2, 2, 0, 0]
+      star_4: [10, 7, 6, 2, 3, 1, 1]
+      star_5: [12, 7, 6, 3, 5, 2, 2]
+      star_6: [13, 7, 7, 5, 5, 4, 4]
+  upg_cost:
+    lvl_cost:
+      - 23000
+      - 37500
+      - 60000
+      - 90000
+      - 130000
+      - 182000
+      - 255000
+      - 356500
+      - 499500
+      - 699000
+      - 979000
+      - 1370000
+      - 2250000
+    parts_cost:
+      - 90000
+      - 180000
+      - 540000
+  upg_exp:
+    lvl_exp:
+      - 230
+      - 375
+      - 600
+      - 900
+      - 1300
+      - 1820
+      - 2550
+      - 3565
+      - 4995
+      - 6990
+      - 9790
+      - 13700
+      - 22500
+    parts_exp:
+      - 1647
+      - 6918
+      - 11531
+  uuid: 01a2ba51-4b96-7e55-a20e-6cae346a59ea

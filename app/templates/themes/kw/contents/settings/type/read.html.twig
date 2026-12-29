@@ -1,0 +1,26 @@
+{% extends '@App/themes/kw/bases/full.html.twig' %}
+
+{% block title %}SettingMissionType{% endblock %}
+
+{% block body %}
+    <h1>SettingMissionType</h1>
+
+     <table class="table table-bordered table-striped text-light">
+        <tbody>
+            <tr>
+                <th class="text-center" style="width: 3vw">Id</th>
+                <td>{{ setting_mission_type.id }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">Value</th>
+                <td>{{ setting_mission_type.value }}</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <a href="{{ path('app_setting_mission_type_index') }}">{{ 'btn.back'|trans }}</a>
+
+    <a href="{{ path('app_setting_mission_type_edit', {'id': setting_mission_type.id}) }}" class="btn btn-primary">{{ 'btn.edit'|trans }}</a>
+
+    {{ include('setting_mission_type/_delete_form.html.twig') }}
+{% endblock %}

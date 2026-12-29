@@ -1,0 +1,116 @@
+-
+  brand: Lotus
+  model: Evija
+  car_class: B
+  max_stars: 6
+  stock:
+    rank: 2229
+    stats:
+      - 350
+      - 73
+      - 45.33
+      - 42.53
+  no_eip:
+    rank: 4006
+    stats:
+      - 365.7
+      - 80.06
+      - 62.41
+      - 60.55
+  stars:
+    star_1:
+      rank: 2484
+      stats: [352.4, 73.91, 47.53, 45.3]
+    star_2:
+      rank: 2778
+      stats: [355.2, 74.92, 49.99, 48.58]
+    star_3:
+      rank: 3075
+      stats: [357.8, 76.1, 52.85, 51.59]
+    star_4:
+      rank: 3482
+      stats: [361.7, 77.56, 56.4, 56.01]
+    star_5:
+      rank: 3944
+      stats: [365.5, 79.61, 61.34, 60.32]
+    star_6:
+      rank: 4276
+      stats: [368.1, 81.14, 65.02, 63.31]
+  oc:
+    cost:
+      - 12
+      - 64
+    rank: 218
+    stats:
+      - 1.9
+      - 0.86
+      - 2.09
+      - 2.21
+  speed:
+    air: 509
+    nitro:
+      - 383
+      - 383
+      - 383
+      - 383
+  evo: false
+  bp_patterns:
+    star2: 18
+    star3: 24
+    star4: 32
+    star5: 50
+    star6: 61
+    unlock: 55
+    exp_star2: 15221
+    exp_star3: 20295
+    exp_star4: 27060
+    exp_star5: 42281
+    exp_star6: 51583
+    exp_unlock: 46509
+  upg_patterns:
+    stars:
+      star_1: [3, 3, 2, 0, 0, 0, 0]
+      star_2: [6, 4, 3, 1, 0, 0, 0]
+      star_3: [8, 5, 4, 2, 1, 0, 0]
+      star_4: [10, 7, 6, 4, 2, 0, 0]
+      star_5: [12, 8, 7, 5, 3, 1, 2]
+      star_6: [13, 8, 8, 5, 5, 3, 3]
+  upg_cost:
+    lvl_cost:
+      - 9890
+      - 16100
+      - 25800
+      - 38700
+      - 55900
+      - 78500
+      - 109500
+      - 153500
+      - 214500
+      - 300500
+      - 421000
+      - 589000
+      - 968000
+    parts_cost:
+      - 70000
+      - 140000
+      - 420000
+  upg_exp:
+    lvl_exp:
+      - 168
+      - 273
+      - 438
+      - 657
+      - 950
+      - 1334
+      - 1861
+      - 2609
+      - 3646
+      - 5108
+      - 7157
+      - 10013
+      - 16456
+    parts_exp:
+      - 1057
+      - 5073
+      - 11275
+  uuid: 01a2ba51-49aa-7c4b-9e8c-e8ac0bbaa363

@@ -1,0 +1,53 @@
+{% extends '@App/themes/kw/bases/full.html.twig' %}
+
+{% block content %}
+<div class="card bg-transparent my-2">
+    <div class="card-header">
+        <div class="text-end mx-auto">
+            <a class="btn btn-outline-light" href="{{ path('app.missions.create') }}">{{ 'btn.create'|trans }}</a>
+        </div>
+    </div>
+    <div class="card-body">
+        <table class="table table-bordered table-striped text-light">
+            <thead>
+                <tr class="align-middle">
+                    <th class="text-center" style="width: 3vw">Id</th>
+                    <th style="width: auto">Week</th>
+                    <th style="width: auto">Class</th>
+                    <th style="width: auto">Region</th>
+                    <th style="width: auto">Track</th>
+                    <th style="width: auto">Current</th>
+                    <th style="width: auto">Target</th>
+                    <th style="width: auto">Points</th>
+                    <th style="width: auto">IsFinished</th>
+                    <th class="text-center" style="width: 7vw">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+            {% for item in entities %}
+                <tr class="align-middle">
+                    <td class="text-center">{{ item.id }}</td>
+                    <td>{{ item.week }}</td>
+                    <td>{{ item.class ? item.class|json_encode : '' }}</td>
+                    <td>{{ item.region ? item.region|json_encode : '' }}</td>
+                    <td>{{ item.track ? item.track|json_encode : '' }}</td>
+                    <td>{{ item.success }}</td>
+                    <td>{{ item.target }}</td>
+                    <td>{{ item.points }}</td>
+                    <td>{{ item.isFinished ? 'Yes' : 'No' }}</td>
+                    <td>
+                        <a href="{{ path('app.missions.read', {'id': item.id}) }}" class="btn btn-warning">{{ 'btn.read'|trans }}</a>
+                        <a href="{{ path('app.missions.update', {'id': item.id}) }}" class="btn btn-primary">{{ 'btn.edit'|trans }}</a>
+                    </td>
+                </tr>
+            {% else %}
+                <twig:TableNoData value="{{ 10 }}" />
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <div class="card-footer">
+        <p>&nbsp;</p>
+    </div>
+</div>
+{% endblock %}

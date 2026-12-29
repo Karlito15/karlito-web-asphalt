@@ -1,0 +1,116 @@
+-
+  brand: Italdesign
+  model: DaVinci
+  car_class: D
+  max_stars: 4
+  stock:
+    rank: 848
+    stats:
+      - 250
+      - 68.5
+      - 45.09
+      - 35.38
+  no_eip:
+    rank: 2157
+    stats:
+      - 277
+      - 82.86
+      - 72.31
+      - 54.47
+  stars:
+    star_1:
+      rank: 1163
+      stats: [257, 71.57, 50.89, 40.35]
+    star_2:
+      rank: 1515
+      stats: [264.2, 75.42, 58.2, 45.47]
+    star_3:
+      rank: 1875
+      stats: [271.6, 79.37, 65.7, 50.71]
+    star_4:
+      rank: 2217
+      stats: [278.3, 83.53, 73.57, 55.35]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: 373
+    nitro:
+      - 290
+      - 290
+      - 290
+      - 290
+  evo: false
+  bp_patterns:
+    star2: 23
+    star3: 33
+    star4: 42
+    star5: null
+    star6: null
+    unlock: 30
+    exp_star2: 7956
+    exp_star3: 11415
+    exp_star4: 14529
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 10378
+  upg_patterns:
+    stars:
+      star_1: [4, 4, 2, 0, 0, 0, 0]
+      star_2: [7, 6, 4, 0, 0, 0, 0]
+      star_3: [9, 7, 5, 2, 2, 0, 0]
+      star_4: [11, 7, 7, 2, 2, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 4370
+      - 7100
+      - 11400
+      - 17100
+      - 24700
+      - 34500
+      - 48500
+      - 68000
+      - 95000
+      - 133000
+      - 186000
+      - null
+      - null
+    parts_cost:
+      - 20000
+      - 40000
+      - 120000
+  upg_exp:
+    lvl_exp:
+      - 73
+      - 119
+      - 191
+      - 287
+      - 414
+      - 579
+      - 814
+      - 1142
+      - 1596
+      - 2234
+      - 3124
+      - null
+      - null
+    parts_exp:
+      - 263
+      - 1768
+      - 3690
+  uuid: 01a2ba51-473f-7ebe-869a-934ebec5a9c1

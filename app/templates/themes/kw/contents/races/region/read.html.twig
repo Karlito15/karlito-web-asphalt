@@ -1,0 +1,26 @@
+{% extends '@App/themes/kw/bases/full.html.twig' %}
+
+{% block title %}RaceRegion{% endblock %}
+
+{% block body %}
+    <h1>RaceRegion</h1>
+
+     <table class="table table-bordered table-striped text-light">
+        <tbody>
+            <tr>
+                <th class="text-center" style="width: 3vw">Id</th>
+                <td>{{ race_region.id }}</td>
+            </tr>
+            <tr>
+                <th style="width: auto">Name</th>
+                <td>{{ race_region.name }}</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <a href="{{ path('back.races.region.index') }}">{{ 'btn.back'|trans }}</a>
+
+    <a href="{{ path('app_race_region_edit', {'id': race_region.id}) }}" class="btn btn-primary">{{ 'btn.edit'|trans }}</a>
+
+    {{ include('race_region/_delete_form.html.twig') }}
+{% endblock %}

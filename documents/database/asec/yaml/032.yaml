@@ -1,0 +1,116 @@
+-
+  brand: Bentley
+  model: 'Continental GT3'
+  car_class: D
+  max_stars: 4
+  stock:
+    rank: 1139
+    stats:
+      - 285
+      - 65.8
+      - 45.88
+      - 26.23
+  no_eip:
+    rank: 2709
+    stats:
+      - 300.1
+      - 74.34
+      - 71.34
+      - 50.98
+  stars:
+    star_1:
+      rank: 1500
+      stats: [289.1, 67.61, 51.31, 32.64]
+    star_2:
+      rank: 1920
+      stats: [293.2, 69.9, 58.14, 39.28]
+    star_3:
+      rank: 2353
+      stats: [297.3, 72.26, 65.15, 46.11]
+    star_4:
+      rank: 2783
+      stats: [300.8, 74.74, 72.52, 52.13]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 4
+      - 21
+    rank: 177
+    stats:
+      - 1.7
+      - 0.96
+      - 2.86
+      - 2.79
+  speed:
+    air: 401
+    nitro:
+      - 313
+      - 313
+      - 313
+      - 313
+  evo: false
+  bp_patterns:
+    star2: 26
+    star3: 38
+    star4: 64
+    star5: null
+    star6: null
+    unlock: 0
+    exp_star2: 8181
+    exp_star3: 11958
+    exp_star4: 20140
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 4000
+  upg_patterns:
+    stars:
+      star_1: [4, 4, 2, 0, 0, 0, 0]
+      star_2: [7, 6, 4, 0, 0, 0, 0]
+      star_3: [9, 7, 5, 2, 2, 0, 0]
+      star_4: [11, 7, 7, 2, 2, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 4370
+      - 7100
+      - 11400
+      - 17100
+      - 24700
+      - 34500
+      - 48500
+      - 68000
+      - 95000
+      - 133000
+      - 186000
+      - null
+      - null
+    parts_cost:
+      - 20000
+      - 40000
+      - 120000
+  upg_exp:
+    lvl_exp:
+      - 73
+      - 119
+      - 191
+      - 287
+      - 414
+      - 579
+      - 814
+      - 1142
+      - 1596
+      - 2234
+      - 3124
+      - null
+      - null
+    parts_exp:
+      - 263
+      - 1768
+      - 3690
+  uuid: 01a2ba51-4796-7657-b0d4-4e70dd1c585c

@@ -1,0 +1,116 @@
+-
+  brand: Trion
+  model: Nemesis
+  car_class: S
+  max_stars: 6
+  stock:
+    rank: 3232
+    stats:
+      - 434
+      - 73.9
+      - 39.45
+      - 35.29
+  no_eip:
+    rank: 4148
+    stats:
+      - 447.9
+      - 78.9
+      - 46.89
+      - 43.11
+  stars:
+    star_1:
+      rank: 3380
+      stats: [436.3, 74.71, 40.63, 36.53]
+    star_2:
+      rank: 3551
+      stats: [438.9, 75.65, 42.01, 37.98]
+    star_3:
+      rank: 3732
+      stats: [441.7, 76.65, 43.49, 39.53]
+    star_4:
+      rank: 3922
+      stats: [444.3, 77.7, 45.08, 41.09]
+    star_5:
+      rank: 4143
+      stats: [447.2, 78.98, 47.01, 42.81]
+    star_6:
+      rank: 4344
+      stats: [450.7, 79.98, 48.49, 44.79]
+  oc:
+    cost:
+      - 20
+      - 105
+    rank: 122
+    stats:
+      - 1.8
+      - 0.67
+      - 0.99
+      - 1.04
+  speed:
+    air: 582
+    nitro:
+      - 475
+      - 475
+      - 475
+      - 475
+  evo: false
+  bp_patterns:
+    star2: 13
+    star3: 16
+    star4: 25
+    star5: 38
+    star6: 48
+    unlock: 60
+    exp_star2: 17988
+    exp_star3: 22140
+    exp_star4: 34593
+    exp_star5: 52582
+    exp_star6: 66420
+    exp_unlock: 83025
+  upg_patterns:
+    stars:
+      star_1: [3, 3, 3, 0, 0, 0, 0]
+      star_2: [6, 4, 4, 1, 1, 0, 0]
+      star_3: [8, 6, 6, 2, 2, 0, 0]
+      star_4: [10, 7, 6, 2, 3, 1, 1]
+      star_5: [12, 7, 6, 3, 5, 2, 2]
+      star_6: [13, 7, 7, 5, 5, 4, 4]
+  upg_cost:
+    lvl_cost:
+      - 5640
+      - 9200
+      - 14700
+      - 22100
+      - 31900
+      - 44500
+      - 62500
+      - 87500
+      - 122500
+      - 171500
+      - 240000
+      - 336000
+      - 551000
+    parts_cost:
+      - 45000
+      - 90000
+      - 270000
+  upg_exp:
+    lvl_exp:
+      - 229
+      - 374
+      - 598
+      - 899
+      - 1298
+      - 1811
+      - 2543
+      - 3561
+      - 4985
+      - 6980
+      - 9768
+      - 13675
+      - 22425
+    parts_exp:
+      - 1647
+      - 6918
+      - 11531
+  uuid: 01a2ba51-4b00-7e3c-aef7-bdc6b096da84

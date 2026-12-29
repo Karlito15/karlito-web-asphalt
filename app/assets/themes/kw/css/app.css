@@ -1,0 +1,52 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+.app-wrapper {
+    display: grid;
+    grid-template-areas:
+        "lte-app-sidebar lte-app-header"
+        "lte-app-sidebar lte-app-main"
+        "lte-app-sidebar lte-app-footer";
+    grid-template-rows: min-content 1fr min-content;
+    grid-template-columns: auto 1fr;
+    min-height: 100vh;
+}
+
+.app-wrapper > * { min-width: 0; }
+
+.app-sidebar {
+    grid-area: lte-app-sidebar;
+    min-width: var(--lte-sidebar-width);
+    max-width: var(--lte-sidebar-width);
+    transition: min-width .3s, max-width .3s, margin-left .3s, margin-right .3s;
+}
+
+.app-header {
+    grid-area: lte-app-header;
+}
+
+.app-main {
+    grid-area: lte-app-main;
+}
+
+.app-footer {
+    grid-area: lte-app-footer;
+}
+
+
+/* *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** */
+/* *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** */
+/* *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** */
+/* *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** */
+
+/* Table */
+.table-fixed {
+    table-layout: fixed;
+    width: 100%;
+}
+
+/* Modal */
+.modal-backdrop {
+  --bs-backdrop-opacity: 0.85;
+}

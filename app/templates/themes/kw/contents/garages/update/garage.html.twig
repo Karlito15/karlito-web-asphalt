@@ -1,0 +1,103 @@
+
+{# Modal CRUD (Création / Édition) #}
+<div class="modal fade" id="garageModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xxl modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="black-ops-one-regular">{{ 'text.garage'|trans }}</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <section class="{{ BackgroundColor }} p-3">
+                    {# 1st Line #}
+                    <div class="row">
+                        <div class="col">
+                            <div class="form-floating">
+                                {{ form_widget(form.settingBrand) }}
+                                {{ form_label(form.settingBrand) }}
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="form-floating">
+                                {{ form_widget(form.model) }}
+                                {{ form_label(form.model) }}
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="form-floating">
+                                {{ form_widget(form.class) }}
+                                {{ form_label(form.class) }}
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="form-floating">
+                                {{ form_widget(form.stars) }}
+                                {{ form_label(form.stars) }}
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="form-floating">
+                                {{ form_widget(form.gameUpdate) }}
+                                {{ form_label(form.gameUpdate) }}
+                            </div>
+                        </div>
+                    </div>
+
+                    {# 2nd Line #}
+                    <div class="row">
+                        <div class="col">
+                            {{ form_label(form.level) }}
+                            <div class="input-group">
+                                {{ form_widget(form.level) }}
+                                <label for="levelMax" class="d-none"></label>
+                                <input type="text" class="poppins-bold fs-5 text-info text-center form-control" id="levelMax" value="{{ infos.level }}" readonly disabled />
+                            </div>
+                        </div>
+                        <div class="col">
+                            {{ form_label(form.epic) }}
+                            <div class="input-group">
+                                {{ form_widget(form.epic) }}
+                                <label for="epicMax" class="d-none"></label>
+                                <input type="text" class="poppins-bold fs-5 text-info text-center form-control" id="epicMax" value="{{ infos.epic }}" readonly disabled />
+                            </div>
+                        </div>
+                        <div class="col">
+                            {{ form_label(form.evo) }}
+                            <div class="input-group">
+                                {{ form_widget(form.evo) }}
+                                <label for="evoMax" class="d-none"></label>
+                                <input type="text" class="poppins-bold fs-5 text-info text-center form-control" id="evoMax" value="24" readonly disabled />
+                            </div>
+                        </div>
+                        <div class="col">
+                            {{ form_label(form.orderCar) }}
+                            <div class="input-group">
+                                {{ form_widget(form.orderCar) }}
+                                <label for="carOrderMax" class="d-none"></label>
+                                <input type="text" class="poppins-bold fs-5 text-info text-center form-control" id="carOrderMax" value="ToDO" readonly disabled />
+                            </div>
+                        </div>
+                        <div class="col">
+                            {{ form_label(form.orderStat) }}
+                            <div class="input-group">
+                                {{ form_widget(form.orderStat) }}
+                                <label for="statOrderMax" class="d-none"></label>
+                                <input type="text" class="poppins-bold fs-5 text-info text-center form-control" id="statOrderMax" value="ToDO" readonly disabled />
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="modal-footer">
+                {#<button type="submit" class="btn btn-outline-success text-uppercase fw-bolder">{{ 'btn.update'|trans }}</button>#}
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{ 'text.close'|trans }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('click', async (event) => {
+    const trigger = event.target.closest('[data-garage-modal-open]');
+});
+</script>

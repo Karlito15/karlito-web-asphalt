@@ -4,15 +4,15 @@ declare(strict_types=1);
 
 namespace App\Twig\Components\Garage;
 
-use App\Domain\Entity\GarageApp;
+use App\Entity\GarageApp;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 use Symfony\Component\Form\FormView;
 use Symfony\Component\OptionsResolver\OptionsResolver;
 use Symfony\UX\TwigComponent\Attribute\{AsTwigComponent, PreMount};
 
 #[AsTwigComponent(
-    name: 'UpdateBlueprint',
-    template: '@App/themes/gian/components/garage/update-blueprint.html.twig',
+    name: 'GarageUpdateBlueprint',
+    template: '@App/themes/kw/components/garage/update/blueprint.html.twig',
 )]
 final class UpdateBlueprint
 {
@@ -79,8 +79,8 @@ final class UpdateBlueprint
         if ($this->getValue() >= 1) {
             $result = ($this->getTarget() - $this->getValue());
             return match (true) {
-                $result === 0   => 'complete',
-                $result > 0     => 'in-progress',
+                $result < 0, $result === 0 => 'complete',
+                $result > 0 => 'in-progress',
             };
         }
 
@@ -92,7 +92,7 @@ final class UpdateBlueprint
      */
     public function getTarget(): int
     {
-        return ($this->target === 'Key') ? 1 : (int) $this->target;
+        return (int) $this->target;
     }
 
     /**
@@ -100,7 +100,7 @@ final class UpdateBlueprint
      */
     public function getValue(): int
     {
-        return ($this->value === 'Key') ? 1 : (int) $this->value;
+        return (int) $this->value;
     }
 
     /**

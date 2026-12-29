@@ -1,0 +1,23 @@
+/*** BACKGROUND ***/
+
+/*.bg-carbon-fiber {*/
+/*    background-attachment: fixed;*/
+/*    background-clip: border-box;*/
+/*    background-image:*/
+/*        linear-gradient(rgba(23, 27, 34, 0.750), rgba(0, 0, 0, 0.850)),*/
+/*        url("../images/carbon-fiber.jpg")*/
+/*    ;*/
+/*    background-position: center;*/
+/*    background-repeat: no-repeat;*/
+/*    background-size: cover;*/
+/*}*/
+
+.bg-carbon-premium {
+  background:
+    linear-gradient(45deg, #111111 25%, transparent 25%) -10px 0,
+    linear-gradient(-45deg, #111111 25%, transparent 25%) -10px 0,
+    linear-gradient(45deg, transparent 75%, #1A1A1A 75%),
+    linear-gradient(-45deg, transparent 75%, #1A1A1A 75%);
+  background-size: 8px 8px;
+  background-color: #161616;
+}

@@ -1,0 +1,26 @@
+
+{# Modal CRUD (Création / Édition) #}
+<div class="modal fade" id="balanceModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xxl modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="black-ops-one-regular">{{ 'text.balance'|trans }}</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <section class="{{ BackgroundColor }} p-3">
+                </section>
+            </div>
+            <div class="modal-footer">
+                {#<button type="submit" class="btn btn-outline-success text-uppercase fw-bolder">{{ 'btn.update'|trans }}</button>#}
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{ 'text.close'|trans }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('click', async (event) => {
+    const trigger = event.target.closest('[data-balance-modal-open]');
+});
+</script>

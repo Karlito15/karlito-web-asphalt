@@ -1,0 +1,11 @@
+
+<form
+    method="post"
+    action="{{ path(link, {'id': entity.id}) }}"
+    onsubmit="return confirm('{{ 'form.confirmation'|trans({}, 'messages') }}');"
+>
+    <input type="hidden" name="_token" value="{{ csrf_token('delete' ~ entity.id) }}">
+    <button class="btn btn-outline-danger text-uppercase w-100 mt-3">
+        {{ 'btn.delete'|trans }}
+    </button>
+</form>

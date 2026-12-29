@@ -8,7 +8,9 @@ twig:
     default_path:               '%kernel.project_dir%/templates'
     file_name_pattern:          '*.twig'
     form_themes:
-        - bootstrap_5_layout.html.twig
+#        - 'form_div_layout.html.twig'
+        - 'bootstrap_5_layout.html.twig'
+        - '@App/themes/kw/contents/pages/form-errors.html.twig'
     number_format:
         decimals:               0
         decimal_point:          ','
@@ -17,7 +19,6 @@ twig:
         '%kernel.project_dir%/templates': 'App'
     globals:
         metas:                  '%metas%'
-        classes:                '%classes%'
         games:                  '%games%'
         images:                 '%images%'
         icons:                  '%icons%'

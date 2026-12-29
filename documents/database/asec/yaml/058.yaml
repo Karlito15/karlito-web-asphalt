@@ -1,0 +1,116 @@
+-
+  brand: Ford
+  model: 'Shelby GR-1'
+  car_class: C
+  max_stars: 4
+  stock:
+    rank: 1618
+    stats:
+      - 305
+      - 64.9
+      - 51.53
+      - 45.98
+  no_eip:
+    rank: 2850
+    stats:
+      - 320.9
+      - 74.85
+      - 68.79
+      - 65.7
+  stars:
+    star_1:
+      rank: 1892
+      stats: [308.8, 67.02, 55.18, 50.59]
+    star_2:
+      rank: 2255
+      stats: [313.7, 69.87, 60.16, 56.51]
+    star_3:
+      rank: 2613
+      stats: [318, 72.93, 65.49, 61.9]
+    star_4:
+      rank: 2909
+      stats: [321.7, 75.32, 69.6, 66.63]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 158
+    stats:
+      - 2.1
+      - 1.28
+      - 2.22
+      - 2.53
+  speed:
+    air: 429
+    nitro:
+      - 335
+      - 335
+      - 335
+      - 335
+  evo: false
+  bp_patterns:
+    star2: 29
+    star3: 38
+    star4: 48
+    star5: null
+    star6: null
+    unlock: 50
+    exp_star2: 11673
+    exp_star3: 15296
+    exp_star4: 19322
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 20127
+  upg_patterns:
+    stars:
+      star_1: [4, 3, 2, 0, 0, 0, 0]
+      star_2: [7, 5, 5, 1, 0, 0, 0]
+      star_3: [9, 6, 6, 3, 3, 0, 0]
+      star_4: [11, 6, 6, 3, 3, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 5060
+      - 8300
+      - 13200
+      - 19800
+      - 28600
+      - 40000
+      - 56000
+      - 78500
+      - 110000
+      - 154000
+      - 215000
+      - null
+      - null
+    parts_cost:
+      - 30000
+      - 60000
+      - 180000
+  upg_exp:
+    lvl_exp:
+      - 110
+      - 180
+      - 287
+      - 431
+      - 623
+      - 872
+      - 1220
+      - 1711
+      - 2398
+      - 3357
+      - 4687
+      - null
+      - null
+    parts_exp:
+      - 461
+      - 1768
+      - 5535
+  uuid: 01a2ba51-47fe-7523-bf7b-75e21c0b1233

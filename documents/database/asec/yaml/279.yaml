@@ -1,0 +1,116 @@
+-
+  brand: 'Inferno Automobili'
+  model: 'Settimo Cerchio'
+  car_class: S
+  max_stars: 6
+  stock:
+    rank: 3577
+    stats:
+      - 410
+      - 81.1
+      - 46.64
+      - 23.73
+  no_eip:
+    rank: 4597
+    stats:
+      - 440.7
+      - 83.78
+      - 58.79
+      - 36.45
+  stars:
+    star_1:
+      rank: 3741
+      stats: [414.8, 81.52, 48.57, 25.74]
+    star_2:
+      rank: 3932
+      stats: [420.4, 82.1, 50.83, 28.12]
+    star_3:
+      rank: 4136
+      stats: [426.6, 82.55, 53.25, 30.64]
+    star_4:
+      rank: 4346
+      stats: [432.8, 83.12, 55.84, 33.18]
+    star_5:
+      rank: 4591
+      stats: [439.5, 83.82, 59.01, 35.98]
+    star_6:
+      rank: 4817
+      stats: [447.1, 84.34, 61.43, 39.21]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: '-'
+    nitro:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  evo: false
+  bp_patterns:
+    star2: 25
+    star3: 29
+    star4: 38
+    star5: 54
+    star6: 69
+    unlock: 85
+    exp_star2: 23062
+    exp_star3: 26752
+    exp_star4: 35055
+    exp_star5: 49815
+    exp_star6: 63652
+    exp_unlock: 78412
+  upg_patterns:
+    stars:
+      star_1: [3, 3, 3, 0, 0, 0, 0]
+      star_2: [6, 4, 4, 1, 1, 0, 0]
+      star_3: [8, 6, 6, 2, 2, 0, 0]
+      star_4: [10, 7, 6, 2, 3, 1, 1]
+      star_5: [12, 7, 6, 3, 5, 2, 2]
+      star_6: [13, 7, 7, 5, 5, 4, 4]
+  upg_cost:
+    lvl_cost:
+      - 23000
+      - 37500
+      - 60000
+      - 90000
+      - 130000
+      - 182000
+      - 255000
+      - 356500
+      - 499500
+      - 699000
+      - 979000
+      - 1370000
+      - 2250000
+    parts_cost:
+      - 90000
+      - 180000
+      - 540000
+  upg_exp:
+    lvl_exp:
+      - 230
+      - 375
+      - 600
+      - 900
+      - 1300
+      - 1820
+      - 2550
+      - 3565
+      - 4995
+      - 6990
+      - 9790
+      - 13700
+      - 22500
+    parts_exp:
+      - 1647
+      - 6918
+      - 11531
+  uuid: 01a2ba51-4b87-7069-85a2-59cd6949af44

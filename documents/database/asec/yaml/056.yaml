@@ -1,0 +1,116 @@
+-
+  brand: Dodge
+  model: 'Viper ACR'
+  car_class: C
+  max_stars: 4
+  stock:
+    rank: 1553
+    stats:
+      - 285
+      - 68.5
+      - 55.81
+      - 50.95
+  no_eip:
+    rank: 2759
+    stats:
+      - 303.1
+      - 76.92
+      - 84.84
+      - 68.13
+  stars:
+    star_1:
+      rank: 1822
+      stats: [289.3, 70.28, 61.91, 54.96]
+    star_2:
+      rank: 2179
+      stats: [294.7, 72.72, 70.31, 60.12]
+    star_3:
+      rank: 2526
+      stats: [299.6, 75.31, 79.24, 64.81]
+    star_4:
+      rank: 2816
+      stats: [303.9, 77.32, 86.2, 68.94]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 155
+    stats:
+      - 2.3
+      - 1.08
+      - 3.73
+      - 2.21
+  speed:
+    air: 404
+    nitro:
+      - 317
+      - 317
+      - 317
+      - 317
+  evo: false
+  bp_patterns:
+    star2: 15
+    star3: 21
+    star4: 32
+    star5: null
+    star6: null
+    unlock: 35
+    exp_star2: 9672
+    exp_star3: 13541
+    exp_star4: 20635
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 22569
+  upg_patterns:
+    stars:
+      star_1: [4, 3, 2, 0, 0, 0, 0]
+      star_2: [7, 5, 5, 1, 0, 0, 0]
+      star_3: [9, 6, 6, 3, 3, 0, 0]
+      star_4: [11, 6, 6, 3, 3, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 2530
+      - 4100
+      - 6600
+      - 9900
+      - 14300
+      - 20000
+      - 28000
+      - 39000
+      - 55000
+      - 77000
+      - 108000
+      - null
+      - null
+    parts_cost:
+      - 15000
+      - 30000
+      - 90000
+  upg_exp:
+    lvl_exp:
+      - 110
+      - 179
+      - 288
+      - 432
+      - 624
+      - 873
+      - 1223
+      - 1704
+      - 2403
+      - 3364
+      - 4719
+      - null
+      - null
+    parts_exp:
+      - 461
+      - 1768
+      - 5535
+  uuid: 01a2ba51-47f6-7511-944a-9e6deec331d7

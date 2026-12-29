@@ -1,0 +1,115 @@
+-
+  brand: BMW
+  model: 'Z4 LCI E89'
+  car_class: D
+  max_stars: 3
+  stock:
+    rank: 518
+    stats:
+      - 250
+      - 58.6
+      - 39.02
+      - 45.09
+  no_eip:
+    rank: 1476
+    stats:
+      - 266.8
+      - 68.86
+      - 47.43
+      - 57.49
+  stars:
+    star_1:
+      rank: 793
+      stats: [254.8, 61.55, 41.43, 48.65]
+    star_2:
+      rank: 1111
+      stats: [260.3, 64.95, 44.22, 52.77]
+    star_3:
+      rank: 1476
+      stats: [266.8, 68.86, 47.43, 57.49]
+    star_4:
+      rank: null
+      stats: [null, null, null, null]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: 359
+    nitro:
+      - 278
+      - 278
+      - 278
+      - 278
+  evo: false
+  bp_patterns:
+    star2: 8
+    star3: 45
+    star4: null
+    star5: null
+    star6: null
+    unlock: 5
+    exp_star2: 3393
+    exp_star3: 19086
+    exp_star4: null
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 2120
+  upg_patterns:
+    stars:
+      star_1: [5, 0, 0, 0, 0, null, null]
+      star_2: [8, 1, 1, 0, 0, null, null]
+      star_3: [10, 5, 5, 1, 1, null, null]
+      star_4: [null, null, null, null, null, null, null]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 1150
+      - 1900
+      - 3000
+      - 4500
+      - 6500
+      - 9000
+      - 12500
+      - 18000
+      - 25000
+      - 35000
+      - null
+      - null
+    parts_cost:
+      - 5000
+      - 10000
+      - null
+  upg_exp:
+    lvl_exp:
+      - 60
+      - 100
+      - 158
+      - 237
+      - 343
+      - 475
+      - 660
+      - 950
+      - 1320
+      - 1848
+      - null
+      - null
+      - null
+    parts_exp:
+      - 307
+      - 1537
+      - null
+  uuid: 01a2ba51-471a-75be-80f0-65992a9a7586

@@ -1,0 +1,116 @@
+-
+  brand: 'W Motors'
+  model: 'Lykan Hypersport'
+  car_class: S
+  max_stars: 5
+  stock:
+    rank: 3013
+    stats:
+      - 395
+      - 74.8
+      - 37
+      - 39.79
+  no_eip:
+    rank: 3942
+    stats:
+      - 405.7
+      - 79.73
+      - 40.43
+      - 55.8
+  stars:
+    star_1:
+      rank: 3168
+      stats: [396.8, 75.63, 37.58, 42.46]
+    star_2:
+      rank: 3350
+      stats: [398.8, 76.61, 38.27, 45.48]
+    star_3:
+      rank: 3527
+      stats: [400.8, 77.52, 38.9, 48.63]
+    star_4:
+      rank: 3803
+      stats: [404.1, 78.95, 39.9, 53.48]
+    star_5:
+      rank: 4083
+      stats: [407.5, 80.48, 40.97, 58.26]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 20
+      - 105
+    rank: 117
+    stats:
+      - 1.4
+      - 0.62
+      - 0.43
+      - 2.01
+  speed:
+    air: 560
+    nitro:
+      - 425
+      - 425
+      - 425
+      - 425
+  evo: true
+  bp_patterns:
+    star2: 13
+    star3: 16
+    star4: 25
+    star5: 39
+    star6: null
+    unlock: 40
+    exp_star2: 20438
+    exp_star3: 25154
+    exp_star4: 39304
+    exp_star5: 61315
+    exp_star6: null
+    exp_unlock: 62887
+  upg_patterns:
+    stars:
+      star_1: [3, 3, 3, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 1, 0, 0]
+      star_3: [8, 5, 5, 2, 2, 0, 0]
+      star_4: [10, 7, 6, 5, 4, 0, 1]
+      star_5: [12, 7, 7, 5, 5, 3, 3]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 4600
+      - 7500
+      - 12000
+      - 18000
+      - 26000
+      - 36500
+      - 51000
+      - 715000
+      - 100000
+      - 140000
+      - 196000
+      - 274000
+      - null
+    parts_cost:
+      - 35000
+      - 70000
+      - 210000
+  upg_exp:
+    lvl_exp:
+      - 253
+      - 412
+      - 660
+      - 990
+      - 1430
+      - 2007
+      - 2805
+      - 3932
+      - 5500
+      - 7700
+      - 10780
+      - 15070
+      - null
+    parts_exp:
+      - 878
+      - 4151
+      - 7687
+  uuid: 01a2ba51-4ae0-7884-babb-55804836958e

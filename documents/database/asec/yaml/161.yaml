@@ -1,0 +1,116 @@
+-
+  brand: 'LEGO Technic'
+  model: 'Lamborghini Revuelto'
+  car_class: B
+  max_stars: 6
+  stock:
+    rank: 2184
+    stats:
+      - 350
+      - 76.6
+      - 43.03
+      - 13.98
+  no_eip:
+    rank: 3985
+    stats:
+      - 365.8
+      - 82.24
+      - 61.28
+      - 46.05
+  stars:
+    star_1:
+      rank: 2440
+      stats: [352.4, 77.32, 45.37, 18.9]
+    star_2:
+      rank: 2738
+      stats: [355.3, 78.13, 47.99, 24.73]
+    star_3:
+      rank: 3039
+      stats: [357.9, 79.08, 51.04, 30.09]
+    star_4:
+      rank: 3453
+      stats: [361.8, 80.24, 54.84, 37.98]
+    star_5:
+      rank: 3926
+      stats: [365.6, 81.88, 60.12, 45.66]
+    star_6:
+      rank: 4264
+      stats: [368.2, 83.11, 64.07, 50.97]
+  oc:
+    cost:
+      - 12
+      - 64
+    rank: 221
+    stats:
+      - 1.9
+      - 0.69
+      - 2.24
+      - 3.93
+  speed:
+    air: 509
+    nitro:
+      - 383
+      - 383
+      - 383
+      - 383
+  evo: false
+  bp_patterns:
+    star2: 30
+    star3: 35
+    star4: 40
+    star5: 50
+    star6: 60
+    unlock: 25
+    exp_star2: 25368
+    exp_star3: 29596
+    exp_star4: 33825
+    exp_star5: 42281
+    exp_star6: 50737
+    exp_unlock: 21140
+  upg_patterns:
+    stars:
+      star_1: [3, 3, 2, 0, 0, 0, 0]
+      star_2: [6, 4, 3, 1, 0, 0, 0]
+      star_3: [8, 5, 4, 2, 1, 0, 0]
+      star_4: [10, 7, 6, 4, 2, 0, 0]
+      star_5: [12, 8, 7, 5, 3, 1, 2]
+      star_6: [13, 8, 8, 5, 5, 3, 3]
+  upg_cost:
+    lvl_cost:
+      - 9890
+      - 16100
+      - 25800
+      - 38700
+      - 55900
+      - 78500
+      - 109500
+      - 153500
+      - 214500
+      - 300500
+      - 421000
+      - 589000
+      - 968000
+    parts_cost:
+      - 70000
+      - 140000
+      - 420000
+  upg_exp:
+    lvl_exp:
+      - 168
+      - 273
+      - 438
+      - 657
+      - 950
+      - 1334
+      - 1861
+      - 2609
+      - 3646
+      - 5108
+      - 7157
+      - 10013
+      - 16456
+    parts_exp:
+      - 1057
+      - 5073
+      - 11275
+  uuid: 01a2ba51-49a2-7dbf-b462-bd299770f778

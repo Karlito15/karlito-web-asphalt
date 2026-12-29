@@ -1,0 +1,116 @@
+-
+  brand: Ferrari
+  model: '812 Superfast'
+  car_class: A
+  max_stars: 5
+  stock:
+    rank: 2643
+    stats:
+      - 340
+      - 73.9
+      - 46.64
+      - 60.62
+  no_eip:
+    rank: 3668
+    stats:
+      - 351.8
+      - 80.17
+      - 60.95
+      - 72.5
+  stars:
+    star_1:
+      rank: 2778
+      stats: [341.8, 74.66, 48.33, 62.35]
+    star_2:
+      rank: 2963
+      stats: [344.1, 75.72, 50.72, 64.65]
+    star_3:
+      rank: 3189
+      stats: [346, 77.46, 54.76, 66.58]
+    star_4:
+      rank: 3493
+      stats: [349.8, 79.15, 58.62, 70.42]
+    star_5:
+      rank: 3827
+      stats: [353.6, 81.13, 63.17, 74.33]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 16
+      - 85
+    rank: 142
+    stats:
+      - 1.6
+      - 0.87
+      - 1.98
+      - 1.64
+  speed:
+    air: 484
+    nitro:
+      - 368
+      - 368
+      - 368
+      - 368
+  evo: false
+  bp_patterns:
+    star2: 23
+    star3: 27
+    star4: 36
+    star5: 51
+    star6: null
+    unlock: 50
+    exp_star2: 21860
+    exp_star3: 25662
+    exp_star4: 34216
+    exp_star5: 48473
+    exp_star6: null
+    exp_unlock: 47522
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 1, 0, 0, 0, 0]
+      star_2: [6, 4, 2, 0, 0, 0, 0]
+      star_3: [8, 4, 5, 1, 2, 0, 0]
+      star_4: [10, 5, 5, 5, 4, 0, 1]
+      star_5: [12, 6, 6, 5, 5, 3, 3]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 9550
+      - 15600
+      - 24900
+      - 37400
+      - 54000
+      - 75500
+      - 105500
+      - 148000
+      - 207500
+      - 290000
+      - 406000
+      - 569000
+      - null
+    parts_cost:
+      - 60000
+      - 120000
+      - 360000
+  upg_exp:
+    lvl_exp:
+      - 214
+      - 351
+      - 560
+      - 841
+      - 1215
+      - 1698
+      - 2373
+      - 3330
+      - 4668
+      - 6525
+      - 9135
+      - 12802
+      - null
+    parts_exp:
+      - 871
+      - 3528
+      - 6534
+  uuid: 01a2ba51-49fb-70de-85c3-1ea96fc37632

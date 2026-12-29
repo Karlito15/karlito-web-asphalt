@@ -1,0 +1,116 @@
+-
+  brand: 'Chevrolet Corvette'
+  model: 'Grand Sport'
+  car_class: B
+  max_stars: 5
+  stock:
+    rank: 2506
+    stats:
+      - 314
+      - 67.6
+      - 70.28
+      - 66.74
+  no_eip:
+    rank: 3795
+    stats:
+      - 329.6
+      - 75.75
+      - 90.99
+      - 79.61
+  stars:
+    star_1:
+      rank: 2702
+      stats: [316.7, 68.72, 73.16, 68.83]
+    star_2:
+      rank: 2979
+      stats: [319.9, 70.52, 77.72, 71.51]
+    star_3:
+      rank: 3224
+      stats: [322.6, 72.18, 81.94, 73.82]
+    star_4:
+      rank: 3579
+      stats: [327, 74.38, 87.51, 77.45]
+    star_5:
+      rank: 3921
+      stats: [331.2, 76.55, 92.99, 80.87]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 12
+      - 64
+    rank: 150
+    stats:
+      - 1.8
+      - 0.95
+      - 2.41
+      - 1.5
+  speed:
+    air: 445
+    nitro:
+      - 345
+      - 345
+      - 345
+      - 345
+  evo: false
+  bp_patterns:
+    star2: 9
+    star3: 13
+    star4: 21
+    star5: 32
+    star6: null
+    unlock: 30
+    exp_star2: 12546
+    exp_star3: 18122
+    exp_star4: 29274
+    exp_star5: 44608
+    exp_star6: null
+    exp_unlock: 41820
+  upg_patterns:
+    stars:
+      star_1: [3, 3, 2, 0, 0, 0, 0]
+      star_2: [6, 6, 4, 0, 1, 0, 0]
+      star_3: [8, 7, 6, 1, 2, 0, 0]
+      star_4: [10, 7, 8, 5, 3, 0, 1]
+      star_5: [12, 8, 8, 5, 5, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 3910
+      - 6400
+      - 10200
+      - 15300
+      - 22100
+      - 31000
+      - 43500
+      - 60500
+      - 85000
+      - 119000
+      - 166000
+      - 233000
+      - null
+    parts_cost:
+      - 25000
+      - 50000
+      - 150000
+  upg_exp:
+    lvl_exp:
+      - 177
+      - 289
+      - 462
+      - 691
+      - 998
+      - 1404
+      - 1970
+      - 2745
+      - 3842
+      - 5367
+      - 7525
+      - 10531
+      - null
+    parts_exp:
+      - 538
+      - 2905
+      - 8071
+  uuid: 01a2ba51-492b-741c-ac6f-8df7435ab044

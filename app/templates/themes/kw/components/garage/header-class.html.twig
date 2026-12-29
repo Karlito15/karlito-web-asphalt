@@ -1,0 +1,8 @@
+
+<div class="class-box"{# attributes #} style="cursor: pointer;">
+    <!-- component HTML -->
+    <div class="class-box-content" data-clipboard-target="#foo">
+      <span class="display-1 text-white-50">{{ this.letter()|u.trim }}</span>
+    </div>
+</div>
+<input type="hidden" id="foo" value="{{ entity.settingBrand.name }} {{ entity.model }}" />

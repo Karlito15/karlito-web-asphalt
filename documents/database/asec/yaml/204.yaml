@@ -1,0 +1,116 @@
+-
+  brand: Citroen
+  model: 'GT by Citroen'
+  car_class: A
+  max_stars: 6
+  stock:
+    rank: 2907
+    stats:
+      - 375
+      - 68.5
+      - 55.71
+      - 50.08
+  no_eip:
+    rank: 3990
+    stats:
+      - 386.3
+      - 75.09
+      - 63.01
+      - 64.12
+  stars:
+    star_1:
+      rank: 3085
+      stats: [376.8, 69.57, 56.9, 52.36]
+    star_2:
+      rank: 3292
+      stats: [378.9, 70.84, 58.3, 55.06]
+    star_3:
+      rank: 3483
+      stats: [380.9, 72, 59.59, 57.53]
+    star_4:
+      rank: 3739
+      stats: [383.3, 73.71, 61.49, 60.42]
+    star_5:
+      rank: 3989
+      stats: [385.8, 75.29, 63.23, 63.59]
+    star_6:
+      rank: 4222
+      stats: [388.7, 76.53, 64.61, 67.2]
+  oc:
+    cost:
+      - 16
+      - 85
+    rank: 158
+    stats:
+      - 1.7
+      - 0.97
+      - 1.07
+      - 2.06
+  speed:
+    air: 545
+    nitro:
+      - 404
+      - 404
+      - 404
+      - 404
+  evo: false
+  bp_patterns:
+    star2: 23
+    star3: 27
+    star4: 36
+    star5: 52
+    star6: 62
+    unlock: 50
+    exp_star2: 22066
+    exp_star3: 25903
+    exp_star4: 34538
+    exp_star5: 49888
+    exp_star6: 59482
+    exp_unlock: 47970
+  upg_patterns:
+    stars:
+      star_1: [3, 3, 3, 0, 0, 0, 0]
+      star_2: [6, 4, 4, 1, 1, 0, 0]
+      star_3: [8, 5, 5, 2, 2, 0, 0]
+      star_4: [10, 5, 5, 4, 4, 0, 1]
+      star_5: [12, 5, 5, 5, 4, 1, 3]
+      star_6: [13, 6, 6, 5, 5, 4, 4]
+  upg_cost:
+    lvl_cost:
+      - 16100
+      - 26300
+      - 42000
+      - 63000
+      - 91000
+      - 127500
+      - 178500
+      - 249500
+      - 349500
+      - 489500
+      - 685000
+      - 959000
+      - 1575000
+    parts_cost:
+      - 80000
+      - 160000
+      - 480000
+  upg_exp:
+    lvl_exp:
+      - 199
+      - 326
+      - 520
+      - 781
+      - 1128
+      - 1581
+      - 2213
+      - 3093
+      - 4333
+      - 6069
+      - 8494
+      - 11891
+      - 19530
+    parts_exp:
+      - 1665
+      - 5996
+      - 9993
+  uuid: 01a2ba51-4a55-7cab-996d-bd4eb876fbbf

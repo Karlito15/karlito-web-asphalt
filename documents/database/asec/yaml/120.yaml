@@ -1,0 +1,116 @@
+-
+  brand: Kepler
+  model: Motion
+  car_class: B
+  max_stars: 4
+  stock:
+    rank: 2106
+    stats:
+      - 322
+      - 78.4
+      - 40.55
+      - 40.07
+  no_eip:
+    rank: 3266
+    stats:
+      - 337.1
+      - 85.73
+      - 47.98
+      - 59.3
+  stars:
+    star_1:
+      rank: 2342
+      stats: [325.2, 79.88, 42.05, 43.96]
+    star_2:
+      rank: 2708
+      stats: [330, 82.19, 44.38, 50]
+    star_3:
+      rank: 3067
+      stats: [334.7, 84.41, 46.63, 56.05]
+    star_4:
+      rank: 3380
+      stats: [338.5, 86.45, 48.72, 61.18]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 12
+      - 64
+    rank: 150
+    stats:
+      - 2
+      - 0.95
+      - 0.97
+      - 2.5
+  speed:
+    air: 458
+    nitro:
+      - 352
+      - 352
+      - 352
+      - 352
+  evo: false
+  bp_patterns:
+    star2: 35
+    star3: 44
+    star4: 54
+    star5: null
+    star6: null
+    unlock: 55
+    exp_star2: 16487
+    exp_star3: 20726
+    exp_star4: 25437
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 25908
+  upg_patterns:
+    stars:
+      star_1: [4, 2, 2, 0, 0, 0, 0]
+      star_2: [7, 5, 5, 1, 1, 0, 0]
+      star_3: [9, 6, 6, 3, 4, 1, 0]
+      star_4: [11, 6, 6, 4, 4, 2, 2]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 5750
+      - 9400
+      - 15000
+      - 22500
+      - 32500
+      - 45500
+      - 63500
+      - 89000
+      - 125000
+      - 175000
+      - 245000
+      - null
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 147
+      - 240
+      - 384
+      - 576
+      - 832
+      - 1164
+      - 1625
+      - 2278
+      - 3200
+      - 4480
+      - 6272
+      - null
+      - null
+    parts_exp:
+      - 615
+      - 1768
+      - 3690
+  uuid: 01a2ba51-48f7-7d72-9d38-1de1e5608288

@@ -1,0 +1,116 @@
+-
+  brand: 'DS Automobiles'
+  model: 'DS E-Tense Performance'
+  car_class: D
+  max_stars: 5
+  stock:
+    rank: 1531
+    stats:
+      - 290.5
+      - 82
+      - 33.06
+      - 23
+  no_eip:
+    rank: 2948
+    stats:
+      - 302.6
+      - 85.67
+      - 45.34
+      - 50.87
+  stars:
+    star_1:
+      rank: 1731
+      stats: [292.3, 82.52, 34.8, 26.96]
+    star_2:
+      rank: 1967
+      stats: [294.4, 83.14, 36.86, 31.63]
+    star_3:
+      rank: 2230
+      stats: [296.9, 83.69, 38.7, 37.51]
+    star_4:
+      rank: 2550
+      stats: [299, 84.75, 42.25, 42.57]
+    star_5:
+      rank: 3086
+      stats: [303.8, 86.03, 46.54, 53.59]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 4
+      - 21
+    rank: 180
+    stats:
+      - 1.5
+      - 0.47
+      - 1.56
+      - 3.53
+  speed:
+    air: 404
+    nitro:
+      - 316
+      - 316
+      - 316
+      - 316
+  evo: false
+  bp_patterns:
+    star2: 22
+    star3: 30
+    star4: 35
+    star5: 38
+    star6: null
+    unlock: 0
+    exp_star2: 13559
+    exp_star3: 18489
+    exp_star4: 21571
+    exp_star5: 23420
+    exp_star6: null
+    exp_unlock: 6600
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 3, 3, 0, 0, 0, 0]
+      star_3: [8, 5, 4, 1, 0, 0, 0]
+      star_4: [10, 5, 7, 2, 2, 0, 0]
+      star_5: [12, 8, 8, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 6440
+      - 10500
+      - 16800
+      - 25200
+      - 36400
+      - 51000
+      - 71500
+      - 100000
+      - 140000
+      - 196000
+      - 274000
+      - 384000
+      - null
+    parts_cost:
+      - 30000
+      - 60000
+      - 180000
+  upg_exp:
+    lvl_exp:
+      - 101
+      - 164
+      - 263
+      - 395
+      - 571
+      - 800
+      - 1122
+      - 1570
+      - 2198
+      - 3077
+      - 4301
+      - 6028
+      - null
+    parts_exp:
+      - 307
+      - 2075
+      - 4612
+  uuid: 01a2ba51-47ba-7811-b189-892b3f4d09de

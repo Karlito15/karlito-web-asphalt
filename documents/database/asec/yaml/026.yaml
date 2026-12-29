@@ -1,0 +1,116 @@
+-
+  brand: Ginetta
+  model: G60
+  car_class: D
+  max_stars: 4
+  stock:
+    rank: 1181
+    stats:
+      - 275
+      - 57.7
+      - 54.48
+      - 46.29
+  no_eip:
+    rank: 2582
+    stats:
+      - 290
+      - 70.9
+      - 73.91
+      - 61.93
+  stars:
+    star_1:
+      rank: 1517
+      stats: [279, 60.52, 58.63, 50.36]
+    star_2:
+      rank: 1891
+      stats: [282.9, 64.07, 63.84, 54.56]
+    star_3:
+      rank: 2277
+      stats: [287, 67.71, 69.19, 58.85]
+    star_4:
+      rank: 2646
+      stats: [290.7, 71.51, 74.81, 62.66]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - '-'
+      - '-'
+    rank: '-'
+    stats:
+      - '-'
+      - '-'
+      - '-'
+      - '-'
+  speed:
+    air: 388
+    nitro:
+      - 303
+      - 303
+      - 303
+      - 303
+  evo: false
+  bp_patterns:
+    star2: 23
+    star3: 33
+    star4: 42
+    star5: null
+    star6: null
+    unlock: 30
+    exp_star2: 7956
+    exp_star3: 11415
+    exp_star4: 14529
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 10378
+  upg_patterns:
+    stars:
+      star_1: [4, 4, 2, 0, 0, 0, 0]
+      star_2: [7, 6, 4, 0, 0, 0, 0]
+      star_3: [9, 7, 5, 2, 2, 0, 0]
+      star_4: [11, 7, 7, 2, 2, 1, 1]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 4370
+      - 7100
+      - 11400
+      - 17100
+      - 24700
+      - 34500
+      - 48500
+      - 68000
+      - 95000
+      - 133000
+      - 186000
+      - null
+      - null
+    parts_cost:
+      - 20000
+      - 40000
+      - 120000
+  upg_exp:
+    lvl_exp:
+      - 73
+      - 121
+      - 192
+      - 289
+      - 417
+      - 589
+      - 808
+      - 1145
+      - 1600
+      - 2241
+      - 3134
+      - null
+      - null
+    parts_exp:
+      - 263
+      - 1768
+      - 3690
+  uuid: 01a2ba51-477e-7c87-afc9-515c9d4ac70d

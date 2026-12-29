@@ -1,0 +1,116 @@
+-
+  brand: BMW
+  model: 'M4 GT3'
+  car_class: B
+  max_stars: 4
+  stock:
+    rank: 1921
+    stats:
+      - 320
+      - 69.4
+      - 45.4
+      - 53.29
+  no_eip:
+    rank: 3026
+    stats:
+      - 332.1
+      - 78.56
+      - 52.64
+      - 62.77
+  stars:
+    star_1:
+      rank: 2146
+      stats: [322.6, 71.27, 46.87, 55.21]
+    star_2:
+      rank: 2497
+      stats: [326.3, 74.17, 49.15, 58.18]
+    star_3:
+      rank: 2837
+      stats: [330, 76.94, 51.34, 61.15]
+    star_4:
+      rank: 3134
+      stats: [333.3, 79.46, 53.36, 63.69]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 12
+      - 64
+    rank: 143
+    stats:
+      - 1.6
+      - 1.19
+      - 0.93
+      - 1.22
+  speed:
+    air: 449
+    nitro:
+      - 347
+      - 347
+      - 347
+      - 347
+  evo: false
+  bp_patterns:
+    star2: 35
+    star3: 44
+    star4: 54
+    star5: null
+    star6: null
+    unlock: 55
+    exp_star2: 16487
+    exp_star3: 20726
+    exp_star4: 25437
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 25908
+  upg_patterns:
+    stars:
+      star_1: [4, 2, 2, 0, 0, 0, 0]
+      star_2: [7, 5, 5, 1, 1, 0, 0]
+      star_3: [9, 6, 6, 3, 4, 1, 0]
+      star_4: [11, 6, 6, 4, 4, 2, 2]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 5750
+      - 9400
+      - 15000
+      - 22500
+      - 32500
+      - 45500
+      - 63500
+      - 89000
+      - 125000
+      - 175000
+      - 245000
+      - null
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 147
+      - 240
+      - 384
+      - 576
+      - 832
+      - 1164
+      - 1625
+      - 2278
+      - 3200
+      - 4480
+      - 6272
+      - null
+      - null
+    parts_exp:
+      - 615
+      - 1768
+      - 3690
+  uuid: 01a2ba51-48d3-7571-a98d-191659bfac72

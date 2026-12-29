@@ -1,0 +1,116 @@
+-
+  brand: Lamborghini
+  model: 'Gallardo LP 560-4'
+  car_class: C
+  max_stars: 5
+  stock:
+    rank: 2301
+    stats:
+      - 325
+      - 67.6
+      - 50.25
+      - 38.4
+  no_eip:
+    rank: 3849
+    stats:
+      - 339.3
+      - 75.76
+      - 73.55
+      - 57.81
+  stars:
+    star_1:
+      rank: 2521
+      stats: [327.2, 68.74, 53.52, 41.1]
+    star_2:
+      rank: 2830
+      stats: [330.3, 70.27, 57.87, 45.21]
+    star_3:
+      rank: 3102
+      stats: [332.8, 71.66, 61.82, 48.75]
+    star_4:
+      rank: 3438
+      stats: [335.3, 73.79, 67.87, 52.16]
+    star_5:
+      rank: 3997
+      stats: [340.7, 76.56, 75.81, 59.69]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 177
+    stats:
+      - 1.6
+      - 0.94
+      - 2.67
+      - 2.23
+  speed:
+    air: 462
+    nitro:
+      - 354
+      - 354
+      - 354
+      - 354
+  evo: false
+  bp_patterns:
+    star2: 15
+    star3: 21
+    star4: 28
+    star5: 35
+    star6: null
+    unlock: 35
+    exp_star2: 12873
+    exp_star3: 18023
+    exp_star4: 24030
+    exp_star5: 30038
+    exp_star6: null
+    exp_unlock: 30038
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 0, 0, 0]
+      star_3: [8, 6, 6, 1, 0, 0, 0]
+      star_4: [10, 6, 8, 2, 2, 0, 0]
+      star_5: [12, 9, 9, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7130
+      - 11600
+      - 18600
+      - 27900
+      - 40300
+      - 56500
+      - 79000
+      - 110500
+      - 155000
+      - 216500
+      - 303000
+      - 425000
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 139
+      - 226
+      - 362
+      - 544
+      - 785
+      - 1101
+      - 1540
+      - 2154
+      - 3022
+      - 4221
+      - 5908
+      - 8287
+      - null
+    parts_exp:
+      - 375
+      - 2853
+      - 6432
+  uuid: 01a2ba51-488f-7c44-87c5-2e76fc6ea3e4

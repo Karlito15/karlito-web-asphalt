@@ -1,0 +1,116 @@
+-
+  brand: McLaren
+  model: GT
+  car_class: C
+  max_stars: 5
+  stock:
+    rank: 2319
+    stats:
+      - 326
+      - 71.2
+      - 53.99
+      - 34.61
+  no_eip:
+    rank: 3872
+    stats:
+      - 337.9
+      - 80.12
+      - 67.75
+      - 55.31
+  stars:
+    star_1:
+      rank: 2536
+      stats: [327.8, 72.45, 55.9, 37.48]
+    star_2:
+      rank: 2847
+      stats: [330.3, 74.12, 58.48, 41.85]
+    star_3:
+      rank: 3123
+      stats: [332.4, 75.64, 60.81, 45.62]
+    star_4:
+      rank: 3452
+      stats: [334.4, 77.96, 64.38, 49.25]
+    star_5:
+      rank: 4022
+      stats: [339.1, 80.98, 69.09, 57.31]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 8
+      - 42
+    rank: 178
+    stats:
+      - 1.4
+      - 1.02
+      - 1.59
+      - 2.37
+  speed:
+    air: 459
+    nitro:
+      - 353
+      - 353
+      - 353
+      - 353
+  evo: false
+  bp_patterns:
+    star2: 15
+    star3: 21
+    star4: 28
+    star5: 35
+    star6: null
+    unlock: 35
+    exp_star2: 12873
+    exp_star3: 18023
+    exp_star4: 24030
+    exp_star5: 30038
+    exp_star6: null
+    exp_unlock: 30038
+  upg_patterns:
+    stars:
+      star_1: [3, 2, 2, 0, 0, 0, 0]
+      star_2: [6, 5, 4, 0, 0, 0, 0]
+      star_3: [8, 6, 6, 1, 0, 0, 0]
+      star_4: [10, 6, 8, 2, 2, 0, 0]
+      star_5: [12, 9, 9, 4, 4, 2, 2]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 7130
+      - 11600
+      - 18600
+      - 27900
+      - 40300
+      - 56500
+      - 79000
+      - 110500
+      - 155000
+      - 216500
+      - 303000
+      - 425000
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 139
+      - 226
+      - 362
+      - 544
+      - 785
+      - 1101
+      - 1540
+      - 2154
+      - 3022
+      - 4221
+      - 5908
+      - 8287
+      - null
+    parts_exp:
+      - 375
+      - 2853
+      - 6432
+  uuid: 01a2ba51-4897-7e8f-aaf7-00f05e9a818d

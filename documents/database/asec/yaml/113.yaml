@@ -1,0 +1,116 @@
+-
+  brand: 'Aston Martin'
+  model: Valour
+  car_class: B
+  max_stars: 4
+  stock:
+    rank: 1954
+    stats:
+      - 322
+      - 73
+      - 39.83
+      - 28.55
+  no_eip:
+    rank: 3070
+    stats:
+      - 330.2
+      - 77.77
+      - 54.95
+      - 57.85
+  stars:
+    star_1:
+      rank: 2181
+      stats: [323.6, 73.97, 42.89, 34.49]
+    star_2:
+      rank: 2534
+      stats: [326.2, 75.48, 47.64, 43.7]
+    star_3:
+      rank: 2878
+      stats: [328.8, 76.91, 52.22, 52.93]
+    star_4:
+      rank: 3178
+      stats: [331, 78.23, 56.43, 60.73]
+    star_5:
+      rank: null
+      stats: [null, null, null, null]
+    star_6:
+      rank: null
+      stats: [null, null, null, null]
+  oc:
+    cost:
+      - 12
+      - 64
+    rank: 144
+    stats:
+      - 1.1
+      - 0.62
+      - 1.96
+      - 3.8
+  speed:
+    air: 445
+    nitro:
+      - 345
+      - 345
+      - 345
+      - 345
+  evo: false
+  bp_patterns:
+    star2: 35
+    star3: 55
+    star4: 85
+    star5: null
+    star6: null
+    unlock: 0
+    exp_star2: 15712
+    exp_star3: 24690
+    exp_star4: 38157
+    exp_star5: null
+    exp_star6: null
+    exp_unlock: 10000
+  upg_patterns:
+    stars:
+      star_1: [4, 2, 2, 0, 0, 0, 0]
+      star_2: [7, 5, 5, 1, 1, 0, 0]
+      star_3: [9, 6, 6, 3, 4, 1, 0]
+      star_4: [11, 6, 6, 4, 4, 2, 2]
+      star_5: [null, null, null, null, null, null, null]
+      star_6: [null, null, null, null, null, null, null]
+  upg_cost:
+    lvl_cost:
+      - 5750
+      - 9400
+      - 15000
+      - 22500
+      - 32500
+      - 45500
+      - 63500
+      - 89000
+      - 125000
+      - 175000
+      - 245000
+      - null
+      - null
+    parts_cost:
+      - 40000
+      - 80000
+      - 240000
+  upg_exp:
+    lvl_exp:
+      - 147
+      - 240
+      - 384
+      - 576
+      - 832
+      - 1164
+      - 1625
+      - 2278
+      - 3200
+      - 4480
+      - 6272
+      - null
+      - null
+    parts_exp:
+      - 615
+      - 1768
+      - 3690
+  uuid: 01a2ba51-48db-73de-b0c9-b67181e8c11f

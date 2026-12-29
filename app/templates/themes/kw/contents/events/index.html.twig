@@ -1,0 +1,33 @@
+{% extends '@App/themes/kw/contents/pages/back-office-index.html.twig' %}
+
+{% block table %}
+<thead>
+    <tr>
+        <th class="text-center" style="width: 3vw">Id</th>
+        <th style="width: 8vw">Started At</th>
+        <th style="width: 8vw">Ended At</th>
+        <th style="width: auto">Name</th>
+        <th class="text-center" style="width: 5vw">Steps</th>
+        <th style="width: auto">Configuration</th>
+        <th class="text-center" style="width: 7vw">Actions</th>
+    </tr>
+</thead>
+<tbody>
+{% for item in entities %}
+    <tr class="align-middle">
+        <td class="text-center">{{ item.id }}</td>
+        <td>{{ item.startedAt ? item.startedAt|date('Y-m-d H:i:s') : '' }}</td>
+        <td>{{ item.endedAt ? item.endedAt|date('Y-m-d H:i:s') : '' }}</td>
+        <td>{{ item.name }}</td>
+        <td class="text-center">{{ item.stepNumber }}</td>
+        <td>{{ item.configuration ? item.configuration|json_encode : '' }}</td>
+        <td class="d-flex justify-content-between">
+            <a href="{{ path('app.events.read', {'id': item.id}) }}" class="btn btn-warning">{{ 'btn.read'|trans }}</a>
+            <a href="{{ path('app.events.update', {'id': item.id}) }}" class="btn btn-primary">{{ 'btn.edit'|trans }}</a>
+        </td>
+    </tr>
+{% else %}
+    <twig:TableNoData value="{{ 7 }}" />
+{% endfor %}
+</tbody>
+{% endblock %}

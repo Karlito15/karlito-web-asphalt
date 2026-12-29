@@ -1,0 +1,211 @@
+<section class="{{ BackgroundColor }} mb-4 px-3 py-2">
+    <div class="row">
+        <div class="col-7">
+            {# Upgrade #}
+            <h3 class="display-6 poppins-bold text-custom-gray">{{ 'text.upgrade'|trans|plural }}</h3>
+
+            <section class="panel upgrades">
+                <div id="upgrade-body">
+                    <div id="upgrades">
+                        <div class="line">
+                            <span class="icon">⏱</span>
+                            <div>
+                                {{ 'text.speed'|trans }}
+                                <div class="segments" style="--levels:{{ infos.level }};">
+                                    {% for i in 1..infos.level %}
+                                    <i{% if entity.upgrade.speed >= i %} class="done"{% endif %}></i>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            <span class="fs-4 text-end">{{ entity.upgrade.speed }} / {{ infos.level }}</span>
+                            <button class="remove" data-index="0" aria-label="Ajouter Speed">-</button>
+                            <button type="button" class="add" data-index="0" aria-label="Ajouter Speed">+</button>
+                        </div>
+                        <div class="line">
+                            <span class="icon">⚡</span>
+                            <div>
+                                {{ 'text.acceleration'|trans }}
+                                <div class="segments" style="--levels:{{ infos.level }};">
+                                    {% for i in 1..infos.level %}
+                                    <i{% if entity.upgrade.acceleration >= i %} class="done"{% endif %}></i>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            <span class="fs-4 text-end">{{ entity.upgrade.acceleration }} / {{ infos.level }}</span>
+                            <button class="remove" data-index="1" aria-label="Ajouter Acceleration">-</button>
+                            <button type="button" class="add" data-index="1" aria-label="Ajouter Acceleration">+</button>
+                        </div>
+                        <div class="line">
+                            <span class="icon">☸</span>
+                            <div>
+                                {{ 'text.handling'|trans }}
+                                <div class="segments" style="--levels:{{ infos.level }};">
+                                    {% for i in 1..infos.level %}
+                                    <i{% if entity.upgrade.handling >= i %} class="done"{% endif %}></i>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            <span class="fs-4 text-end">{{ entity.upgrade.handling }} / {{ infos.level }}</span>
+                            <button class="remove" data-index="2" aria-label="Ajouter Handling">-</button>
+                            <button type="button" class="add" data-index="2" aria-label="Ajouter Handling">+</button>
+                        </div>
+                        <div class="line">
+                            <span class="icon">🔥</span>
+                            <div>
+                                {{ 'text.nitro'|trans }}
+                                <div class="segments" style="--levels:{{ infos.level }};">
+                                    {% for i in 1..infos.level %}
+                                    <i{% if entity.upgrade.nitro >= i %} class="done"{% endif %}></i>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            <span class="fs-4 text-end">{{ entity.upgrade.nitro }} / {{ infos.level }}</span>
+                            <button class="remove" data-index="3" aria-label="Ajouter Nitro">-</button>
+                            <button type="button" class="add" data-index="3" aria-label="Ajouter Nitro">+</button>
+                        </div>
+                    </div>
+                    <div class="parts">
+                        <p class="common fs-3">
+                            <i></i><span>Commons<br>28 / {{ (infos.commons.speed * 4) }}</span>
+                        </p>
+                        <p class="rare fs-3">
+                            <i></i><span>Rares<br>16 / {{ (infos.rares.speed * 4) }}</span>
+                        </p>
+                        <p class="epic fs-3">
+                            <i></i><span>Epics<br>8 / {{ (infos.epics.speed * 4) }}</span>
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div class="col-5">
+            {# Status #}
+            {% include('@App/themes/kw/contents/garages/update/status.html.twig') with {'BackgroundColor': BackgroundColor, 'TextColor': TextColor} %}
+        </div>
+    </div>
+</section>
+
+<style>
+/* */
+.panel {
+    padding: 1rem 0.5rem;
+}
+.line {
+    display: grid;
+    grid-template-columns: 2.5rem 1fr 4rem;
+    gap: 0.8rem;
+    align-items: center;
+    margin-bottom: 0.8rem;
+}
+.upgrades .line {
+    grid-template-columns: 2.5rem 1fr 4.5rem 2.5rem 2.5rem;
+}
+.line .icon {
+    font-size: 1.7rem;
+    text-align: center;
+}
+.segments {
+    display: grid;
+    grid-template-columns: repeat(var(--levels), 1fr);
+    gap: 0.8rem;
+}
+.segments i {
+    height: 0.65rem;
+    background: #293247;
+    transform: skewX(-20deg);
+}
+.segments i.done { background: var(--color-green-600) }
+.remove, .add {
+    width: 2.2rem;
+    height: 2.2rem;
+    border: 2px solid var(--bs-custom-silver);
+    border-radius: 50%;
+    font-size: 1.3rem;
+}
+.remove { color: var(--color-red-500) }
+.add { color: var(--color-green-400) }
+button:disabled {
+    opacity: 0.35;
+    cursor: default;
+}
+.parts {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--bs-custom-silver);
+    padding-top: 1rem;
+}
+.parts p {
+    display: flex;
+    gap: 0.9rem;
+    align-items: center;
+}
+.parts i {
+    width: 1.6rem;
+    height: 1.6rem;
+    rotate: 45deg;
+    background: currentColor;
+}
+.common i { color: #007dff }
+.rare { color: #a34fff }
+.epic { color: #e3771c }
+</style>
+
+<script>
+const MAX_LEVEL = {{ infos.level }};
+const car = {
+    stars: {{ infos.starCurrent }},
+    maxStars: {{ infos.starMax }},
+    stats: [
+        { name: 'Speed',        level: {{ entity.upgrade.speed }},        icon: '⏱' },
+        { name: 'Acceleration', level: {{ entity.upgrade.acceleration }}, icon: '⚡' },
+        { name: 'Handling',     level: {{ entity.upgrade.handling }},     icon: '☸' },
+        { name: 'Nitro',        level: {{ entity.upgrade.nitro }},        icon: '🔥' },
+    ],
+};
+
+const $ = (id) => document.getElementById(id);
+const number    = new Intl.NumberFormat('fr-FR');
+const decimal   = new Intl.NumberFormat('fr-FR', { minimumFractionDigits: 1 });
+
+function render() {
+    const level = Math.min(...car.stats.map((s) => s.level));
+  // $('upgrades').innerHTML = car.stats.map((s, index) => `
+  //   <div class="line">
+  //     <span class="icon">${s.icon}</span>
+  //     <div>${s.name}<div class="segments">${Array.from({ length: MAX_LEVEL },
+  //       (_, i) => `<i class="${i < s.level ? 'on' : ''}"></i>`).join('')}</div></div>
+  //     <span>${s.level} / ${MAX_LEVEL}</span>
+  //     <button class="add" data-index="${index}" aria-label="Améliorer ${s.name}"
+  //       ${s.level >= MAX_LEVEL ? 'disabled' : ''}>+</button>
+  //   </div>`).join('');
+  //
+  // $('current').textContent = `${level} / ${MAX_LEVEL}`;
+  //  $('steps').innerHTML = [1, 4, 7, 10, 13].map((step) => `
+  //    <li class="${level >= step ? 'done' : ''}">
+  //      <b>${step === MAX_LEVEL ? '★' : level >= step ? '✓' : ''}</b>Niveau ${step}
+  //    </li>`).join('');
+}
+
+$('upgrades').addEventListener('click', (event) => {
+      const button = event.target.closest('.add');
+      if (!button) return;
+      car.stats[button.dataset.index].level++;
+      console.log(car.stats[button.dataset.index]);
+      render();
+});
+
+// $('upgrade').addEventListener('click', () => {
+//   car.stats.forEach((s) => { s.level = Math.min(s.level + 1, MAX_LEVEL); });
+//   render();
+// });
+
+// document.querySelector('.toggle').addEventListener('click', (event) => {
+//   const button = event.currentTarget;
+//   const open = button.getAttribute('aria-expanded') === 'true';
+//   button.setAttribute('aria-expanded', !open);
+//   $('upgrade-body').hidden = open;
+// });
+//
+console.clear();
+render();
+</script>

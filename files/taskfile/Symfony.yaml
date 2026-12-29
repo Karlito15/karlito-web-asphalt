@@ -43,7 +43,8 @@ tasks:
     dmd:
         desc: "Generate a migration by comparing your current database to your mapping information."
         cmds:
-            - "{{.SYMFONY_CONSOLE}} doctrine:migrations:diff --no-interaction"
+#            - "{{.SYMFONY_CONSOLE}} doctrine:migrations:diff --no-interaction"
+            - "{{.SYMFONY_CONSOLE}} doctrine:migrations:diff --no-interaction --formatted"
     dmm:
         desc: "Execute a migration to the latest available version."
         cmds:

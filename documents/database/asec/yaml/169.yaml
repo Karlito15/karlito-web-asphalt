@@ -1,0 +1,116 @@
+-
+  brand: Lamborghini
+  model: Temerario
+  car_class: B
+  max_stars: 6
+  stock:
+    rank: 2337
+    stats:
+      - 343
+      - 77.5
+      - 41.66
+      - 27.85
+  no_eip:
+    rank: 4122
+    stats:
+      - 357
+      - 85.97
+      - 67.4
+      - 58.08
+  stars:
+    star_1:
+      rank: 2591
+      stats: [345.3, 78.59, 44.96, 32.47]
+    star_2:
+      rank: 2883
+      stats: [347.8, 79.81, 48.65, 37.96]
+    star_3:
+      rank: 3181
+      stats: [350.1, 81.23, 52.94, 43.02]
+    star_4:
+      rank: 3585
+      stats: [353.4, 82.98, 58.27, 50.44]
+    star_5:
+      rank: 4057
+      stats: [356.8, 85.43, 65.74, 57.68]
+    star_6:
+      rank: 4398
+      stats: [359.1, 87.26, 71.33, 62.7]
+  oc:
+    cost:
+      - 12
+      - 64
+    rank: 219
+    stats:
+      - 1.7
+      - 1.04
+      - 3.15
+      - 3.7
+  speed:
+    air: 494
+    nitro:
+      - 373
+      - 373
+      - 373
+      - 373
+  evo: false
+  bp_patterns:
+    star2: 26
+    star3: 34
+    star4: 46
+    star5: 61
+    star6: 78
+    unlock: 0
+    exp_star2: 18778
+    exp_star3: 24556
+    exp_star4: 33223
+    exp_star5: 44056
+    exp_star6: 56335
+    exp_unlock: 26000
+  upg_patterns:
+    stars:
+      star_1: [3, 3, 2, 0, 0, 0, 0]
+      star_2: [6, 4, 3, 1, 0, 0, 0]
+      star_3: [8, 5, 4, 2, 1, 0, 0]
+      star_4: [10, 7, 6, 4, 2, 0, 0]
+      star_5: [12, 8, 7, 5, 3, 1, 2]
+      star_6: [13, 8, 8, 5, 5, 3, 3]
+  upg_cost:
+    lvl_cost:
+      - 9890
+      - 16100
+      - 25800
+      - 38700
+      - 55900
+      - 78500
+      - 109500
+      - 153500
+      - 214500
+      - 300500
+      - 421000
+      - 589000
+      - 968000
+    parts_cost:
+      - 70000
+      - 140000
+      - 420000
+  upg_exp:
+    lvl_exp:
+      - 168
+      - 273
+      - 438
+      - 657
+      - 950
+      - 1334
+      - 1861
+      - 2609
+      - 3646
+      - 5108
+      - 7157
+      - 10013
+      - 16456
+    parts_exp:
+      - 1057
+      - 5073
+      - 11275
+  uuid: 01a2ba51-49c2-79fe-8a29-b2036fe80718
