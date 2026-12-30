@@ -114,6 +114,11 @@
         "symfony/polyfill-php84": "*"
     },
     "scripts": {
+        "clean-doctrine": [
+            "php bin/console doctrine:cache:clear-metadata",
+            "php bin/console doctrine:cache:clear-query",
+            "php bin/console doctrine:cache:clear-result"
+        ],
         "clean": [
             "php bin/console doctrine:cache:clear-metadata",
             "php bin/console doctrine:cache:clear-query",

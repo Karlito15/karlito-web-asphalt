@@ -9,7 +9,84 @@
     </section>
     <section class="col-lg-4 col-sm-12">
         <h2 class="text-center text-bg-danger text-uppercase opacity-50 poppins-semibold">{{ 'text.stat'|trans }}</h2>
-        <p>Lorem ipsum dolor sit amet</p>
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th class="text-start">{{ 'text.class'|trans }}</th>
+                    <th class="text-center"><i class="fa-solid fa-d fa-lg"></i></th>
+                    <th class="text-center"><i class="fa-solid fa-c fa-lg"></i></th>
+                    <th class="text-center"><i class="fa-solid fa-b fa-lg"></i></th>
+                    <th class="text-center"><i class="fa-solid fa-a fa-lg"></i></th>
+                    <th class="text-center"><i class="fa-solid fa-s fa-lg"></i></th>
+                    <th class="text-end">Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="text-start">{{ 'text.garage'|trans }}</td>
+                    <td class="text-center">{{ stat_garage.D }}</td>
+                    <td class="text-center">{{ stat_garage.C }}</td>
+                    <td class="text-center">{{ stat_garage.B }}</td>
+                    <td class="text-center">{{ stat_garage.A }}</td>
+                    <td class="text-center">{{ stat_garage.S }}</td>
+                    <td class="text-end">{{ stat_garage.Total }}</td>
+                </tr>
+                <tr class="table-danger">
+                    <td class="text-start">{{ 'text.block'|trans }}</td>
+                    <td class="text-center">{{ stat_status.D.Block }}</td>
+                    <td class="text-center">{{ stat_status.C.Block }}</td>
+                    <td class="text-center">{{ stat_status.B.Block }}</td>
+                    <td class="text-center">{{ stat_status.A.Block }}</td>
+                    <td class="text-center">{{ stat_status.S.Block }}</td>
+                    <td class="text-end">{{ (stat_status.D.Block+stat_status.C.Block+stat_status.B.Block+stat_status.A.Block+stat_status.S.Block) }}</td>
+                </tr>
+                <tr class="table-success">
+                    <td class="text-start">{{ 'text.unblock'|trans }}</td>
+                    <td class="text-center">{{ stat_status.D.Unblock }}</td>
+                    <td class="text-center">{{ stat_status.C.Unblock }}</td>
+                    <td class="text-center">{{ stat_status.B.Unblock }}</td>
+                    <td class="text-center">{{ stat_status.A.Unblock }}</td>
+                    <td class="text-center">{{ stat_status.S.Unblock }}</td>
+                    <td class="text-end">{{ (stat_status.D.Unblock+stat_status.C.Unblock+stat_status.B.Unblock+stat_status.A.Unblock+stat_status.S.Unblock) }}</td>
+                </tr>
+                <tr class="table-primary">
+                    <td class="text-start">{{ 'text.key'|trans }}</td>
+                    <td class="text-center">{{ stat_status.D.NeedKey }}</td>
+                    <td class="text-center">{{ stat_status.C.NeedKey }}</td>
+                    <td class="text-center">{{ stat_status.B.NeedKey }}</td>
+                    <td class="text-center">{{ stat_status.A.NeedKey }}</td>
+                    <td class="text-center">{{ stat_status.S.NeedKey }}</td>
+                    <td class="text-end">{{ (stat_status.D.NeedKey+stat_status.C.NeedKey+stat_status.B.NeedKey+stat_status.A.NeedKey+stat_status.S.NeedKey) }}</td>
+                </tr>
+                <tr class="table-primary">
+                    <td class="text-start">{{ 'text.to.upgrade'|trans }}</td>
+                    <td class="text-center">{{ stat_status.D.ToUpgrade }}</td>
+                    <td class="text-center">{{ stat_status.C.ToUpgrade }}</td>
+                    <td class="text-center">{{ stat_status.B.ToUpgrade }}</td>
+                    <td class="text-center">{{ stat_status.A.ToUpgrade }}</td>
+                    <td class="text-center">{{ stat_status.S.ToUpgrade }}</td>
+                    <td class="text-end">{{ (stat_status.D.ToUpgrade+stat_status.C.ToUpgrade+stat_status.B.ToUpgrade+stat_status.A.ToUpgrade+stat_status.S.ToUpgrade) }}</td>
+                </tr>
+                <tr class="table-warning">
+                    <td class="text-start">{{ 'text.gold'|trans }}</td>
+                    <td class="text-center">{{ stat_status.D.Gold }}</td>
+                    <td class="text-center">{{ stat_status.C.Gold }}</td>
+                    <td class="text-center">{{ stat_status.B.Gold }}</td>
+                    <td class="text-center">{{ stat_status.A.Gold }}</td>
+                    <td class="text-center">{{ stat_status.S.Gold }}</td>
+                    <td class="text-end">{{ (stat_status.D.Gold+stat_status.C.Gold+stat_status.B.Gold+stat_status.A.Gold+stat_status.S.Gold) }}</td>
+                </tr>
+                <tr class="table-info">
+                    <td class="text-start">{{ 'text.evo'|trans }}</td>
+                    <td class="text-center">{{ stat_status.D.Evo }}</td>
+                    <td class="text-center">{{ stat_status.C.Evo }}</td>
+                    <td class="text-center">{{ stat_status.B.Evo }}</td>
+                    <td class="text-center">{{ stat_status.A.Evo }}</td>
+                    <td class="text-center">{{ stat_status.S.Evo }}</td>
+                    <td class="text-end">{{ (stat_status.D.Evo+stat_status.C.Evo+stat_status.B.Evo+stat_status.A.Evo+stat_status.S.Evo) }}</td>
+                </tr>
+            </tbody>
+        </table>
     </section>
 </div>
 

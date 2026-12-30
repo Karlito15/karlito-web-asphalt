@@ -5,6 +5,9 @@ declare(strict_types=1);
 namespace App\Controller\WWW;
 
 use App\Infrastructure\Abstract\Controller\AbstractBaseController;
+use App\Infrastructure\Cache\DashboardStat;
+use Psr\Cache\CacheItemPoolInterface;
+use Psr\Cache\InvalidArgumentException;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Attribute\Route;
@@ -30,10 +33,16 @@ final class DashboardController extends AbstractBaseController
       'delete' => null,
     ];
 
+    /**
+     * @throws InvalidArgumentException
+     */
+    // #[Cache(smaxage: 3600)]
     #[Route(path: '{_locale<%app.supported_locales%>}/index.php', name: 'index')]
     public function index(
         Request $request,
         TranslatorInterface $translator,
+        DashboardStat $dashboardStat,
+        CacheItemPoolInterface $cache,
     ): Response
     {
         ### Variables
@@ -47,12 +56,35 @@ final class DashboardController extends AbstractBaseController
         ### Flash
         $this->addFlash(type: 'info', message: 'This is the Web App !');
 
+        ### Stats with Cache
+        $garage = $cache->getItem('cache.garage.stat');
+        if ($garage->isHit()) {
+            $statGarage = $garage->get();
+        } else {
+            // Données non présentes dans le cache, les récupérer et les mettre en cache
+            $statGarage = $dashboardStat->getGarageByClass();
+            $garage->set($statGarage);
+            $cache->save($garage);
+        }
+
+        $status = $cache->getItem('cache.status.stat');
+        if ($status->isHit()) {
+            $statStatus = $status->get();
+        } else {
+            // Données non présentes dans le cache, les récupérer et les mettre en cache
+            $statStatus = $dashboardStat->getStatusByClass();
+            $status->set($statStatus);
+            $cache->save($status);
+        }
+
         return $this->render('@App/themes/kw/contents/dashboard/index.html.twig', [
             'breadcrumb'        => self::breadcrumb($breadcrumb),
             'controller_name'   => $title,
             'current_page'      => $request->attributes->get('_route'),
             'theme'             => 'dark',
             ### Stats
+            'stat_garage'       => $statGarage,
+            'stat_status'       => $statStatus,
         ]);
     }
 

@@ -16,7 +16,7 @@ final readonly class Brand
             $brand  = $manager->getRepository(SettingBrand::class)->findOneBy(['name' => $event->getBrandName()]);
 
             /** On sélectionne la marque */
-            $cout = $manager->getRepository(GarageApp::class)->number($event->getBrandName());
+            $cout = $manager->getRepository(GarageApp::class)->countByBrand($event->getBrandName());
 
             /** Met à jour la colonne Number */
             if ($brand) {

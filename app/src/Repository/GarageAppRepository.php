@@ -198,9 +198,31 @@ class GarageAppRepository extends ServiceEntityRepository
 
         return $result[0];
     }
-    ### ::END::STATISTICAL
 
-    ### BEGIN::EVENTS
+    /**
+     * @return array
+     */
+    public function countStatusByClass(): array
+    {
+        $qb = $this->createQueryBuilder('g');
+        $qb
+            ->select(
+            'SUM(CASE WHEN status.isNeedKey = true THEN 1 ELSE 0 END) AS NeedKey',
+            'SUM(CASE WHEN status.isUnblock = false THEN 1 ELSE 0 END) AS Block',
+            'SUM(CASE WHEN status.isUnblock = true THEN 1 ELSE 0 END) AS Unblock',
+            'SUM(CASE WHEN status.isGold = true THEN 1 ELSE 0 END) AS Gold',
+            'SUM(CASE WHEN status.isToUpgrade = true THEN 1 ELSE 0 END) AS ToUpgrade',
+            'SUM(CASE WHEN status.isEvo = true THEN 1 ELSE 0 END) AS Evo',
+            'COUNT(g.id) AS Total'
+            )
+            ->groupBy('g.class')
+            ### Join
+            ->join('g.status', 'status')
+            ->where('status.isArchived = :archived')->setParameter('archived', false)
+        ;
+
+        return $qb->getQuery()->getResult();
+    }
 
     /**
      * Compte le nombre de voitures par marque
@@ -208,7 +230,7 @@ class GarageAppRepository extends ServiceEntityRepository
      * @param string $criteria
      * @return int
      */
-    public function number(string $criteria): int
+    public function countByBrand(string $criteria): int
     {
         $query = $this->createQueryBuilder('g')
             ->select('COUNT(g.model)')
@@ -225,7 +247,9 @@ class GarageAppRepository extends ServiceEntityRepository
 
         return count($result);
     }
+    ### ::END::STATISTICAL
 
+    ### BEGIN::EVENTS
     /**
      * @param GarageApp $entity
      * @param bool $flush

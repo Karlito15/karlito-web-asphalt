@@ -17,7 +17,9 @@ php bin/console asphalt:launcher:order:class B
 php bin/console asphalt:launcher:order:class C
 php bin/console asphalt:launcher:order:class D
 ```
- 
+- Dashboard Stats
+- Cache Dashboard Stats 
+
 #### Version : 9.0.2
 - Active des Events pour le Garage
 - Pages Order

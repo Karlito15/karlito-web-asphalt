@@ -17,3 +17,13 @@ framework:
         # Namespaced pools use the above "app" backend by default
         #pools:
             #my.dedicated.cache: null
+
+        pools:
+            cache.garage.stat:
+                adapter: cache.adapter.filesystem
+                default_lifetime: 10800 # 86400 = 60 * 60 * 24 (1 day)
+                tags: true
+            cache.status.stat:
+                adapter: cache.adapter.filesystem
+                default_lifetime: 10800 # 86400 = 60 * 60 * 24 (1 day)
+                tags: true
