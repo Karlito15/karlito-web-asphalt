@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace App\Command;
+namespace App\Command\Launcher;
 
 use App\Entity\GarageApp;
 use App\Infrastructure\Helper\CSV;
@@ -27,7 +27,7 @@ use Symfony\Component\DependencyInjection\ParameterBag\ParameterBagInterface;
     hidden: false,
     help: ''
 )]
-class ReOrderGarageCommand
+class GarageOrderByClassCommand
 {
     use ConfigureCommand, CSVCommand, DatabaseCommand, InitializeCommand, InteractCommand;
 
@@ -59,7 +59,8 @@ class ReOrderGarageCommand
         InputInterface $input,
         OutputInterface $output,
         #[Argument('Class Name')] string $arg = 'd',
-    ): int {
+    ): int
+    {
         ### Init variables
         $result     = false;
         $io         = $this->initializeIO($input, $output);

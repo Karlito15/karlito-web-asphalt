@@ -1,0 +1,365 @@
+Brand;Model;UUID;Speed;Acceleration;Handling;Nitro;Average
+Acura;"2017 NSX";01a2bcdd-d37a-7c29-98c7-d3d0727f39c8;335;74;41;72;130.5
+"Aston Martin";Vulcan;01a2bcdd-d457-7c3e-a6b0-a6ed21c0785f;0;0;0;0;0
+"Aston Martin";DB11;01a2bcdd-d45a-756d-b74f-109c26b867c3;0;0;0;0;0
+BMW;"Z4 LCI E89";01a2bcdd-d45e-7262-b00a-3fc4285ecec7;0;0;0;0;0
+BMW;"M4 GTS";01a2bcdd-d45f-7f43-bc5d-4085644882c5;0;0;0;0;0
+BMW;"3.0 CSL Hommage";01a2bcdd-d45c-74e4-9a14-40922aedeaca;297;73;50;51;117.75
+Bugatti;Chiron;01a2bcdd-d461-7bc2-a686-a8fcf2440cca;443;84;45;63;158.75
+Cadillac;"Cien Concept";01a2bcdd-d463-7c5d-bfdf-abd98a2fbc31;0;0;0;0;0
+Chevrolet;"Camaro ZL1 50th Edition";01a2bcdd-d465-7cf0-bb37-e1c5be555b01;0;0;0;0;0
+Chevrolet;"Camaro LT";01a2bcdd-d467-7c55-a541-654fb3f35ed8;284;64;48;63;114.75
+"Chevrolet Corvette";"Grand Sport";01a2bcdd-d469-7bc3-be7c-ea0b9f6ee314;0;0;0;0;0
+Dodge;"Challenger SRT8";01a2bcdd-d46d-7ac8-b7ae-64d9e5fb465b;0;0;0;0;0
+Dodge;"Viper ACR";01a2bcdd-d46b-7bf9-893b-8c571c2b33e9;0;0;0;0;0
+Dodge;"Challenger 392 Hemi Scat Pack";01a2bcdd-d46f-799b-8ca1-fadaf493fcf1;0;0;0;0;0
+Dodge;"Viper GTS";01a2bcdd-d471-787b-a690-0e230df968c4;0;0;0;0;0
+"DS Automobiles";"DS E-Tense";01a2bcdd-d473-7d89-a9fb-38abc521c10e;0;0;0;0;0
+"Exotic Rides";W70;01a2bcdd-d475-7b5f-a298-4314cf5f2017;0;0;0;0;0
+Ferrari;F12tdf;01a2bcdd-d477-7842-9623-a976c888f7e8;0;0;0;0;0
+Ferrari;LaFerrari;01a2bcdd-d479-7879-8f12-7e7308a41402;0;0;0;0;0
+Ferrari;"488 GTB";01a2bcdd-d47d-7c5b-828b-58d31ca33104;0;0;0;0;0
+Ferrari;"FXX K";01a2bcdd-d47b-7c41-89cd-f719dadb1182;0;0;0;0;0
+Ford;GT;01a2bcdd-d481-7b96-833c-78d86087c9af;0;0;0;0;0
+Ford;"Shelby GT350R";01a2bcdd-d47f-7b22-982a-7a3164ee661e;299;75;58;52;121
+Glickenhaus;003S;01a2bcdd-d483-7a9b-a186-cbef3d1c54f7;0;0;0;0;0
+Icona;"Vulcano Titanium";01a2bcdd-d485-7a68-a6e6-3f74cc803d28;0;0;0;0;0
+Jaguar;"F-Type SVR";01a2bcdd-d488-7260-9dde-221209ce94b4;0;0;0;0;0
+Koenigsegg;Regera;01a2bcdd-d48a-74bc-89b9-6144e38ddd96;0;0;0;0;0
+Lamborghini;"Terzo Millennio";01a2bcdd-d493-7505-bc84-257b1a2ea743;0;0;0;0;0
+Lamborghini;Centenario;01a2bcdd-d495-74b1-ac57-5135349aa706;363;80;47;70;140
+Lamborghini;Asterion;01a2bcdd-d48f-73c9-bb2c-c0d24c5d6b80;0;0;0;0;0
+Lamborghini;Egoista;01a2bcdd-d48c-76a9-ba5c-084145de81f3;0;0;0;0;0
+Lamborghini;"Aventador SV Coupe";01a2bcdd-d491-744f-9e92-b467ebb3be61;0;0;0;0;0
+Lotus;"Evora Sport 410";01a2bcdd-d497-74a6-a928-b90a86bd3cd5;0;0;0;0;0
+McLaren;P1;01a2bcdd-d499-7440-acfe-b1dd32c94a6f;0;0;0;0;0
+Mercedes-Benz;"AMG GT S";01a2bcdd-d49b-730f-aa74-15bfc62f507c;0;0;0;0;0
+Mitsubishi;"Lancer X Evolution";01a2bcdd-d49d-72af-9774-d5f9b0efdaad;0;0;0;0;0
+Nissan;"370Z Nismo";01a2bcdd-d4a1-7461-8523-a1d7afaeeed3;0;0;0;0;0
+Nissan;"GT-R Nismo";01a2bcdd-d49f-7572-b0c7-c80bc8cdbf42;0;0;0;0;0
+Pagani;"Huayra BC";01a2bcdd-d4a3-7488-86f0-c7d8daec0146;0;0;0;0;0
+Pininfarina;"H2 Speed";01a2bcdd-d4a5-751d-8f4e-fda60903fb04;0;0;0;0;0
+Porsche;"911 GTS Coupé";01a2bcdd-d4a7-72f1-86a0-cf7a0643c2ec;0;0;0;0;0
+Porsche;"918 Spyder";01a2bcdd-d4a8-7eed-875e-75985d083b23;0;0;0;0;0
+Porsche;"718 Cayman";01a2bcdd-d4aa-7a00-aca3-3298d2e76400;0;0;0;0;0
+Rezvani;"Beast X";01a2bcdd-d4ac-75e6-b641-be2cff715f69;0;0;0;0;0
+Trion;Nemesis;01a2bcdd-d4ae-740a-a7dd-76f5bf323c82;0;0;0;0;0
+VLF;"Force 1 V10";01a2bcdd-d4b0-72cc-8936-be5cfbb380d0;0;0;0;0;0
+Volkswagen;"XL Sport Concept";01a2bcdd-d4b2-7231-a464-c3ef20c00528;0;0;0;0;0
+"W Motors";"Fenyr Supersport";01a2bcdd-d4b4-70fb-b41b-5d561f7869a8;0;0;0;0;0
+"W Motors";"Lykan Hypersport";01a2bcdd-d4b6-7058-a1c4-d59b2cb6184f;407;80;40;58;146.25
+Ferrari;J50;01a2bcdd-d4b7-7e5a-9b13-4107d072b58a;0;0;0;0;0
+Lotus;"Elise Sprint 220";01a2bcdd-d4b9-7e3c-949f-e28a5abbdfac;0;0;0;0;0
+Genty;Akylone;01a2bcdd-d4bb-7d6f-912c-7b38ea2c6b92;0;0;0;0;0
+Maserati;Alfieri;01a2bcdd-d4bd-7d64-83d4-1a2695fee5cb;0;0;0;0;0
+McLaren;"570S Spider";01a2bcdd-d4bf-7d09-96cb-2f00dfd5b89b;0;0;0;0;0
+Sin;"R1 550";01a2bcdd-d4c1-7b9d-b732-c9bafc80a220;0;0;0;0;0
+Apollo;N;01a2bcdd-d4c3-7aeb-a63b-50e173d32229;0;0;0;0;0
+Vencer;Sarthe;01a2bcdd-d4c5-7c3b-af4a-7e10e4bdd37d;0;0;0;0;0
+Zenvo;"TS1 GT Anniversary";01a2bcdd-d4c8-705c-8da0-cce35ab088bd;0;0;0;0;0
+Lamborghini;"Huracan Evo Spyder";01a2bcdd-d4ca-7445-8c07-c9d5aa9c5e2b;0;0;0;0;0
+Lamborghini;"Aventador J";01a2bcdd-d4cc-783a-ae9c-62fc01b339c5;0;0;0;0;0
+Mercedes-Benz;"SLR McLaren";01a2bcdd-d4ce-7979-bbbf-d8609a5f876f;353;78;66;79;144
+Ferrari;"812 Superfast";01a2bcdd-d4d2-7772-af6e-12ef0b74cf28;353;81;63;74;142.75
+Ferrari;"LaFerrari Aperta";01a2bcdd-d4d0-7800-9e6b-409cd7c819bc;0;0;0;0;0
+Ginetta;G60;01a2bcdd-d4d4-75ef-a7eb-3b6b1e441551;0;0;0;0;0
+Koenigsegg;Jesko;01a2bcdd-d4d6-7633-84e4-fb11aba70bf5;0;0;0;0;0
+Porsche;"911 Targa 4S";01a2bcdd-d4d8-757c-9e39-5aa0b370ff1a;0;0;0;0;0
+Arrinera;"Hussarya 33";01a2bcdd-d4da-7704-89de-8b1e7f29ad34;0;0;0;0;0
+Artega;"Scalo Superelletra";01a2bcdd-d4dc-7639-9736-443d5c257886;0;0;0;0;0
+"Aston Martin";"Vantage GT12";01a2bcdd-d4de-75d3-a06c-e583483a0785;0;0;0;0;0
+McLaren;Senna;01a2bcdd-d4e0-7154-9f45-b96ad9036ea9;358;92;101;78;157.25
+Porsche;"911 GT3 RS";01a2bcdd-d4e1-7c83-89ce-8b80cc1bfbed;0;0;0;0;0
+TVR;Griffith;01a2bcdd-d4e3-796e-afd5-f8eb4c2319b1;0;0;0;0;0
+"Aston Martin";"DBS Superleggera";01a2bcdd-d4e5-752e-ad91-ad6db5179d3f;0;0;0;0;0
+"Automobili Pininfarina";Battista;01a2bcdd-d4e7-706d-a3e8-03000216f906;0;0;0;0;0
+"Vanda Electrics";Dendrobium;01a2bcdd-d4e8-7ce8-8546-77806f48603e;0;0;0;0;0
+"Chevrolet Corvette";ZR1;01a2bcdd-d4ea-7b29-b87b-775af29dd403;357;82;60;76;143.75
+Ford;"Shelby GR-1";01a2bcdd-d4ec-7ade-bad2-ba63001bad35;0;0;0;0;0
+Italdesign;Zerouno;01a2bcdd-d4ee-79f6-8461-37d375a33ee9;368;76;36;51;132.75
+Mazda;Furai;01a2bcdd-d4f0-7a3e-92a7-df77751f3860;0;0;0;0;0
+Nissan;"Leaf Nismo RC";01a2bcdd-d4f2-7678-9437-abaed989bba3;0;0;0;0;0
+Rimac;Nevera;01a2bcdd-d4f4-7355-9e38-046d2a11e092;420;87;51;55;153.25
+Techrules;"AT96 Track Version";01a2bcdd-d4f5-7f28-8702-99441b48a6fc;0;0;0;0;0
+Honda;"Civic Type-R";01a2bcdd-d4f7-7ba5-b370-13ad6a7a207d;0;0;0;0;0
+Lotus;Evija;01a2bcdd-d4f9-781e-a625-8e2854d100ec;0;0;0;0;0
+Porsche;"Carrera GT";01a2bcdd-d502-78a0-94e0-ac53a5bc943d;0;0;0;0;0
+Porsche;"911 GT1 Evolution";01a2bcdd-d4ff-76ac-98f3-76314393111d;0;0;0;0;0
+Porsche;"718 Cayman GT4 Clubsport";01a2bcdd-d4fb-76f7-978a-3c6dd6623057;0;0;0;0;0
+Porsche;"Taycan Turbo S";01a2bcdd-d4fd-7765-9f0e-48690d26fc66;0;0;0;0;0
+Porsche;"911 GT2 RS Clubsport";01a2bcdd-d504-77f0-89ef-17bce6caa370;0;0;0;0;0
+Lamborghini;"Gallardo LP 560-4";01a2bcdd-d50a-766e-8216-59a5a4f4062f;0;0;0;0;0
+Lamborghini;Veneno;01a2bcdd-d506-779e-97f7-3c8562bd1347;0;0;0;0;0
+Lamborghini;SC18;01a2bcdd-d508-77bc-a206-3ade7046a815;0;0;0;0;0
+Lamborghini;"Sian FKP 37";01a2bcdd-d50c-736b-ac09-71458869be9f;0;0;0;0;0
+McLaren;"F1 LM";01a2bcdd-d50e-70f0-9b63-a34449b0e111;0;0;0;0;0
+BXR;"Bailey Blade GT1";01a2bcdd-d510-70ad-b44e-e27af6db86f3;0;0;0;0;0
+"Chevrolet Corvette";C7.R;01a2bcdd-d513-7f0b-8da6-e039c9866fba;0;0;0;0;0
+"Chevrolet Corvette";Stingray;01a2bcdd-d512-705b-ad9d-a4b20f7eb9c3;0;0;0;0;0
+Ford;"GT MK II";01a2bcdd-d516-7168-bca4-e82a07a034d0;0;0;0;0;0
+SSC;Tuatara;01a2bcdd-d518-71af-bf56-4924c3f51230;0;0;0;0;0
+Apex;AP-0;01a2bcdd-d519-7e63-98f1-851691343535;0;0;0;0;0
+"Aston Martin";"Valhalla Concept Car";01a2bcdd-d51b-7ac0-a741-8a86d1185a9d;0;0;0;0;0
+Bentley;"Continental GT3";01a2bcdd-d51f-7a3c-8a39-e13b36277090;0;0;0;0;0
+Bentley;"Mulliner Bacalar";01a2bcdd-d51d-7adb-8e2e-8cc2f0e09678;0;0;0;0;0
+Jaguar;C-X75;01a2bcdd-d521-79b2-a21f-68d7e975d797;0;0;0;0;0
+McLaren;Speedtail;01a2bcdd-d523-788a-b7d4-6f77a8481b31;0;0;0;0;0
+Ferrari;"488 Challenge Evo";01a2bcdd-d525-7963-8b43-9cf29e209897;0;0;0;0;0
+Ferrari;"Enzo Ferrari";01a2bcdd-d52e-7832-9a13-38f66db8b647;364;75;64;72;143.75
+Ferrari;"SF90 Stradale";01a2bcdd-d529-73d4-9755-2bd7e7239341;355;86;93;69;150.75
+Ferrari;"F8 Tributo";01a2bcdd-d52c-7c67-8535-a4ac05f9ec79;0;0;0;0;0
+Ferrari;F40;01a2bcdd-d527-7772-b383-d90271b9e62c;0;0;0;0;0
+Ferrari;"599XX Evo";01a2bcdd-d52b-7040-b756-fd8ebc29670a;0;0;0;0;0
+Apollo;IE;01a2bcdd-d530-73be-a44c-9af17002ad0d;0;0;0;0;0
+BMW;"i8 Roadster";01a2bcdd-d531-7f2f-ba4a-1394d8cae2b2;0;0;0;0;0
+Bugatti;Divo;01a2bcdd-d533-7abd-b112-5930bf175fde;0;0;0;0;0
+Bugatti;"La Voiture Noire";01a2bcdd-d535-79a2-91cd-6ae59a157812;0;0;0;0;0
+Citroen;"GT by Citroen";01a2bcdd-d537-75c0-b89a-7a7a714dbd5a;0;0;0;0;0
+Lamborghini;"Huracan Super Trofeo Evo";01a2bcdd-d539-71ea-a4b0-d2a2600e8362;0;0;0;0;0
+Peugeot;Onyx;01a2bcdd-d53a-7d55-b379-77807948a13c;0;0;0;0;0
+Acura;"NSX GT3 Evo";01a2bcdd-d53c-797b-800f-428d914be84d;0;0;0;0;0
+Aspark;Owl;01a2bcdd-d53e-751c-8692-b2b5a19f9417;0;0;0;0;0
+"Inferno Automobili";Inferno;01a2bcdd-d540-714e-98c6-11610993b4ca;0;0;0;0;0
+"Inferno Automobili";"Settimo Cerchio";01a2bcdd-d541-7d08-bde6-97acac2366c4;0;0;0;0;0
+Infinity;"Project Black S";01a2bcdd-d543-78a6-82e8-18b34e3d1715;0;0;0;0;0
+Nio;EP9;01a2bcdd-d545-74ae-8e4f-fdf81de276f6;0;0;0;0;0
+"ATS Automobili";"Corsa RRTurbo";01a2bcdd-d547-7694-934d-7e98b1ba251e;321;87;68;46;130.5
+Ferrari;Roma;01a2bcdd-d549-73ba-bf7f-4cf91207f11c;0;0;0;0;0
+Italdesign;DaVinci;01a2bcdd-d54b-7028-b7d8-c63d56bf5ea6;0;0;0;0;0
+Lamborghini;"Essenza SCV12";01a2bcdd-d54e-7809-a8a8-7e78b6fae9b7;0;0;0;0;0
+Lamborghini;"Murcielago LP 640 Roadster";01a2bcdd-d54c-7b3d-8c52-ebdace0c2336;354;77;67;61;139.75
+Mazzanti;"Evantra Millecavalli";01a2bcdd-d550-73e5-9b2e-091ce610c15c;0;0;0;0;0
+Pagani;Imola;01a2bcdd-d551-7f21-bb46-9b2d927a595f;0;0;0;0;0
+"Aston Martin";Victor;01a2bcdd-d553-7ab8-9b4b-7c7834dee346;0;0;0;0;0
+"Aston Martin";Valkyrie;01a2bcdd-d555-75cd-87d5-54900c7b5730;0;0;0;0;0
+Renault;"R.S. 01";01a2bcdd-d557-7c2f-97c1-f6bc98935463;0;0;0;0;0
+Volkswagen;"W12 Coupe";01a2bcdd-d559-78ff-81ea-bdd2d4347844;0;0;0;0;0
+Zenvo;TSR-S;01a2bcdd-d55b-741c-9e79-84bd4da3d88a;0;0;0;0;0
+"Aston Martin";"V12 Speedster";01a2bcdd-d55c-7efe-8dea-3d94e6c1e59e;0;0;0;0;0
+Bugatti;"Veyron 16.4 Grand Sport Vitesse";01a2bcdd-d55e-7b4d-8481-4ce4f8f3ef80;410;76;40;37;140.75
+Hennessey;"Venom F5";01a2bcdd-d560-7680-9fed-f4590ad1d0c9;0;0;0;0;0
+Lamborghini;SC20;01a2bcdd-d562-7203-a13c-82ce675757c5;0;0;0;0;0
+Lamborghini;"Aventador SVJ Roadster";01a2bcdd-d563-7cb8-80c3-bdf9cc15da62;0;0;0;0;0
+McLaren;Elva;01a2bcdd-d565-787f-8015-a9c10d82cdfa;0;0;0;0;0
+Drako;GTE;01a2bcdd-d567-77ea-8b0a-0e93404e401b;0;0;0;0;0
+"LEGO Technic";"McLaren Senna GTR";01a2bcdd-d569-73eb-80bf-11507dea9e4d;0;0;0;0;0
+Pagani;"Zonda HP Barchetta";01a2bcdd-d56a-7f97-aa29-72a2cae682f3;0;0;0;0;0
+Raesr;"Tachyon Speed";01a2bcdd-d56c-7a6d-9598-607ee774e58f;0;0;0;0;0
+Renault;TreZor;01a2bcdd-d56e-7878-8b37-e114dbe1452c;0;0;0;0;0
+Rimac;Concept_One;01a2bcdd-d570-73ef-9cb2-c47916f48d4e;357;78;63;37;133.75
+Toroidion;1MW;01a2bcdd-d572-7112-b3f5-4b2631e8c4a2;0;0;0;0;0
+Volkswagen;"Electric R";01a2bcdd-d573-7ca7-9423-0d1b05f68b26;0;0;0;0;0
+Arash;AF10;01a2bcdd-d575-79c1-b399-2ef5d50d1e53;0;0;0;0;0
+Glickenhaus;004C;01a2bcdd-d577-7cf3-8e75-8814fdf70e43;0;0;0;0;0
+Glickenhaus;007S;01a2bcdd-d579-7c71-b0ea-bfc8e51e771a;0;0;0;0;0
+Koenigsegg;Gemera;01a2bcdd-d57b-7c33-b83f-41758aa9e8c9;0;0;0;0;0
+Lotus;Emira;01a2bcdd-d57d-7b09-a9dc-08f63e8fef3e;0;0;0;0;0
+McLaren;GT;01a2bcdd-d57f-79a0-bdb7-0170fbdeecd4;0;0;0;0;0
+Naran;"Hyper Coupe";01a2bcdd-d581-7d73-bb0f-f6f44478497d;0;0;0;0;0
+Nissan;"GTR-50 Italdesign";01a2bcdd-d583-7de7-b199-fc989733d268;0;0;0;0;0
+Pagani;"Zonda R";01a2bcdd-d585-7c15-8890-29f948e16dcd;0;0;0;0;0
+Saleen;S1;01a2bcdd-d587-7ae3-b15c-ed6a04f3dbe9;0;0;0;0;0
+"Aston Martin";ONE77;01a2bcdd-d589-7a57-a788-fa985b67d419;0;0;0;0;0
+McLaren;"Senna GTR";01a2bcdd-d58b-78e6-841c-a67fa8558535;358;82;60;77;144.25
+Puritalia;Berlinetta;01a2bcdd-d58d-7865-90a8-cac9bc3ef377;0;0;0;0;0
+Ultima;RS;01a2bcdd-d58f-7a37-a0f2-136ee8f31ef8;0;0;0;0;0
+Vision;1789;01a2bcdd-d591-7bdb-8c26-6d3ebd652147;0;0;0;0;0
+Arash;"AF8 Falcon Edition";01a2bcdd-d593-7e1c-8c15-751a1fd804bb;0;0;0;0;0
+Bolwell;"MK X Nagari 500";01a2bcdd-d596-7103-8cda-0d09eec077c2;0;0;0;0;0
+Brabham;BT62;01a2bcdd-d598-7128-9feb-ad968d4aab33;0;0;0;0;0
+Tushek;"TS 900 Racer Pro";01a2bcdd-d59a-7298-8b59-639cf9221445;0;0;0;0;0
+Lamborghini;"Miura Concept";01a2bcdd-d5a0-700e-b149-fa478ee068e2;0;0;0;0;0
+Lamborghini;"Reventon Roadster";01a2bcdd-d5a3-7e0d-82dc-63cc98ade230;0;0;0;0;0
+Lamborghini;"Sesto Elemento";01a2bcdd-d5a1-7f28-8c70-9f82905f037d;0;0;0;0;0
+Lamborghini;"Countach 25th Anniversary";01a2bcdd-d5a5-7d6d-9e89-7478272c5697;0;0;0;0;0
+Lamborghini;"Countach LPI 800-4";01a2bcdd-d59e-7176-900d-2607529a3199;0;0;0;0;0
+Lamborghini;"Diablo GT";01a2bcdd-d59c-7256-aa26-9e438be7a81c;0;0;0;0;0
+Bentley;"Continental GT Speed";01a2bcdd-d5a7-7c0d-89bd-66f7ee87e4f6;0;0;0;0;0
+Bugatti;Centodieci;01a2bcdd-d5ab-7ef5-a9a8-9da7fd53320a;386;80;58;63;146.75
+Bugatti;EB110;01a2bcdd-d5a9-7d64-99b6-b4b23c11a556;0;0;0;0;0
+Ferrari;"Monza SP1";01a2bcdd-d5ad-7d94-a9d8-1ea24686d459;0;0;0;0;0
+McLaren;765LT;01a2bcdd-d5af-7c40-94d6-6a5d4a619731;349;80;70;62;140.25
+McLaren;"600LT Spider";01a2bcdd-d5b1-7a86-9764-176ebb85ac7b;0;0;0;0;0
+Pagani;"Huayra R";01a2bcdd-d5b3-793e-83b0-846996eabd06;0;0;0;0;0
+Renault;DeZir;01a2bcdd-d5b5-77ae-851e-968123bcead9;0;0;0;0;0
+Ajlani;Drakuma;01a2bcdd-d5b7-78ac-bf8e-24e22eb5cd2f;0;0;0;0;0
+Jaguar;"XE SV Project 8";01a2bcdd-d5b9-790a-b757-5cdd5a3c0e15;322;68;33;37;115
+Koenigsegg;"Agera RS";01a2bcdd-d5bb-7794-b8f8-f064a18aaaea;0;0;0;0;0
+Nissan;R390GT1;01a2bcdd-d5bd-76eb-adc0-5d4ecb2d0f9c;0;0;0;0;0
+Peugeot;SR1;01a2bcdd-d5bf-730f-89ec-593236bf791b;0;0;0;0;0
+Ares;S1;01a2bcdd-d5c0-7dbe-a46a-6994a74a981f;0;0;0;0;0
+Bugatti;Bolide;01a2bcdd-d5c2-792b-96ee-9a28148aaab2;0;0;0;0;0
+Chrysler;ME412;01a2bcdd-d5c4-7788-9d68-fd0b4f34e2ee;385;67;54;48;138.5
+"Faraday Future";FFZero1;01a2bcdd-d5c6-736e-be12-67fae6542330;0;0;0;0;0
+Jaguar;"XJ220S TWR";01a2bcdd-d5c8-70b4-808d-5e1a3fcd8ecb;0;0;0;0;0
+McLaren;"650S GT3";01a2bcdd-d5c9-7b81-b829-05fd489a7346;0;0;0;0;0
+Peugeot;9x8;01a2bcdd-d5cb-76bd-8fdd-f6647260d64c;0;0;0;0;0
+Porsche;"Boxster 25th";01a2bcdd-d5cd-71bf-ae50-dbf077917c3a;0;0;0;0;0
+Praga;R1;01a2bcdd-d5ce-7d43-b761-ca807cf81025;0;0;0;0;0
+Donkervoort;"D8 GTO Individual Series";01a2bcdd-d5d0-78bd-aba1-2489d24b502e;0;0;0;0;0
+Ferrari;F50;01a2bcdd-d5d2-7439-a541-d977f01a4818;0;0;0;0;0
+Mercedes-Benz;"Mercedes-AMG GT Black Series";01a2bcdd-d5d4-7013-a68a-a9a9b31cbf86;0;0;0;0;0
+"Spania GTA";"2015 GTA Spano";01a2bcdd-d5d5-7afb-afcc-6d42cbff530d;0;0;0;0;0
+"Torino Design";"Super Sport";01a2bcdd-d5d7-7da0-8cee-bf4c7490ebbf;0;0;0;0;0
+"FV Frangivento";"Sorpasso GT3";01a2bcdd-d5da-7ac5-845c-5aeefb28e840;0;0;0;0;0
+Jaguar;XJR-9;01a2bcdd-d5dc-7ae7-98cb-c568dbf2ab28;0;0;0;0;0
+Kepler;Motion;01a2bcdd-d5de-7884-9acc-c167f11400c2;0;0;0;0;0
+Koenigsegg;CCXR;01a2bcdd-d5e0-75c5-99c3-1872a7a61030;0;0;0;0;0
+KTM;"X-Bow GTX";01a2bcdd-d5e2-71c5-8a66-e8537e3a4e40;0;0;0;0;0
+Lamborghini;Revuelto;01a2bcdd-d5e3-7e69-97c7-6b67d5c1a104;0;0;0;0;0
+Maserati;MC12;01a2bcdd-d5e5-7a91-9602-19a9901bc607;0;0;0;0;0
+Apollo;Evo;01a2bcdd-d5e7-7780-93a6-abc7583ca372;0;0;0;0;0
+BMW;"M4 GT3";01a2bcdd-d5e9-73ad-a9de-b6fef6f1c06b;323;72;47;56;124.5
+"De Tomaso";P72;01a2bcdd-d5ea-7f4c-a54f-7068591faa83;0;0;0;0;0
+Mercedes-Benz;CLK-GTR;01a2bcdd-d5ec-7bc8-b0af-355ec17b93b2;0;0;0;0;0
+Porsche;"935 (2019)";01a2bcdd-d5ee-7779-86e3-9950542992d3;0;0;0;0;0
+Porsche;"Panamera Turbo S";01a2bcdd-d5f0-7378-9031-95c5a5bbd9c7;0;0;0;0;0
+Jaguar;XJR-15;01a2bcdd-d5f1-7edd-979e-649f6d8a7d5c;0;0;0;0;0
+Koenigsegg;CC850;01a2bcdd-d5f3-7d6c-a8d0-89ca29b825e1;0;0;0;0;0
+McLaren;"Solus GT";01a2bcdd-d5f5-7a00-b6f2-2347e4f8a6cb;0;0;0;0;0
+Nissan;"370Z Neon Ed.";01a2bcdd-d5f7-7609-aaa3-6180497fb891;0;0;0;0;0
+Noble;"M600 Speedster";01a2bcdd-d5f9-717e-af6e-db085a16bb79;0;0;0;0;0
+Saleen;"S7 Twin Turbo";01a2bcdd-d5fa-7cd4-95bb-4a3f3d7777f4;0;0;0;0;0
+Bugatti;"Chiron Super Sport 300+";01a2bcdd-d5fc-77de-b013-87b994821dfd;446;80;50;32;152
+Deus;Vayanne;01a2bcdd-d5fe-72d7-880f-25d63d6af611;0;0;0;0;0
+Ford;"Mustang Mach-E 1400";01a2bcdd-d5ff-7e36-8877-17f1481c6793;0;0;0;0;0
+Maserati;MC20;01a2bcdd-d601-796e-a0db-1f8a7db72092;0;0;0;0;0
+McLaren;Artura;01a2bcdd-d603-7795-8ad0-250d8fb2dc9d;0;0;0;0;0
+Rimac;"Concept S";01a2bcdd-d605-77d3-a165-822df5cf9468;0;0;0;0;0
+"Aston Martin";"DBS GT Zagato";01a2bcdd-d607-73e7-b297-a9242a899d27;0;0;0;0;0
+Devel;Sixteen;01a2bcdd-d608-7f12-a6ff-c2f4ac9d1a66;555;80;54;36;181.25
+Ferrari;"296 GTB";01a2bcdd-d60a-7b01-9de3-8be34e09dff4;0;0;0;0;0
+Ford;"Team Fordzilla P1";01a2bcdd-d60c-7929-bde6-1c78ed1277f2;0;0;0;0;0
+Lamborghini;Invencible;01a2bcdd-d60e-76c4-aba1-9fde18b9aa05;0;0;0;0;0
+Mercedes-Benz;"2022 Showcar Vision AMG";01a2bcdd-d610-7936-9a38-1c89a8a6a1c3;0;0;0;0;0
+"Alfa Romeo";"Giulia GTAm";01a2bcdd-d612-780a-8cf2-d96bcff1cf02;0;0;0;0;0
+"ATS Automobili";GT;01a2bcdd-d614-746c-aedb-bfcf08e3f618;0;0;0;0;0
+Ferrari;"Daytona SP3";01a2bcdd-d616-7024-9fc8-e6ffeb60b1a9;0;0;0;0;0
+"Formula E";"Gen 2 Asphalt Edition";01a2bcdd-d617-7b00-a146-9d4fa778e817;0;0;0;0;0
+Lamborghini;"Huracan STO";01a2bcdd-d619-768a-9cb5-c10b4aec8692;0;0;0;0;0
+Pagani;"Utopia Coupe";01a2bcdd-d61b-718d-bc21-e12753d00567;0;0;0;0;0
+"W Motors";"Lykan Neon Edition";01a2bcdd-d61c-7c67-a892-3e640aafa8d0;0;0;0;0;0
+"Aston Martin";"Vantage V12 2022";01a2bcdd-d61e-7744-8bf4-84d93f69b186;0;0;0;0;0
+"De Tomaso";P900;01a2bcdd-d620-7694-b483-22375a9dfaf4;0;0;0;0;0
+"FV Frangivento";Asfane;01a2bcdd-d622-7515-8354-c7e14e98ac66;0;0;0;0;0
+Lamborghini;SC63;01a2bcdd-d624-7414-8dae-2b13b3c5d44f;0;0;0;0;0
+Porsche;"911 Carrera RS 3.8";01a2bcdd-d626-7290-87e0-01979c99213f;0;0;0;0;0
+Zenvo;"Aurora Tur";01a2bcdd-d628-712f-81e0-92e3150ee28e;0;0;0;0;0
+"Aston Martin";DB12;01a2bcdd-d629-7f24-ae99-b5b21eae383c;0;0;0;0;0
+Lotus;E-R9;01a2bcdd-d62b-7d98-b3e5-cb4dc2b3c1b7;365;87;68;51;142.75
+Maserati;"MC20 GT2";01a2bcdd-d62d-7c59-bca5-e0f53b22c95c;0;0;0;0;0
+McMurtry;Speirling;01a2bcdd-d62f-7e42-b794-2f8480dd3ce6;323;87;59;44;128.25
+Nissan;"GT-R Neon Ed.";01a2bcdd-d631-7bb6-9a90-2aea6916d469;0;0;0;0;0
+Bugatti;"Chiron Pur Sport";01a2bcdd-d633-790b-8968-69edefb2295a;0;0;0;0;0
+Ferrari;"SF90 XX Stradale";01a2bcdd-d635-743b-8034-6df4731a598c;0;0;0;0;0
+Ford;"GT Frankie Edition";01a2bcdd-d639-707b-b859-292d991633ef;362;74;52;64;138
+Ford;"Mustang RTR Spec 5 10th Anniv.";01a2bcdd-d637-7088-acc8-47e03a82ad81;322;67;39;63;122.75
+Koenigsegg;"Jesko Absolut";01a2bcdd-d63b-72bc-bab9-4b8ee4151662;0;0;0;0;0
+Lamborghini;Autentica;01a2bcdd-d63d-720a-ac20-cf13bf0e9ed4;0;0;0;0;0
+Porsche;"Mission R";01a2bcdd-d63f-73c3-aa2d-9f926ae3e672;0;0;0;0;0
+"Aston Martin";Valour;01a2bcdd-d641-728a-bdb5-bd36c95e97a0;0;0;0;0;0
+"Automobili Pininfarina";"Battista Edizione Nino Farina";01a2bcdd-d643-7140-a253-a5c5970b0ad8;0;0;0;0;0
+Bugatti;Mistral;01a2bcdd-d645-703c-b526-24f366eaaf30;0;0;0;0;0
+Czinger;21C;01a2bcdd-d646-7efa-a271-a57de8537cd2;0;0;0;0;0
+Lamborghini;Temerario;01a2bcdd-d648-7d35-b0e8-568ebf4b89bf;0;0;0;0;0
+Mercedes-Benz;"Vision One-Eleven";01a2bcdd-d64a-7864-9d13-ae0a6877354f;381;83;76;57;149.25
+Rimac;"Nevera Time Attack";01a2bcdd-d64c-7939-ad81-d044cc4b60ae;0;0;0;0;0
+TVR;Sagaris;01a2bcdd-d64e-77db-bc54-ae6f570f51be;0;0;0;0;0
+"DS Automobiles";"DS E-Tense Performance";01a2bcdd-d650-766d-a2cf-f6a76e15bda1;0;0;0;0;0
+Ferrari;"499P Modificata";01a2bcdd-d652-74e6-bf05-abfb84c4ac18;0;0;0;0;0
+Ford;"Shelby Super Snake";01a2bcdd-d654-733f-89dc-77e9923bc8a5;0;0;0;0;0
+Jaguar;"XKR S GT";01a2bcdd-d656-71c5-917a-d7dd6ee9e54d;0;0;0;0;0
+McLaren;Sabre;01a2bcdd-d658-704d-81c1-4e2e3b58de6f;0;0;0;0;0
+Pininfarina;Teorema;01a2bcdd-d659-7e94-83cb-a4b0d508566c;0;0;0;0;0
+Porsche;"911 Turbo 50 Years";01a2bcdd-d65c-72e3-ae27-f87073374f53;0;0;0;0;0
+Raesr;Tartarus;01a2bcdd-d65e-73d9-bf73-94c8c7a7daad;0;0;0;0;0
+"FV Frangivento";GT65;01a2bcdd-d660-74a9-b53b-bae4945f6a17;0;0;0;0;0
+HTT;"Locus Plethore LC750";01a2bcdd-d662-71ba-a2fc-f99006d53bb5;0;0;0;0;0
+Kimera;EVO37;01a2bcdd-d663-7d6f-9319-a10a5afd7d55;291;78;73;49;122.75
+"LEGO Technic";"Chevrolet Corvette Stingray";01a2bcdd-d665-7913-b555-e82e642c3e8b;0;0;0;0;0
+Porsche;"911 50 Years Porsche Design";01a2bcdd-d667-768e-a4ca-1d55114447a0;0;0;0;0;0
+Praga;Bohema;01a2bcdd-d669-75a4-9025-c4e81bb3d762;0;0;0;0;0
+Ford;"GT MK IV";01a2bcdd-d66b-74f1-a7eb-8c4f287524a9;0;0;0;0;0
+Hyundai;"N Vision 74";01a2bcdd-d66d-74d0-b1b8-61c4ba3b6d4b;0;0;0;0;0
+Hyundai;"Ioniq 5 N";01a2bcdd-d66f-7426-b3e8-486975545267;0;0;0;0;0
+Lexus;"Electrified Sport Concept";01a2bcdd-d671-7374-a694-8eda75c6731a;369;84;39;41;133.25
+SSC;"Tuatara Striker";01a2bcdd-d673-72ef-9440-0c8a82896875;438;77;53;36;151
+Toyota;"GR Supra 2023";01a2bcdd-d675-7219-b6c0-ef7801cbc5b1;0;0;0;0;0
+Toyota;"GR Super Sport Concept";01a2bcdd-d677-7571-944b-33d0029980a1;0;0;0;0;0
+"Formula E";"Gen 3 Evo Championship Edition";01a2bcdd-d679-7482-b861-20863b9561c3;335;90;71;59;138.75
+"LEGO Technic";"Aston Martin Valkyrie";01a2bcdd-d67b-7204-9cb8-066286a867d9;0;0;0;0;0
+Mercedes-Benz;"Mercedes-AMG One";01a2bcdd-d67c-7d93-b13b-441a377f8592;358;78;67;66;142.25
+Nissan;"Z GT4";01a2bcdd-d67e-7956-a6c3-3f184c160f9c;345;81;54;62;135.5
+SSC;"Ultimate Aero TT";01a2bcdd-d680-7610-99a4-85f3bc83d34f;0;0;0;0;0
+Toyota;"GR Supra Racing Concept";01a2bcdd-d682-724a-94ab-c72a71ebcfeb;0;0;0;0;0
+Arash;Imperium;01a2bcdd-d683-7f3f-b671-298312f34d5a;0;0;0;0;0
+Citroen;"DS Survolt";01a2bcdd-d685-7ca3-ad73-b1fce09be640;0;0;0;0;0
+Ferrari;"F12 Berlinetta";01a2bcdd-d687-78ca-ba03-6f6f37720ba4;0;0;0;0;0
+"LEGO Technic";"Ferrari FXX K";01a2bcdd-d689-751f-8dba-6e9c5d6e100c;0;0;0;0;0
+"LEGO Technic";"Lamborghini Revuelto";01a2bcdd-d68b-71d1-a769-343e1f25b1ce;0;0;0;0;0
+Mercedes-Benz;"Silver Lightning";01a2bcdd-d68d-7119-abe4-b1a1a41a0778;390;83;73;54;150
+Mosler;"Super GT";01a2bcdd-d68f-705b-88ee-e408d65c186e;0;0;0;0;0
+Pagani;"Zonda Cinque";01a2bcdd-d691-703a-a83b-9a5047d22443;0;0;0;0;0
+"Aston Martin";"DBS 770 Ultimate";01a2bcdd-d692-7e55-aeee-daa7faf0eff7;0;0;0;0;0
+"Automobili Pininfarina";B95;01a2bcdd-d695-70e3-ac01-958bc6feb068;0;0;0;0;0
+BMW;"M Hybrid V8";01a2bcdd-d696-7f42-b588-07918fc61de0;342;77;52;54;131.25
+Ford;"Mustang RTR Spec 5-FD";01a2bcdd-d698-7dd8-8b4c-956e87d79b01;0;0;0;0;0
+Koenigsegg;One:1;01a2bcdd-d69a-7c83-b916-d1f96df160f0;440;77;50;23;147.5
+Lotus;Emeya;01a2bcdd-d69c-7990-a173-c1df98a70b89;0;0;0;0;0
+Raesr;Aglaia;01a2bcdd-d69e-75af-8d83-e8e1c6fca432;0;0;0;0;0
+Dodge;"Charger SRT Hellcat Redeye Widebody";01a2bcdd-d6a0-70bc-bb92-de53129248b8;0;0;0;0;0
+Koenigsegg;Chimera;01a2bcdd-d6a1-7cb6-bc65-41f3feb2101a;0;0;0;0;0
+"LEGO Technic";"Bugatti Chiron Pur Sport";01a2bcdd-d6a3-7c97-95b4-cacf30725a4e;0;0;0;0;0
+McLaren;"750S Coupe";01a2bcdd-d6a5-7b36-a504-e6d069b5a822;0;0;0;0;0
+Mercedes-Benz;"C 63 AMG DTM";01a2bcdd-d6a7-79b8-bc51-f7f4ecf1e2b5;0;0;0;0;0
+Tushek;"Aeon E";01a2bcdd-d6ac-7f45-8c7f-acdfc8c5de5b;480;83;39;12;153.5
+Zenvo;"Aurora Agil";01a2bcdd-d6af-75d5-a303-81376d5c19d1;373;80;62;55;142.5
+Icona;"Vulcano Spyder";01a2bcdd-d6b1-724f-826a-14ecfaee341d;0;0;0;0;0
+"LEGO Technic";"BMW M4 GT3 Evo";01a2bcdd-d6b2-7dae-aa18-b29f09e2f185;0;0;0;0;0
+Lexus;"LFA Nurburgring Package";01a2bcdd-d6b4-78c9-8e8b-ce533d88a494;0;0;0;0;0
+NILU27;Nilu;01a2bcdd-d6b6-73f1-b977-6e1d892c1203;0;0;0;0;0
+Porsche;"935 DragonForce Ed.";01a2bcdd-d6b7-7f2d-8dfd-fa6893f3b173;0;0;0;0;0
+Rimac;"Nevera R";01a2bcdd-d6b9-7a4b-b2ec-2d152ef09941;0;0;0;0;0
+Ares;Panther;01a2bcdd-d6bb-7675-97fb-f925c54b6363;355;75;45;14;122.25
+"Ferrante Design";Elytron;01a2bcdd-d6bd-73a3-8176-c5a5a1b107c4;480;82;37;19;154.5
+Ferrari;"12 Cilindri";01a2bcdd-d6bf-7489-a9bf-7aef0c17941d;340;73;55;47;128.75
+Lamborghini;"Huracan Sterrato";01a2bcdd-d6c0-7f81-a7c0-55f80bd753e6;300;73;39;27;109.75
+Mercedes-Benz;C11;01a2bcdd-d6c2-7b87-916f-0dc70a40332f;400;73;43;42;139.5
+Porsche;"911 GT3 R rennsport";01a2bcdd-d6c9-790a-a8e9-8e908a1e6957;0;0;0;0;0
+Porsche;"917 Living Legend";01a2bcdd-d6c7-7d28-bf1f-96b9fec14f67;334;78;68;55;133.75
+Porsche;"918 Spyder Asphalt Ed.";01a2bcdd-d6c6-71be-acde-90a93d25ce3f;0;0;0;0;0
+Porsche;"919 Street";01a2bcdd-d6c4-766a-b3fe-658f850e617b;360;80;55;37;133
+Audi;"R18 e-tron quattro 2012";01a2bcdd-d6cb-7414-9b94-e7b4e20e8d1c;0;0;0;0;0
+Audi;"R8 Coupe V10 performance quattro";01a2bcdd-d6cc-7f3b-8797-68719dc28884;331;72;42;17;115.5
+Audi;"R8 LMP1 2000";01a2bcdd-d6cf-72d2-b22c-79fa7bdb1f94;0;0;0;0;0
+Bentley;"Speed 8";01a2bcdd-d6d1-7175-826a-800410a074c2;355;79;47;40;130.25
+"Chevrolet Corvette";"Grand Sport 4th of July Ed.";01a2bcdd-d6d2-7f79-a39f-0a889514415a;360;73;57;26;129
+Ginetta;Akula;01a2bcdd-d6d4-7df6-9be9-4558153da1ae;350;73;49;36;127
+TVR;"Cerbera Speed 12";01a2bcdd-d6d6-7c5f-96df-0243483cbe93;393;77;66;72;152
+"Art Machines";AElla-60;01a2bcdd-d6d8-795e-a4cb-33c18492521f;310;69;41;42;115.5
+"Aston Martin";"Valkyrie AMR Pro";01a2bcdd-d6da-75be-8c36-e356b7746d39;403;79;40;35;139.25
+Hennessey;"Venom GT";01a2bcdd-d6dc-7c0a-9642-71c175a1322a;435;75;42;23;143.75
+Lucid;"Air Sapphire";01a2bcdd-d6de-7cd4-8420-f7d0b20154bd;330;82;32;21;116.25
+Mazda;"RX-7 Spirit R";01a2bcdd-d6e0-7df5-915c-66557aa5ae67;0;0;0;0;0
+Nissan;"Skyline GT-R R34";01a2bcdd-d6e2-7cf7-bf56-d1973ceb0488;0;0;0;0;0
+Porsche;"911 GT3 RS (2023)";01a2bcdd-d6e6-7ce7-bebf-90697fe6ca1c;0;0;0;0;0
+Porsche;"718 Cayman Pac-Man Ed.";01a2bcdd-d6e4-7d90-b4a1-4fcd4fe3543e;336;73;44;45;124.5
+Toyota;"GT-One Road Version (TS020)";01a2bcdd-d6eb-731d-b6b7-2c2707a1c73e;371;67;59;48;136.25
+Toyota;"Supra RZ Mark IV";01a2bcdd-d6e8-7f58-a931-4909508a0291;350;73;41;26;122.5
+Tushek;"Aeon R";01a2bcdd-d6ed-7b70-bb19-27827a2a46fe;450;85;37;26;149.5
+Bentley;Batur;01a2bcdd-d6ef-7cb9-bf46-8e60190c9400;347;71;56;55;132.25
+BMW;"M4 GT4 Evo";01a2bcdd-d6f1-7cc5-b5cd-67d8d80ff2a5;290;68;43;16;104.25
+Bugatti;Tourbillon;01a2bcdd-d6f3-7d01-958a-c9f515bd8dc3;445;82;53;30;152.5
+Ferrari;F80;01a2bcdd-d6f5-7b50-ba1a-71d968d5e997;380;80;45;42;136.75
+Ferrari;"849 Testarossa";01a2bcdd-d6f7-77c8-ad03-5cda2dbd3b96;375;79;41;25;130
+Ferrari;"296 GT3 Evo";01a2bcdd-d6f9-73e3-902c-1152c476d24f;330;73;47;48;124.5
+"Formula E";GEN4;01a2bcdd-d6fb-70a0-9393-4d7c1621499b;335;83;40;49;126.75
+Mitsubishi;"Lancer Evolution X Tekken Ed.";01a2bcdd-d6fc-7d40-8307-db59589e089b;327;70;43;41;120.25
+"Aston Martin";Valiant;01a2bcdd-d6fe-792b-a481-88e750eccb3c;0;0;0;0;0
+Bertone;Runabout;01a2bcdd-d700-74ae-a121-8d6651090c59;0;0;0;0;0
+Ferrari;Amalfi;01a2bcdd-d702-7131-8db8-e261998d7c1e;0;0;0;0;0
+Ford;"GT MK IV TMNT Ed.";01a2bcdd-d703-7c6d-83e8-fd140ac5b444;0;0;0;0;0
+Koenigsegg;"Sadair's Spear";01a2bcdd-d705-785a-add0-8842690b5b4e;0;0;0;0;0
+Lamborghini;Manifesto;01a2bcdd-d707-73c4-bceb-37548bc6f948;0;0;0;0;0
+Peugeot;Inception;01a2bcdd-d709-7132-b413-5f1e82034288;0;0;0;0;0
+Porsche;963;01a2bcdd-d70b-7277-b74e-58ccbafbce8e;0;0;0;0;0

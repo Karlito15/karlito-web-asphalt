@@ -6,7 +6,7 @@ namespace App\Command\Event;
 
 use App\Entity\GarageApp;
 use App\Event\SettingBrandEvent;
-use App\Infrastructure\Trait\Command\{ConfigureCommand, InitializeCommand, InteractCommand};
+use App\Infrastructure\Trait\Command\InitializeCommand;
 use Doctrine\ORM\EntityManagerInterface;
 use Psr\Log\LoggerInterface;
 use Symfony\Component\Console\Attribute\AsCommand;
@@ -24,10 +24,7 @@ use Symfony\Component\EventDispatcher\EventDispatcherInterface;
 )]
 class SettingBrandCommand extends Command
 {
-    use ConfigureCommand, InitializeCommand, InteractCommand;
-
-    protected static string $title    = '::::: Event Status :::::';
-    protected static string $help     = 'Mets à jour les Marques';
+    use InitializeCommand;
 
     public function __construct(
         private readonly ContainerInterface         $container,
@@ -45,12 +42,7 @@ class SettingBrandCommand extends Command
         ### Init variables
         $io         = $this->io;
         $manager    = $this->entityManager;
-        $stopwatch  = $this->stopwatch;
         $dispatcher = $this->dispatcher;
-
-
-        ### Execution time : start
-        $stopwatch->start(self::$title);
 
         ### Get Datas
         $garages   = $manager->getRepository(GarageApp::class)->findBy([], ['id' => 'ASC']);
@@ -67,7 +59,7 @@ class SettingBrandCommand extends Command
         $manager->flush();
         $manager->clear();
 
-        $io->success('Mise à Jour des Marques Terminée !');
+        $io->success('SettingBrand Success');
 
         return Command::SUCCESS;
     }

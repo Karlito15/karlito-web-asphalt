@@ -6,7 +6,7 @@ namespace App\Command\Event;
 
 use App\Entity\GarageApp;
 use App\Event\GarageProgressEvent;
-use App\Infrastructure\Trait\Command\{ConfigureCommand, InitializeCommand, InteractCommand};
+use App\Infrastructure\Trait\Command\InitializeCommand;
 use Doctrine\ORM\EntityManagerInterface;
 use Psr\Log\LoggerInterface;
 use Symfony\Component\Console\Attribute\AsCommand;
@@ -19,15 +19,12 @@ use Symfony\Component\EventDispatcher\EventDispatcherInterface;
 
 #[AsCommand(
     name: 'asphalt:event:progress',
-    description: 'Mets à jour les Voitures',
+    description: 'Mets à jour les Progress des Voitures',
     hidden: false,
 )]
 class GarageProgesssCommand extends Command
 {
-    use ConfigureCommand, InitializeCommand, InteractCommand;
-
-    protected static string $title    = '::::: Event Status :::::';
-    protected static string $help     = 'Mets à jour les Voitures';
+    use InitializeCommand;
 
     public function __construct(
         private readonly ContainerInterface         $container,
@@ -45,11 +42,7 @@ class GarageProgesssCommand extends Command
         ### Init variables
         $io         = $this->io;
         $manager    = $this->entityManager;
-        $stopwatch  = $this->stopwatch;
         $dispatcher = $this->dispatcher;
-
-        ### Execution time : start
-        $stopwatch->start(self::$title);
 
         ### Get Datas
         $garages   = $manager->getRepository(GarageApp::class)->findBy([], ['id' => 'ASC']);
@@ -65,7 +58,7 @@ class GarageProgesssCommand extends Command
         $manager->flush();
         $manager->clear();
 
-        $io->success('Mise à Jour des Voitures Terminée !');
+        $io->success('GarageProgress Success');
 
         return Command::SUCCESS;
     }
